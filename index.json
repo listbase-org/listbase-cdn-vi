@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-11-30T02:30:58.833Z",
-  "total_datasets": 641,
-  "total_records": 133116,
+  "generated": "2026-11-30T02:31:07.382Z",
+  "total_datasets": 642,
+  "total_records": 133150,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "math",
@@ -5431,6 +5431,33 @@
         "xlsx": {
           "name": "vi-chanh-an-toa-an-nhan-dan-toi-cao_VI.xlsx",
           "size": 7555
+        }
+      }
+    },
+    {
+      "id": "vi-ket-qua-thi-hanh-an-dan-su-34-tinh-thanh-2025",
+      "name": "Kết quả thi hành án dân sự phân theo địa phương – 34 tỉnh thành (2025)",
+      "category": "law",
+      "record_count": 34,
+      "columns": [
+        "tinh_thanh",
+        "vung",
+        "so_viec_thi_hanh_xong",
+        "so_tien_thi_hanh_xong",
+        "ty_le_xong_ve_viec_pt",
+        "ty_le_xong_ve_tien_pt"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.52.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+      "updated": "2026-11",
+      "size": 11314,
+      "files": {
+        "csv": {
+          "name": "vi-ket-qua-thi-hanh-an-dan-su-34-tinh-thanh-2025_VI.csv",
+          "size": 2791
+        },
+        "xlsx": {
+          "name": "vi-ket-qua-thi-hanh-an-dan-su-34-tinh-thanh-2025_VI.xlsx",
+          "size": 8436
         }
       }
     },

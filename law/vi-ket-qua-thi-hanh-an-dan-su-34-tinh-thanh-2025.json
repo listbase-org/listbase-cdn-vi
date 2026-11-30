@@ -1,0 +1,328 @@
+{
+  "id": "vi-ket-qua-thi-hanh-an-dan-su-34-tinh-thanh-2025",
+  "name": "Kết quả thi hành án dân sự phân theo địa phương – 34 tỉnh thành (2025)",
+  "title": "Kết quả thi hành án dân sự phân theo địa phương – 34 tỉnh thành (2025)",
+  "description": "Kết quả thi hành án dân sự năm 2025 của 34 tỉnh, thành phố: số việc thi hành xong, số tiền thi hành xong (đơn vị tính không ghi trong bảng nguồn) và tỷ lệ thi hành án xong về việc và về tiền (%), từ Cục Thống kê.",
+  "category": "law",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.52.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.52.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "updated": "2026-11",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "tinh_thanh",
+      "label": "Tinh Thanh",
+      "type": "string"
+    },
+    {
+      "key": "vung",
+      "label": "Vung",
+      "type": "string"
+    },
+    {
+      "key": "so_viec_thi_hanh_xong",
+      "label": "So Viec Thi Hanh Xong",
+      "type": "number"
+    },
+    {
+      "key": "so_tien_thi_hanh_xong",
+      "label": "So Tien Thi Hanh Xong",
+      "type": "number"
+    },
+    {
+      "key": "ty_le_xong_ve_viec_pt",
+      "label": "Ty Le Xong Ve Viec Pt",
+      "type": "number"
+    },
+    {
+      "key": "ty_le_xong_ve_tien_pt",
+      "label": "Ty Le Xong Ve Tien Pt",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tinh_thanh": "Hà Nội",
+      "vung": "Đồng bằng sông Hồng",
+      "so_viec_thi_hanh_xong": 39430,
+      "so_tien_thi_hanh_xong": 25096.5,
+      "ty_le_xong_ve_viec_pt": 84.66,
+      "ty_le_xong_ve_tien_pt": 55.91
+    },
+    {
+      "tinh_thanh": "Bắc Ninh",
+      "vung": "Đồng bằng sông Hồng",
+      "so_viec_thi_hanh_xong": 17797,
+      "so_tien_thi_hanh_xong": 3117.2,
+      "ty_le_xong_ve_viec_pt": 85.02,
+      "ty_le_xong_ve_tien_pt": 52.14
+    },
+    {
+      "tinh_thanh": "Quảng Ninh",
+      "vung": "Đồng bằng sông Hồng",
+      "so_viec_thi_hanh_xong": 6627,
+      "so_tien_thi_hanh_xong": 1115.4,
+      "ty_le_xong_ve_viec_pt": 85.15,
+      "ty_le_xong_ve_tien_pt": 55.12
+    },
+    {
+      "tinh_thanh": "Hải Phòng",
+      "vung": "Đồng bằng sông Hồng",
+      "so_viec_thi_hanh_xong": 17608,
+      "so_tien_thi_hanh_xong": 3482.1,
+      "ty_le_xong_ve_viec_pt": 84.14,
+      "ty_le_xong_ve_tien_pt": 56.97
+    },
+    {
+      "tinh_thanh": "Hưng Yên",
+      "vung": "Đồng bằng sông Hồng",
+      "so_viec_thi_hanh_xong": 11512,
+      "so_tien_thi_hanh_xong": 1353.4,
+      "ty_le_xong_ve_viec_pt": 85.89,
+      "ty_le_xong_ve_tien_pt": 57.7
+    },
+    {
+      "tinh_thanh": "Ninh Bình",
+      "vung": "Đồng bằng sông Hồng",
+      "so_viec_thi_hanh_xong": 11902,
+      "so_tien_thi_hanh_xong": 1574.3,
+      "ty_le_xong_ve_viec_pt": 84.49,
+      "ty_le_xong_ve_tien_pt": 62.45
+    },
+    {
+      "tinh_thanh": "Cao Bằng",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 2866,
+      "so_tien_thi_hanh_xong": 111.7,
+      "ty_le_xong_ve_viec_pt": 90.15,
+      "ty_le_xong_ve_tien_pt": 57.6
+    },
+    {
+      "tinh_thanh": "Tuyên Quang",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 6296,
+      "so_tien_thi_hanh_xong": 254,
+      "ty_le_xong_ve_viec_pt": 87.52,
+      "ty_le_xong_ve_tien_pt": 38.39
+    },
+    {
+      "tinh_thanh": "Lào Cai",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 7591,
+      "so_tien_thi_hanh_xong": 443,
+      "ty_le_xong_ve_viec_pt": 88,
+      "ty_le_xong_ve_tien_pt": 56.46
+    },
+    {
+      "tinh_thanh": "Thái Nguyên",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 9402,
+      "so_tien_thi_hanh_xong": 1232.9,
+      "ty_le_xong_ve_viec_pt": 86.95,
+      "ty_le_xong_ve_tien_pt": 59.61
+    },
+    {
+      "tinh_thanh": "Lạng Sơn",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 3993,
+      "so_tien_thi_hanh_xong": 410.1,
+      "ty_le_xong_ve_viec_pt": 81.13,
+      "ty_le_xong_ve_tien_pt": 56.96
+    },
+    {
+      "tinh_thanh": "Phú Thọ",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 16541,
+      "so_tien_thi_hanh_xong": 1304.4,
+      "ty_le_xong_ve_viec_pt": 85.7,
+      "ty_le_xong_ve_tien_pt": 62.1
+    },
+    {
+      "tinh_thanh": "Điện Biên",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 2288,
+      "so_tien_thi_hanh_xong": 62.8,
+      "ty_le_xong_ve_viec_pt": 90.4,
+      "ty_le_xong_ve_tien_pt": 59.75
+    },
+    {
+      "tinh_thanh": "Lai Châu",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 1828,
+      "so_tien_thi_hanh_xong": 47.5,
+      "ty_le_xong_ve_viec_pt": 90.58,
+      "ty_le_xong_ve_tien_pt": 58.91
+    },
+    {
+      "tinh_thanh": "Sơn La",
+      "vung": "Trung du và miền núi phía Bắc",
+      "so_viec_thi_hanh_xong": 4213,
+      "so_tien_thi_hanh_xong": 280.8,
+      "ty_le_xong_ve_viec_pt": 84.41,
+      "ty_le_xong_ve_tien_pt": 59.61
+    },
+    {
+      "tinh_thanh": "Thanh Hóa",
+      "vung": "Bắc Trung Bộ",
+      "so_viec_thi_hanh_xong": 14695,
+      "so_tien_thi_hanh_xong": 1605.5,
+      "ty_le_xong_ve_viec_pt": 86.63,
+      "ty_le_xong_ve_tien_pt": 62.91
+    },
+    {
+      "tinh_thanh": "Nghệ An",
+      "vung": "Bắc Trung Bộ",
+      "so_viec_thi_hanh_xong": 15718,
+      "so_tien_thi_hanh_xong": 1059.9,
+      "ty_le_xong_ve_viec_pt": 85.7,
+      "ty_le_xong_ve_tien_pt": 54.22
+    },
+    {
+      "tinh_thanh": "Hà Tĩnh",
+      "vung": "Bắc Trung Bộ",
+      "so_viec_thi_hanh_xong": 3898,
+      "so_tien_thi_hanh_xong": 295.3,
+      "ty_le_xong_ve_viec_pt": 88.13,
+      "ty_le_xong_ve_tien_pt": 61.5
+    },
+    {
+      "tinh_thanh": "Quảng Trị",
+      "vung": "Bắc Trung Bộ",
+      "so_viec_thi_hanh_xong": 7522,
+      "so_tien_thi_hanh_xong": 1001.2,
+      "ty_le_xong_ve_viec_pt": 84.89,
+      "ty_le_xong_ve_tien_pt": 40.91
+    },
+    {
+      "tinh_thanh": "Huế",
+      "vung": "Bắc Trung Bộ",
+      "so_viec_thi_hanh_xong": 4879,
+      "so_tien_thi_hanh_xong": 1483.1,
+      "ty_le_xong_ve_viec_pt": 73.03,
+      "ty_le_xong_ve_tien_pt": 52.05
+    },
+    {
+      "tinh_thanh": "Đà Nẵng",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "so_viec_thi_hanh_xong": 18173,
+      "so_tien_thi_hanh_xong": 8284.3,
+      "ty_le_xong_ve_viec_pt": 85.27,
+      "ty_le_xong_ve_tien_pt": 63.83
+    },
+    {
+      "tinh_thanh": "Quảng Ngãi",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "so_viec_thi_hanh_xong": 8797,
+      "so_tien_thi_hanh_xong": 1330.2,
+      "ty_le_xong_ve_viec_pt": 84.16,
+      "ty_le_xong_ve_tien_pt": 59.98
+    },
+    {
+      "tinh_thanh": "Gia Lai",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "so_viec_thi_hanh_xong": 17121,
+      "so_tien_thi_hanh_xong": 2453.1,
+      "ty_le_xong_ve_viec_pt": 85.89,
+      "ty_le_xong_ve_tien_pt": 57.5
+    },
+    {
+      "tinh_thanh": "Khánh Hòa",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "so_viec_thi_hanh_xong": 13281,
+      "so_tien_thi_hanh_xong": 2932.1,
+      "ty_le_xong_ve_viec_pt": 84.65,
+      "ty_le_xong_ve_tien_pt": 60.5
+    },
+    {
+      "tinh_thanh": "Đắk Lắk",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "so_viec_thi_hanh_xong": 18238,
+      "so_tien_thi_hanh_xong": 1540.5,
+      "ty_le_xong_ve_viec_pt": 84.67,
+      "ty_le_xong_ve_tien_pt": 55.19
+    },
+    {
+      "tinh_thanh": "Lâm Đồng",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "so_viec_thi_hanh_xong": 25779,
+      "so_tien_thi_hanh_xong": 5809.4,
+      "ty_le_xong_ve_viec_pt": 84.89,
+      "ty_le_xong_ve_tien_pt": 59.13
+    },
+    {
+      "tinh_thanh": "Tây Ninh",
+      "vung": "Đông Nam Bộ",
+      "so_viec_thi_hanh_xong": 28763,
+      "so_tien_thi_hanh_xong": 4664.5,
+      "ty_le_xong_ve_viec_pt": 75.36,
+      "ty_le_xong_ve_tien_pt": 56.81
+    },
+    {
+      "tinh_thanh": "Đồng Nai",
+      "vung": "Đông Nam Bộ",
+      "so_viec_thi_hanh_xong": 28060,
+      "so_tien_thi_hanh_xong": 4176.6,
+      "ty_le_xong_ve_viec_pt": 84.18,
+      "ty_le_xong_ve_tien_pt": 56.46
+    },
+    {
+      "tinh_thanh": "TP. Hồ Chí Minh",
+      "vung": "Đông Nam Bộ",
+      "so_viec_thi_hanh_xong": 81977,
+      "so_tien_thi_hanh_xong": 55773.5,
+      "ty_le_xong_ve_viec_pt": 84.38,
+      "ty_le_xong_ve_tien_pt": 56.37
+    },
+    {
+      "tinh_thanh": "Vĩnh Long",
+      "vung": "Đồng bằng sông Cửu Long",
+      "so_viec_thi_hanh_xong": 28858,
+      "so_tien_thi_hanh_xong": 3843.1,
+      "ty_le_xong_ve_viec_pt": 84.35,
+      "ty_le_xong_ve_tien_pt": 55.65
+    },
+    {
+      "tinh_thanh": "Đồng Tháp",
+      "vung": "Đồng bằng sông Cửu Long",
+      "so_viec_thi_hanh_xong": 27537,
+      "so_tien_thi_hanh_xong": 2918.1,
+      "ty_le_xong_ve_viec_pt": 84.16,
+      "ty_le_xong_ve_tien_pt": 54.87
+    },
+    {
+      "tinh_thanh": "An Giang",
+      "vung": "Đồng bằng sông Cửu Long",
+      "so_viec_thi_hanh_xong": 29816,
+      "so_tien_thi_hanh_xong": 4939.1,
+      "ty_le_xong_ve_viec_pt": 84.38,
+      "ty_le_xong_ve_tien_pt": 56.92
+    },
+    {
+      "tinh_thanh": "Cần Thơ",
+      "vung": "Đồng bằng sông Cửu Long",
+      "so_viec_thi_hanh_xong": 23697,
+      "so_tien_thi_hanh_xong": 3784.9,
+      "ty_le_xong_ve_viec_pt": 84.64,
+      "ty_le_xong_ve_tien_pt": 53.43
+    },
+    {
+      "tinh_thanh": "Cà Mau",
+      "vung": "Đồng bằng sông Cửu Long",
+      "so_viec_thi_hanh_xong": 20181,
+      "so_tien_thi_hanh_xong": 2280.2,
+      "ty_le_xong_ve_viec_pt": 84.66,
+      "ty_le_xong_ve_tien_pt": 54.11
+    }
+  ],
+  "meta": {
+    "title": "Kết quả thi hành án dân sự phân theo địa phương – 34 tỉnh thành (2025) - Free Download",
+    "description": "Kết quả thi hành án dân sự năm 2025 của 34 tỉnh, thành phố: số việc thi hành xong, số tiền thi hành xong (đơn vị tính không ghi trong bảng nguồn) và tỷ lệ thi hành án xong về việc và về tiền (%), từ Cục Thống kê. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kết quả thi hành án dân sự phân theo địa phương – 34 tỉnh thành (2025) | ListBase",
+    "seo_description": "Download Kết quả thi hành án dân sự phân theo địa phương – 34 tỉnh thành (2025) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.52.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2"
+    ]
+  }
+}
