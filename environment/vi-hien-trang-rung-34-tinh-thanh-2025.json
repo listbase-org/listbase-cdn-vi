@@ -1,0 +1,328 @@
+{
+  "id": "vi-hien-trang-rung-34-tinh-thanh-2025",
+  "name": "Hiện trạng rừng và tỷ lệ che phủ rừng phân theo địa phương – 34 tỉnh thành (2025)",
+  "title": "Hiện trạng rừng và tỷ lệ che phủ rừng phân theo địa phương – 34 tỉnh thành (2025)",
+  "description": "Diện tích rừng có đến 31/12/2025 (nghìn ha) gồm rừng tự nhiên và rừng trồng, cùng tỷ lệ che phủ rừng (%) của 34 tỉnh, thành phố theo đơn vị hành chính mới sau sáp nhập, từ Cục Thống kê.",
+  "category": "environment",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.39.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.39.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "updated": "2026-11",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "tinh_thanh",
+      "label": "Tinh Thanh",
+      "type": "string"
+    },
+    {
+      "key": "vung",
+      "label": "Vung",
+      "type": "string"
+    },
+    {
+      "key": "tong_dien_tich_rung_nghin_ha",
+      "label": "Tong Dien Tich Rung Nghin Ha",
+      "type": "number"
+    },
+    {
+      "key": "rung_tu_nhien_nghin_ha",
+      "label": "Rung Tu Nhien Nghin Ha",
+      "type": "number"
+    },
+    {
+      "key": "rung_trong_nghin_ha",
+      "label": "Rung Trong Nghin Ha",
+      "type": "number"
+    },
+    {
+      "key": "ty_le_che_phu_rung_pt",
+      "label": "Ty Le Che Phu Rung Pt",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tinh_thanh": "Hà Nội",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_dien_tich_rung_nghin_ha": 18.79,
+      "rung_tu_nhien_nghin_ha": 7.616,
+      "rung_trong_nghin_ha": 11.14,
+      "ty_le_che_phu_rung_pt": 5.33
+    },
+    {
+      "tinh_thanh": "Bắc Ninh",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_dien_tich_rung_nghin_ha": 167.657,
+      "rung_tu_nhien_nghin_ha": 54.291,
+      "rung_trong_nghin_ha": 113.366,
+      "ty_le_che_phu_rung_pt": 31.16
+    },
+    {
+      "tinh_thanh": "Quảng Ninh",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_dien_tich_rung_nghin_ha": 368.079,
+      "rung_tu_nhien_nghin_ha": 119.617,
+      "rung_trong_nghin_ha": 248.449,
+      "ty_le_che_phu_rung_pt": 45.8
+    },
+    {
+      "tinh_thanh": "Hải Phòng",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_dien_tich_rung_nghin_ha": 22.24,
+      "rung_tu_nhien_nghin_ha": 12.865,
+      "rung_trong_nghin_ha": 9.385,
+      "ty_le_che_phu_rung_pt": 6.44
+    },
+    {
+      "tinh_thanh": "Hưng Yên",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_dien_tich_rung_nghin_ha": 4.084,
+      "rung_tu_nhien_nghin_ha": "",
+      "rung_trong_nghin_ha": 4.084,
+      "ty_le_che_phu_rung_pt": 1.54
+    },
+    {
+      "tinh_thanh": "Ninh Bình",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_dien_tich_rung_nghin_ha": 36.44,
+      "rung_tu_nhien_nghin_ha": 27.968,
+      "rung_trong_nghin_ha": 8.472,
+      "ty_le_che_phu_rung_pt": 8.9
+    },
+    {
+      "tinh_thanh": "Cao Bằng",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 380.781,
+      "rung_tu_nhien_nghin_ha": 349.197,
+      "rung_trong_nghin_ha": 31.584,
+      "ty_le_che_phu_rung_pt": 54.61
+    },
+    {
+      "tinh_thanh": "Tuyên Quang",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 907.406,
+      "rung_tu_nhien_nghin_ha": 624.202,
+      "rung_trong_nghin_ha": 283.204,
+      "ty_le_che_phu_rung_pt": 62.2
+    },
+    {
+      "tinh_thanh": "Lào Cai",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 860.494,
+      "rung_tu_nhien_nghin_ha": 466.716,
+      "rung_trong_nghin_ha": 393.778,
+      "ty_le_che_phu_rung_pt": 61.5
+    },
+    {
+      "tinh_thanh": "Thái Nguyên",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 552.191,
+      "rung_tu_nhien_nghin_ha": 329.917,
+      "rung_trong_nghin_ha": 222.274,
+      "ty_le_che_phu_rung_pt": 61.7
+    },
+    {
+      "tinh_thanh": "Lạng Sơn",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 603.94,
+      "rung_tu_nhien_nghin_ha": 219.149,
+      "rung_trong_nghin_ha": 384.791,
+      "ty_le_che_phu_rung_pt": 64.31
+    },
+    {
+      "tinh_thanh": "Phú Thọ",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 453.668,
+      "rung_tu_nhien_nghin_ha": 199.874,
+      "rung_trong_nghin_ha": 253.794,
+      "ty_le_che_phu_rung_pt": 43.37
+    },
+    {
+      "tinh_thanh": "Điện Biên",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 438.178,
+      "rung_tu_nhien_nghin_ha": 427.758,
+      "rung_trong_nghin_ha": 10.42,
+      "ty_le_che_phu_rung_pt": 45.52
+    },
+    {
+      "tinh_thanh": "Lai Châu",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 511.51,
+      "rung_tu_nhien_nghin_ha": 467.458,
+      "rung_trong_nghin_ha": 44.049,
+      "ty_le_che_phu_rung_pt": 53.88
+    },
+    {
+      "tinh_thanh": "Sơn La",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_dien_tich_rung_nghin_ha": 676.688,
+      "rung_tu_nhien_nghin_ha": 587.733,
+      "rung_trong_nghin_ha": 88.955,
+      "ty_le_che_phu_rung_pt": 47.43
+    },
+    {
+      "tinh_thanh": "Thanh Hóa",
+      "vung": "Bắc Trung Bộ",
+      "tong_dien_tich_rung_nghin_ha": 644.797,
+      "rung_tu_nhien_nghin_ha": 391.843,
+      "rung_trong_nghin_ha": 252.949,
+      "ty_le_che_phu_rung_pt": 54.09
+    },
+    {
+      "tinh_thanh": "Nghệ An",
+      "vung": "Bắc Trung Bộ",
+      "tong_dien_tich_rung_nghin_ha": 1065.714,
+      "rung_tu_nhien_nghin_ha": 790.5,
+      "rung_trong_nghin_ha": 275.274,
+      "ty_le_che_phu_rung_pt": 59.16
+    },
+    {
+      "tinh_thanh": "Hà Tĩnh",
+      "vung": "Bắc Trung Bộ",
+      "tong_dien_tich_rung_nghin_ha": 337.594,
+      "rung_tu_nhien_nghin_ha": 217.63,
+      "rung_trong_nghin_ha": 119.964,
+      "ty_le_che_phu_rung_pt": 52
+    },
+    {
+      "tinh_thanh": "Quảng Trị",
+      "vung": "Bắc Trung Bộ",
+      "tong_dien_tich_rung_nghin_ha": 840.376,
+      "rung_tu_nhien_nghin_ha": 595.952,
+      "rung_trong_nghin_ha": 244.424,
+      "ty_le_che_phu_rung_pt": 61.01
+    },
+    {
+      "tinh_thanh": "Huế",
+      "vung": "Bắc Trung Bộ",
+      "tong_dien_tich_rung_nghin_ha": 305.673,
+      "rung_tu_nhien_nghin_ha": 205.201,
+      "rung_trong_nghin_ha": 100.472,
+      "ty_le_che_phu_rung_pt": 57.15
+    },
+    {
+      "tinh_thanh": "Đà Nẵng",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_dien_tich_rung_nghin_ha": 745.027,
+      "rung_tu_nhien_nghin_ha": 503.388,
+      "rung_trong_nghin_ha": 241.639,
+      "ty_le_che_phu_rung_pt": 58.25
+    },
+    {
+      "tinh_thanh": "Quảng Ngãi",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_dien_tich_rung_nghin_ha": 966.901,
+      "rung_tu_nhien_nghin_ha": 659.059,
+      "rung_trong_nghin_ha": 307.85,
+      "ty_le_che_phu_rung_pt": 59.45
+    },
+    {
+      "tinh_thanh": "Gia Lai",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_dien_tich_rung_nghin_ha": 1032.517,
+      "rung_tu_nhien_nghin_ha": 692.091,
+      "rung_trong_nghin_ha": 340.426,
+      "ty_le_che_phu_rung_pt": 45.72
+    },
+    {
+      "tinh_thanh": "Khánh Hòa",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_dien_tich_rung_nghin_ha": 410.75,
+      "rung_tu_nhien_nghin_ha": 328.318,
+      "rung_trong_nghin_ha": 82.432,
+      "ty_le_che_phu_rung_pt": 47.19
+    },
+    {
+      "tinh_thanh": "Đắk Lắk",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_dien_tich_rung_nghin_ha": 776.509,
+      "rung_tu_nhien_nghin_ha": 530.868,
+      "rung_trong_nghin_ha": 245.65,
+      "ty_le_che_phu_rung_pt": 41.06
+    },
+    {
+      "tinh_thanh": "Lâm Đồng",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_dien_tich_rung_nghin_ha": 1128.884,
+      "rung_tu_nhien_nghin_ha": 930.149,
+      "rung_trong_nghin_ha": 198.728,
+      "ty_le_che_phu_rung_pt": 45.91
+    },
+    {
+      "tinh_thanh": "Tây Ninh",
+      "vung": "Đông Nam Bộ",
+      "tong_dien_tich_rung_nghin_ha": 85.328,
+      "rung_tu_nhien_nghin_ha": 47.436,
+      "rung_trong_nghin_ha": 37.892,
+      "ty_le_che_phu_rung_pt": 9.61
+    },
+    {
+      "tinh_thanh": "Đồng Nai",
+      "vung": "Đông Nam Bộ",
+      "tong_dien_tich_rung_nghin_ha": 335.585,
+      "rung_tu_nhien_nghin_ha": 179.546,
+      "rung_trong_nghin_ha": 156.039,
+      "ty_le_che_phu_rung_pt": 25.25
+    },
+    {
+      "tinh_thanh": "TP. Hồ Chí Minh",
+      "vung": "Đông Nam Bộ",
+      "tong_dien_tich_rung_nghin_ha": 72.72,
+      "rung_tu_nhien_nghin_ha": 35.25,
+      "rung_trong_nghin_ha": 37.517,
+      "ty_le_che_phu_rung_pt": 10.74
+    },
+    {
+      "tinh_thanh": "Vĩnh Long",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_dien_tich_rung_nghin_ha": 16.122,
+      "rung_tu_nhien_nghin_ha": 4.196,
+      "rung_trong_nghin_ha": 11.926,
+      "ty_le_che_phu_rung_pt": 2.3
+    },
+    {
+      "tinh_thanh": "Đồng Tháp",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_dien_tich_rung_nghin_ha": 7.745,
+      "rung_tu_nhien_nghin_ha": "",
+      "rung_trong_nghin_ha": 7.745,
+      "ty_le_che_phu_rung_pt": 1.23
+    },
+    {
+      "tinh_thanh": "An Giang",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_dien_tich_rung_nghin_ha": 88.392,
+      "rung_tu_nhien_nghin_ha": 59.025,
+      "rung_trong_nghin_ha": 29.367,
+      "ty_le_che_phu_rung_pt": 8.73
+    },
+    {
+      "tinh_thanh": "Cần Thơ",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_dien_tich_rung_nghin_ha": 13.394,
+      "rung_tu_nhien_nghin_ha": 1.723,
+      "rung_trong_nghin_ha": 11.671,
+      "ty_le_che_phu_rung_pt": 1.63
+    },
+    {
+      "tinh_thanh": "Cà Mau",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_dien_tich_rung_nghin_ha": 95.367,
+      "rung_tu_nhien_nghin_ha": 12.95,
+      "rung_trong_nghin_ha": 82.437,
+      "ty_le_che_phu_rung_pt": 9.31
+    }
+  ],
+  "meta": {
+    "title": "Hiện trạng rừng và tỷ lệ che phủ rừng phân theo địa phương – 34 tỉnh thành (2025) - Free Download",
+    "description": "Diện tích rừng có đến 31/12/2025 (nghìn ha) gồm rừng tự nhiên và rừng trồng, cùng tỷ lệ che phủ rừng (%) của 34 tỉnh, thành phố theo đơn vị hành chính mới sau sáp nhập, từ Cục Thống kê. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hiện trạng rừng và tỷ lệ che phủ rừng phân theo địa phương – 34 tỉnh thành (2025) | ListBase",
+    "seo_description": "Download Hiện trạng rừng và tỷ lệ che phủ rừng phân theo địa phương – 34 tỉnh thành (2025) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.39.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2"
+    ]
+  }
+}

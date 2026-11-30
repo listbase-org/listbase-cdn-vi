@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-11-27T02:20:59.757Z",
-  "total_datasets": 640,
-  "total_records": 133082,
+  "generated": "2026-11-30T02:30:58.833Z",
+  "total_datasets": 641,
+  "total_records": 133116,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -1936,6 +1936,33 @@
         "xlsx": {
           "name": "vi-cay-di-san_VI.xlsx",
           "size": 15237
+        }
+      }
+    },
+    {
+      "id": "vi-hien-trang-rung-34-tinh-thanh-2025",
+      "name": "Hiện trạng rừng và tỷ lệ che phủ rừng phân theo địa phương – 34 tỉnh thành (2025)",
+      "category": "environment",
+      "record_count": 34,
+      "columns": [
+        "tinh_thanh",
+        "vung",
+        "tong_dien_tich_rung_nghin_ha",
+        "rung_tu_nhien_nghin_ha",
+        "rung_trong_nghin_ha",
+        "ty_le_che_phu_rung_pt"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.39.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+      "updated": "2026-11",
+      "size": 11909,
+      "files": {
+        "csv": {
+          "name": "vi-hien-trang-rung-34-tinh-thanh-2025_VI.csv",
+          "size": 2912
+        },
+        "xlsx": {
+          "name": "vi-hien-trang-rung-34-tinh-thanh-2025_VI.xlsx",
+          "size": 8570
         }
       }
     },
