@@ -1,0 +1,358 @@
+{
+  "id": "vi-so-trang-trai-theo-linh-vuc-34-tinh-thanh-2025",
+  "name": "Số trang trại phân theo lĩnh vực sản xuất và địa phương – 34 tỉnh thành (2025)",
+  "title": "Số trang trại phân theo lĩnh vực sản xuất và địa phương – 34 tỉnh thành (2025)",
+  "description": "Số trang trại năm 2025 của 34 tỉnh, thành phố (đơn vị hành chính mới) chia theo lĩnh vực: trồng trọt, chăn nuôi, nuôi trồng thủy sản và trang trại khác, từ Cục Thống kê.",
+  "category": "agriculture",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.02.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.02.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "updated": "2026-11",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "tinh_thanh",
+      "label": "Tinh Thanh",
+      "type": "string"
+    },
+    {
+      "key": "vung",
+      "label": "Vung",
+      "type": "string"
+    },
+    {
+      "key": "tong_so_trang_trai",
+      "label": "Tong So Trang Trai",
+      "type": "number"
+    },
+    {
+      "key": "trang_trai_trong_trot",
+      "label": "Trang Trai Trong Trot",
+      "type": "number"
+    },
+    {
+      "key": "trang_trai_chan_nuoi",
+      "label": "Trang Trai Chan Nuoi",
+      "type": "number"
+    },
+    {
+      "key": "trang_trai_nuoi_trong_thuy_san",
+      "label": "Trang Trai Nuoi Trong Thuy San",
+      "type": "number"
+    },
+    {
+      "key": "trang_trai_khac",
+      "label": "Trang Trai Khac",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tinh_thanh": "Hà Nội",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_so_trang_trai": 1824,
+      "trang_trai_trong_trot": 28,
+      "trang_trai_chan_nuoi": 1605,
+      "trang_trai_nuoi_trong_thuy_san": 120,
+      "trang_trai_khac": 71
+    },
+    {
+      "tinh_thanh": "Bắc Ninh",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_so_trang_trai": 596,
+      "trang_trai_trong_trot": 44,
+      "trang_trai_chan_nuoi": 514,
+      "trang_trai_nuoi_trong_thuy_san": 9,
+      "trang_trai_khac": 29
+    },
+    {
+      "tinh_thanh": "Quảng Ninh",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_so_trang_trai": 147,
+      "trang_trai_trong_trot": 9,
+      "trang_trai_chan_nuoi": 57,
+      "trang_trai_nuoi_trong_thuy_san": 66,
+      "trang_trai_khac": 15
+    },
+    {
+      "tinh_thanh": "Hải Phòng",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_so_trang_trai": 1400,
+      "trang_trai_trong_trot": 70,
+      "trang_trai_chan_nuoi": 1191,
+      "trang_trai_nuoi_trong_thuy_san": 76,
+      "trang_trai_khac": 63
+    },
+    {
+      "tinh_thanh": "Hưng Yên",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_so_trang_trai": 1447,
+      "trang_trai_trong_trot": 43,
+      "trang_trai_chan_nuoi": 1230,
+      "trang_trai_nuoi_trong_thuy_san": 162,
+      "trang_trai_khac": 12
+    },
+    {
+      "tinh_thanh": "Ninh Bình",
+      "vung": "Đồng bằng sông Hồng",
+      "tong_so_trang_trai": 1029,
+      "trang_trai_trong_trot": 19,
+      "trang_trai_chan_nuoi": 802,
+      "trang_trai_nuoi_trong_thuy_san": 171,
+      "trang_trai_khac": 37
+    },
+    {
+      "tinh_thanh": "Tuyên Quang",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 253,
+      "trang_trai_trong_trot": 90,
+      "trang_trai_chan_nuoi": 133,
+      "trang_trai_nuoi_trong_thuy_san": 1,
+      "trang_trai_khac": 29
+    },
+    {
+      "tinh_thanh": "Lào Cai",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 76,
+      "trang_trai_trong_trot": 2,
+      "trang_trai_chan_nuoi": 72,
+      "trang_trai_nuoi_trong_thuy_san": 1,
+      "trang_trai_khac": 1
+    },
+    {
+      "tinh_thanh": "Thái Nguyên",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 868,
+      "trang_trai_trong_trot": 4,
+      "trang_trai_chan_nuoi": 856,
+      "trang_trai_nuoi_trong_thuy_san": "",
+      "trang_trai_khac": 8
+    },
+    {
+      "tinh_thanh": "Lạng Sơn",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 15,
+      "trang_trai_trong_trot": "",
+      "trang_trai_chan_nuoi": 15,
+      "trang_trai_nuoi_trong_thuy_san": "",
+      "trang_trai_khac": 0
+    },
+    {
+      "tinh_thanh": "Phú Thọ",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 1189,
+      "trang_trai_trong_trot": 72,
+      "trang_trai_chan_nuoi": 1045,
+      "trang_trai_nuoi_trong_thuy_san": 28,
+      "trang_trai_khac": 44
+    },
+    {
+      "tinh_thanh": "Điện Biên",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 1,
+      "trang_trai_trong_trot": "",
+      "trang_trai_chan_nuoi": 1,
+      "trang_trai_nuoi_trong_thuy_san": "",
+      "trang_trai_khac": 0
+    },
+    {
+      "tinh_thanh": "Lai Châu",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 6,
+      "trang_trai_trong_trot": 1,
+      "trang_trai_chan_nuoi": 4,
+      "trang_trai_nuoi_trong_thuy_san": "",
+      "trang_trai_khac": 1
+    },
+    {
+      "tinh_thanh": "Sơn La",
+      "vung": "Trung du và miền núi phía Bắc",
+      "tong_so_trang_trai": 237,
+      "trang_trai_trong_trot": 19,
+      "trang_trai_chan_nuoi": 218,
+      "trang_trai_nuoi_trong_thuy_san": "",
+      "trang_trai_khac": 0
+    },
+    {
+      "tinh_thanh": "Thanh Hóa",
+      "vung": "Bắc Trung Bộ",
+      "tong_so_trang_trai": 968,
+      "trang_trai_trong_trot": 133,
+      "trang_trai_chan_nuoi": 686,
+      "trang_trai_nuoi_trong_thuy_san": 95,
+      "trang_trai_khac": 54
+    },
+    {
+      "tinh_thanh": "Nghệ An",
+      "vung": "Bắc Trung Bộ",
+      "tong_so_trang_trai": 393,
+      "trang_trai_trong_trot": 23,
+      "trang_trai_chan_nuoi": 295,
+      "trang_trai_nuoi_trong_thuy_san": 21,
+      "trang_trai_khac": 54
+    },
+    {
+      "tinh_thanh": "Hà Tĩnh",
+      "vung": "Bắc Trung Bộ",
+      "tong_so_trang_trai": 217,
+      "trang_trai_trong_trot": 9,
+      "trang_trai_chan_nuoi": 195,
+      "trang_trai_nuoi_trong_thuy_san": 13,
+      "trang_trai_khac": 0
+    },
+    {
+      "tinh_thanh": "Quảng Trị",
+      "vung": "Bắc Trung Bộ",
+      "tong_so_trang_trai": 333,
+      "trang_trai_trong_trot": 19,
+      "trang_trai_chan_nuoi": 228,
+      "trang_trai_nuoi_trong_thuy_san": 31,
+      "trang_trai_khac": 55
+    },
+    {
+      "tinh_thanh": "Huế",
+      "vung": "Bắc Trung Bộ",
+      "tong_so_trang_trai": 48,
+      "trang_trai_trong_trot": 1,
+      "trang_trai_chan_nuoi": 36,
+      "trang_trai_nuoi_trong_thuy_san": 3,
+      "trang_trai_khac": 8
+    },
+    {
+      "tinh_thanh": "Đà Nẵng",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_so_trang_trai": 107,
+      "trang_trai_trong_trot": 4,
+      "trang_trai_chan_nuoi": 83,
+      "trang_trai_nuoi_trong_thuy_san": 3,
+      "trang_trai_khac": 17
+    },
+    {
+      "tinh_thanh": "Quảng Ngãi",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_so_trang_trai": 348,
+      "trang_trai_trong_trot": 205,
+      "trang_trai_chan_nuoi": 137,
+      "trang_trai_nuoi_trong_thuy_san": "",
+      "trang_trai_khac": 6
+    },
+    {
+      "tinh_thanh": "Gia Lai",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_so_trang_trai": 571,
+      "trang_trai_trong_trot": 302,
+      "trang_trai_chan_nuoi": 257,
+      "trang_trai_nuoi_trong_thuy_san": 6,
+      "trang_trai_khac": 6
+    },
+    {
+      "tinh_thanh": "Khánh Hòa",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_so_trang_trai": 339,
+      "trang_trai_trong_trot": 48,
+      "trang_trai_chan_nuoi": 188,
+      "trang_trai_nuoi_trong_thuy_san": 40,
+      "trang_trai_khac": 63
+    },
+    {
+      "tinh_thanh": "Đắk Lắk",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_so_trang_trai": 2685,
+      "trang_trai_trong_trot": 1828,
+      "trang_trai_chan_nuoi": 807,
+      "trang_trai_nuoi_trong_thuy_san": 2,
+      "trang_trai_khac": 48
+    },
+    {
+      "tinh_thanh": "Lâm Đồng",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "tong_so_trang_trai": 3607,
+      "trang_trai_trong_trot": 2999,
+      "trang_trai_chan_nuoi": 567,
+      "trang_trai_nuoi_trong_thuy_san": 20,
+      "trang_trai_khac": 21
+    },
+    {
+      "tinh_thanh": "Tây Ninh",
+      "vung": "Đông Nam Bộ",
+      "tong_so_trang_trai": 1337,
+      "trang_trai_trong_trot": 1011,
+      "trang_trai_chan_nuoi": 248,
+      "trang_trai_nuoi_trong_thuy_san": 72,
+      "trang_trai_khac": 6
+    },
+    {
+      "tinh_thanh": "Đồng Nai",
+      "vung": "Đông Nam Bộ",
+      "tong_so_trang_trai": 2626,
+      "trang_trai_trong_trot": 1544,
+      "trang_trai_chan_nuoi": 979,
+      "trang_trai_nuoi_trong_thuy_san": 61,
+      "trang_trai_khac": 42
+    },
+    {
+      "tinh_thanh": "TP. Hồ Chí Minh",
+      "vung": "Đông Nam Bộ",
+      "tong_so_trang_trai": 1101,
+      "trang_trai_trong_trot": 192,
+      "trang_trai_chan_nuoi": 834,
+      "trang_trai_nuoi_trong_thuy_san": 36,
+      "trang_trai_khac": 39
+    },
+    {
+      "tinh_thanh": "Vĩnh Long",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_so_trang_trai": 1149,
+      "trang_trai_trong_trot": 47,
+      "trang_trai_chan_nuoi": 290,
+      "trang_trai_nuoi_trong_thuy_san": 811,
+      "trang_trai_khac": 1
+    },
+    {
+      "tinh_thanh": "Đồng Tháp",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_so_trang_trai": 886,
+      "trang_trai_trong_trot": 441,
+      "trang_trai_chan_nuoi": 324,
+      "trang_trai_nuoi_trong_thuy_san": 119,
+      "trang_trai_khac": 2
+    },
+    {
+      "tinh_thanh": "An Giang",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_so_trang_trai": 1545,
+      "trang_trai_trong_trot": 1342,
+      "trang_trai_chan_nuoi": 39,
+      "trang_trai_nuoi_trong_thuy_san": 152,
+      "trang_trai_khac": 12
+    },
+    {
+      "tinh_thanh": "Cần Thơ",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_so_trang_trai": 677,
+      "trang_trai_trong_trot": 297,
+      "trang_trai_chan_nuoi": 81,
+      "trang_trai_nuoi_trong_thuy_san": 295,
+      "trang_trai_khac": 4
+    },
+    {
+      "tinh_thanh": "Cà Mau",
+      "vung": "Đồng bằng sông Cửu Long",
+      "tong_so_trang_trai": 562,
+      "trang_trai_trong_trot": 30,
+      "trang_trai_chan_nuoi": 2,
+      "trang_trai_nuoi_trong_thuy_san": 530,
+      "trang_trai_khac": 0
+    }
+  ],
+  "meta": {
+    "title": "Số trang trại phân theo lĩnh vực sản xuất và địa phương – 34 tỉnh thành (2025) - Free Download",
+    "description": "Số trang trại năm 2025 của 34 tỉnh, thành phố (đơn vị hành chính mới) chia theo lĩnh vực: trồng trọt, chăn nuôi, nuôi trồng thủy sản và trang trại khác, từ Cục Thống kê. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Số trang trại phân theo lĩnh vực sản xuất và địa phương – 34 tỉnh thành (2025) | ListBase",
+    "seo_description": "Download Số trang trại phân theo lĩnh vực sản xuất và địa phương – 34 tỉnh thành (2025) — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.02.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2"
+    ]
+  }
+}

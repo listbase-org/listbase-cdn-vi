@@ -1,12 +1,12 @@
 {
   "lang": "vi",
-  "generated": "2026-11-30T02:31:07.382Z",
-  "total_datasets": 642,
-  "total_records": 133150,
+  "generated": "2026-11-30T02:31:16.161Z",
+  "total_datasets": 643,
+  "total_records": 133183,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -420,6 +420,34 @@
         "xlsx": {
           "name": "vi-san-luong-thuy-san-theo-tinh_VI.xlsx",
           "size": 15109
+        }
+      }
+    },
+    {
+      "id": "vi-so-trang-trai-theo-linh-vuc-34-tinh-thanh-2025",
+      "name": "Số trang trại phân theo lĩnh vực sản xuất và địa phương – 34 tỉnh thành (2025)",
+      "category": "agriculture",
+      "record_count": 33,
+      "columns": [
+        "tinh_thanh",
+        "vung",
+        "tong_so_trang_trai",
+        "trang_trai_trong_trot",
+        "trang_trai_chan_nuoi",
+        "trang_trai_nuoi_trong_thuy_san",
+        "trang_trai_khac"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.02.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+      "updated": "2026-11",
+      "size": 12152,
+      "files": {
+        "csv": {
+          "name": "vi-so-trang-trai-theo-linh-vuc-34-tinh-thanh-2025_VI.csv",
+          "size": 2543
+        },
+        "xlsx": {
+          "name": "vi-so-trang-trai-theo-linh-vuc-34-tinh-thanh-2025_VI.xlsx",
+          "size": 8380
         }
       }
     },
