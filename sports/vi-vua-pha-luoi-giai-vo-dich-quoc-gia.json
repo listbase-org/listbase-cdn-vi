@@ -1,0 +1,456 @@
+{
+  "id": "vi-vua-pha-luoi-giai-vo-dich-quoc-gia",
+  "name": "Vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam qua các mùa",
+  "title": "Vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam qua các mùa",
+  "description": "Danh sách cầu thủ đoạt danh hiệu vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam (V.League 1) qua từng mùa giải từ năm 1980, kèm đội bóng, số bàn thắng, số trận và tỷ lệ bàn/trận.",
+  "category": "sports",
+  "source": "https://vi.wikipedia.org/wiki/Số_liệu_thống_kê_và_kỷ_lục_Giải_bóng_đá_Vô_địch_Quốc_gia_Việt_Nam",
+  "source_url": "https://vi.wikipedia.org/wiki/Số_liệu_thống_kê_và_kỷ_lục_Giải_bóng_đá_Vô_địch_Quốc_gia_Việt_Nam",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "mua_giai",
+      "label": "Mua Giai",
+      "type": "number"
+    },
+    {
+      "key": "cau_thu",
+      "label": "Cau Thu",
+      "type": "string"
+    },
+    {
+      "key": "doi_bong",
+      "label": "Doi Bong",
+      "type": "string"
+    },
+    {
+      "key": "ban_thang",
+      "label": "Ban Thang",
+      "type": "number"
+    },
+    {
+      "key": "tran_dau",
+      "label": "Tran Dau",
+      "type": "number"
+    },
+    {
+      "key": "ty_le_ban_tran",
+      "label": "Ty Le Ban Tran",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "mua_giai": "1980",
+      "cau_thu": "Lê Văn Đặng",
+      "doi_bong": "Công an Hà Nội",
+      "ban_thang": 10,
+      "tran_dau": 12,
+      "ty_le_ban_tran": 0.83
+    },
+    {
+      "mua_giai": "1981–82",
+      "cau_thu": "Võ Thành Sơn",
+      "doi_bong": "Sở Công nghiệp Thành phố Hồ Chí Minh",
+      "ban_thang": 15,
+      "tran_dau": 19,
+      "ty_le_ban_tran": 0.79
+    },
+    {
+      "mua_giai": "1982–83",
+      "cau_thu": "Nguyễn Cao Cường",
+      "doi_bong": "Câu lạc bộ Quân đội",
+      "ban_thang": 24,
+      "tran_dau": 23,
+      "ty_le_ban_tran": 1.04
+    },
+    {
+      "mua_giai": "1984",
+      "cau_thu": "Nguyễn Văn Dũng",
+      "doi_bong": "Công nghiệp Hà Nam Ninh",
+      "ban_thang": 15,
+      "tran_dau": 15,
+      "ty_le_ban_tran": 1
+    },
+    {
+      "mua_giai": "1985",
+      "cau_thu": "Nguyễn Văn Dũng",
+      "doi_bong": "Công nghiệp Hà Nam Ninh",
+      "ban_thang": 15,
+      "tran_dau": 16,
+      "ty_le_ban_tran": 0.94
+    },
+    {
+      "mua_giai": "1986",
+      "cau_thu": "Nguyễn Văn Dũng",
+      "doi_bong": "Công nghiệp Hà Nam Ninh",
+      "ban_thang": 12,
+      "tran_dau": 17,
+      "ty_le_ban_tran": 0.71
+    },
+    {
+      "mua_giai": "1986",
+      "cau_thu": "Nguyễn Trung Hải",
+      "doi_bong": "Sở Công nghiệp Thành phố Hồ Chí Minh",
+      "ban_thang": 12,
+      "tran_dau": 17,
+      "ty_le_ban_tran": 0.71
+    },
+    {
+      "mua_giai": "1987",
+      "cau_thu": "Lưu Tấn Liêm",
+      "doi_bong": "Hải Quan",
+      "ban_thang": 15,
+      "tran_dau": 20,
+      "ty_le_ban_tran": 0.75
+    },
+    {
+      "mua_giai": "1989",
+      "cau_thu": "Hà Vương Ngầu Nại",
+      "doi_bong": "Cảng Sài Gòn",
+      "ban_thang": 10,
+      "tran_dau": 15,
+      "ty_le_ban_tran": 0.67
+    },
+    {
+      "mua_giai": "1990",
+      "cau_thu": "Nguyễn Hồng Sơn",
+      "doi_bong": "Câu lạc bộ Quân đội",
+      "ban_thang": 10,
+      "tran_dau": 15,
+      "ty_le_ban_tran": 0.67
+    },
+    {
+      "mua_giai": "1991",
+      "cau_thu": "Hà Vương Ngầu Nại",
+      "doi_bong": "Cảng Sài Gòn",
+      "ban_thang": 10,
+      "tran_dau": 15,
+      "ty_le_ban_tran": 0.67
+    },
+    {
+      "mua_giai": "1992",
+      "cau_thu": "Trần Minh Toàn",
+      "doi_bong": "Quảng Nam – Đà Nẵng",
+      "ban_thang": 6,
+      "tran_dau": 12,
+      "ty_le_ban_tran": 0.5
+    },
+    {
+      "mua_giai": "1993–94",
+      "cau_thu": "Nguyễn Công Long",
+      "doi_bong": "Bình Định",
+      "ban_thang": 12,
+      "tran_dau": 10,
+      "ty_le_ban_tran": 1.2
+    },
+    {
+      "mua_giai": "1993–94",
+      "cau_thu": "Bùi Sỹ Thành",
+      "doi_bong": "Long An",
+      "ban_thang": 12,
+      "tran_dau": 11,
+      "ty_le_ban_tran": 1.09
+    },
+    {
+      "mua_giai": "1995",
+      "cau_thu": "Trần Minh Chiến",
+      "doi_bong": "Công an Thành phố Hồ Chí Minh",
+      "ban_thang": 14,
+      "tran_dau": 15,
+      "ty_le_ban_tran": 0.93
+    },
+    {
+      "mua_giai": "1996",
+      "cau_thu": "Lê Huỳnh Đức",
+      "doi_bong": "Công an Thành phố Hồ Chí Minh",
+      "ban_thang": 25,
+      "tran_dau": 27,
+      "ty_le_ban_tran": 0.93
+    },
+    {
+      "mua_giai": "1997",
+      "cau_thu": "Lê Huỳnh Đức",
+      "doi_bong": "Công an Thành phố Hồ Chí Minh",
+      "ban_thang": 16,
+      "tran_dau": 22,
+      "ty_le_ban_tran": 0.73
+    },
+    {
+      "mua_giai": "1998",
+      "cau_thu": "Nguyễn Văn Dũng",
+      "doi_bong": "Nam Định",
+      "ban_thang": 17,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.65
+    },
+    {
+      "mua_giai": "Tập huấn 1999",
+      "cau_thu": "Vũ Minh Hiếu",
+      "doi_bong": "Công an Hà Nội",
+      "ban_thang": 8,
+      "tran_dau": 8,
+      "ty_le_ban_tran": 1
+    },
+    {
+      "mua_giai": "1999–00",
+      "cau_thu": "Văn Sỹ Thủy",
+      "doi_bong": "Sông Lam Nghệ An",
+      "ban_thang": 14,
+      "tran_dau": 24,
+      "ty_le_ban_tran": 0.58
+    },
+    {
+      "mua_giai": "2000–01",
+      "cau_thu": "Đặng Đạo",
+      "doi_bong": "Khánh Hòa",
+      "ban_thang": 11,
+      "tran_dau": 18,
+      "ty_le_ban_tran": 0.61
+    },
+    {
+      "mua_giai": "2001–02",
+      "cau_thu": "Hồ Văn Lợi",
+      "doi_bong": "Cảng Sài Gòn",
+      "ban_thang": 9,
+      "tran_dau": 18,
+      "ty_le_ban_tran": 0.5
+    },
+    {
+      "mua_giai": "2003",
+      "cau_thu": "Emeka Achilefu",
+      "doi_bong": "Nam Định",
+      "ban_thang": 11,
+      "tran_dau": 22,
+      "ty_le_ban_tran": 0.5
+    },
+    {
+      "mua_giai": "2004",
+      "cau_thu": "Amaobi Uzowuru",
+      "doi_bong": "Sông Đà Nam Định",
+      "ban_thang": 15,
+      "tran_dau": 22,
+      "ty_le_ban_tran": 0.68
+    },
+    {
+      "mua_giai": "2005",
+      "cau_thu": "Kesley Alves",
+      "doi_bong": "Bình Dương",
+      "ban_thang": 21,
+      "tran_dau": 22,
+      "ty_le_ban_tran": 0.95
+    },
+    {
+      "mua_giai": "2006",
+      "cau_thu": "Elenildo de Jesus",
+      "doi_bong": "Thép Miền Nam – Cảng Sài Gòn",
+      "ban_thang": 18,
+      "tran_dau": 24,
+      "ty_le_ban_tran": 0.75
+    },
+    {
+      "mua_giai": "2007",
+      "cau_thu": "Jose Emidio de Almeida",
+      "doi_bong": "Đà Nẵng",
+      "ban_thang": 16,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.62
+    },
+    {
+      "mua_giai": "2008",
+      "cau_thu": "Jose Emidio de Almeida",
+      "doi_bong": "SHB Đà Nẵng",
+      "ban_thang": 23,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.89
+    },
+    {
+      "mua_giai": "2009",
+      "cau_thu": "Gastón Merlo",
+      "doi_bong": "SHB Đà Nẵng",
+      "ban_thang": 15,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.58
+    },
+    {
+      "mua_giai": "2009",
+      "cau_thu": "Lazaro de Souza",
+      "doi_bong": "Quân khu 4",
+      "ban_thang": 15,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.58
+    },
+    {
+      "mua_giai": "2010",
+      "cau_thu": "Gastón Merlo",
+      "doi_bong": "SHB Đà Nẵng",
+      "ban_thang": 19,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.76
+    },
+    {
+      "mua_giai": "2011",
+      "cau_thu": "Gastón Merlo",
+      "doi_bong": "SHB Đà Nẵng",
+      "ban_thang": 22,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.85
+    },
+    {
+      "mua_giai": "2012",
+      "cau_thu": "Timothy Anjembe",
+      "doi_bong": "Hà Nội T&T",
+      "ban_thang": 17,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.65
+    },
+    {
+      "mua_giai": "2013",
+      "cau_thu": "Samson Kayode Olaleye",
+      "doi_bong": "Hà Nội T&T",
+      "ban_thang": 14,
+      "tran_dau": 22,
+      "ty_le_ban_tran": 0.64
+    },
+    {
+      "mua_giai": "2013",
+      "cau_thu": "Gonzalo Damian Marronkle",
+      "doi_bong": "Hà Nội T&T",
+      "ban_thang": 14,
+      "tran_dau": 22,
+      "ty_le_ban_tran": 0.64
+    },
+    {
+      "mua_giai": "2014",
+      "cau_thu": "Hoàng Vũ Samson",
+      "doi_bong": "Hà Nội T&T",
+      "ban_thang": 23,
+      "tran_dau": 24,
+      "ty_le_ban_tran": 0.96
+    },
+    {
+      "mua_giai": "2015",
+      "cau_thu": "Patiyo Tambwe",
+      "doi_bong": "QNK Quảng Nam",
+      "ban_thang": 18,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.69
+    },
+    {
+      "mua_giai": "2016",
+      "cau_thu": "Gastón Merlo",
+      "doi_bong": "SHB Đà Nẵng",
+      "ban_thang": 24,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.92
+    },
+    {
+      "mua_giai": "2017",
+      "cau_thu": "Nguyễn Anh Đức",
+      "doi_bong": "Becamex Bình Dương",
+      "ban_thang": 17,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.65
+    },
+    {
+      "mua_giai": "2018",
+      "cau_thu": "Ganiyu Bolayi Oseni",
+      "doi_bong": "Hà Nội",
+      "ban_thang": 17,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.65
+    },
+    {
+      "mua_giai": "2019",
+      "cau_thu": "Pape Omar Faye",
+      "doi_bong": "Hà Nội",
+      "ban_thang": 15,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.58
+    },
+    {
+      "mua_giai": "2019",
+      "cau_thu": "Bruno Cantanhede",
+      "doi_bong": "Viettel",
+      "ban_thang": 15,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.58
+    },
+    {
+      "mua_giai": "2020",
+      "cau_thu": "Rimario Gordon",
+      "doi_bong": "Hà Nội",
+      "ban_thang": 12,
+      "tran_dau": 20,
+      "ty_le_ban_tran": 0.6
+    },
+    {
+      "mua_giai": "2020",
+      "cau_thu": "Pedro Paulo",
+      "doi_bong": "Sài Gòn",
+      "ban_thang": 12,
+      "tran_dau": 20,
+      "ty_le_ban_tran": 0.6
+    },
+    {
+      "mua_giai": "2022",
+      "cau_thu": "Rimario Gordon",
+      "doi_bong": "Hải Phòng",
+      "ban_thang": 17,
+      "tran_dau": 24,
+      "ty_le_ban_tran": 0.71
+    },
+    {
+      "mua_giai": "2023",
+      "cau_thu": "Rafaelson",
+      "doi_bong": "TopenLand Bình Định",
+      "ban_thang": 16,
+      "tran_dau": 20,
+      "ty_le_ban_tran": 0.8
+    },
+    {
+      "mua_giai": "2023–24",
+      "cau_thu": "Rafaelson",
+      "doi_bong": "Thép Xanh Nam Định",
+      "ban_thang": 31,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 1.19
+    },
+    {
+      "mua_giai": "2024–25",
+      "cau_thu": "Lucão do Break",
+      "doi_bong": "Hải Phòng",
+      "ban_thang": 14,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.54
+    },
+    {
+      "mua_giai": "2024–25",
+      "cau_thu": "Alan Grafite",
+      "doi_bong": "Công an Hà Nội",
+      "ban_thang": 14,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.54
+    },
+    {
+      "mua_giai": "2025–26",
+      "cau_thu": "Alan Grafite",
+      "doi_bong": "Công an Hà Nội",
+      "ban_thang": 16,
+      "tran_dau": 26,
+      "ty_le_ban_tran": 0.64
+    }
+  ],
+  "meta": {
+    "title": "Vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam qua các mùa - Free Download",
+    "description": "Danh sách cầu thủ đoạt danh hiệu vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam (V.League 1) qua từng mùa giải từ năm 1980, kèm đội bóng, số bàn thắng, số trận và tỷ lệ bàn/trận. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam qua các mùa | ListBase",
+    "seo_description": "Download Vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam qua các mùa — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Số_liệu_thống_kê_và_kỷ_lục_Giải_bóng_đá_Vô_địch_Quốc_gia_Việt_Nam"
+    ]
+  }
+}

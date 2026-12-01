@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-01T02:19:12.806Z",
-  "total_datasets": 645,
-  "total_records": 133212,
+  "generated": "2026-12-01T02:19:21.995Z",
+  "total_datasets": 646,
+  "total_records": 133262,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -15452,6 +15452,33 @@
         "xlsx": {
           "name": "vi-viet-nam-tai-sea-games_VI.xlsx",
           "size": 8042
+        }
+      }
+    },
+    {
+      "id": "vi-vua-pha-luoi-giai-vo-dich-quoc-gia",
+      "name": "Vua phá lưới Giải bóng đá Vô địch Quốc gia Việt Nam qua các mùa",
+      "category": "sports",
+      "record_count": 50,
+      "columns": [
+        "mua_giai",
+        "cau_thu",
+        "doi_bong",
+        "ban_thang",
+        "tran_dau",
+        "ty_le_ban_tran"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Số_liệu_thống_kê_và_kỷ_lục_Giải_bóng_đá_Vô_địch_Quốc_gia_Việt_Nam",
+      "updated": "2026-12",
+      "size": 12059,
+      "files": {
+        "csv": {
+          "name": "vi-vua-pha-luoi-giai-vo-dich-quoc-gia_VI.csv",
+          "size": 3383
+        },
+        "xlsx": {
+          "name": "vi-vua-pha-luoi-giai-vo-dich-quoc-gia_VI.xlsx",
+          "size": 9152
         }
       }
     },
