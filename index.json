@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-11-30T02:31:16.161Z",
-  "total_datasets": 643,
-  "total_records": 133183,
+  "generated": "2026-12-01T02:19:03.981Z",
+  "total_datasets": 644,
+  "total_records": 133190,
   "categories": [
     {
       "id": "agriculture",
@@ -102,7 +102,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -19324,6 +19324,30 @@
         "xlsx": {
           "name": "units-temperatures_VI.xlsx",
           "size": 9204
+        }
+      }
+    },
+    {
+      "id": "vi-don-vi-co-ban-si",
+      "name": "Bảy đơn vị cơ bản SI",
+      "category": "units",
+      "record_count": 7,
+      "columns": [
+        "ten",
+        "ky_hieu",
+        "dai_luong"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Hệ_đo_lường_quốc_tế",
+      "updated": "2026-12",
+      "size": 2161,
+      "files": {
+        "csv": {
+          "name": "vi-don-vi-co-ban-si_VI.csv",
+          "size": 258
+        },
+        "xlsx": {
+          "name": "vi-don-vi-co-ban-si_VI.xlsx",
+          "size": 6948
         }
       }
     },

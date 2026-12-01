@@ -1,0 +1,76 @@
+{
+  "id": "vi-don-vi-co-ban-si",
+  "name": "Bảy đơn vị cơ bản SI",
+  "title": "Bảy đơn vị cơ bản SI",
+  "description": "Bảy đơn vị cơ bản của Hệ đo lường quốc tế (SI) với tên gọi tiếng Việt, ký hiệu và đại lượng đo.",
+  "category": "units",
+  "source": "https://vi.wikipedia.org/wiki/Hệ_đo_lường_quốc_tế",
+  "source_url": "https://vi.wikipedia.org/wiki/Hệ_đo_lường_quốc_tế",
+  "updated": "2026-12",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "ten",
+      "label": "Ten",
+      "type": "string"
+    },
+    {
+      "key": "ky_hieu",
+      "label": "Ky Hieu",
+      "type": "string"
+    },
+    {
+      "key": "dai_luong",
+      "label": "Dai Luong",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ten": "giây",
+      "ky_hieu": "s",
+      "dai_luong": "Thời gian"
+    },
+    {
+      "ten": "mét",
+      "ky_hieu": "m",
+      "dai_luong": "Chiều dài"
+    },
+    {
+      "ten": "kilogram",
+      "ky_hieu": "kg",
+      "dai_luong": "Khối lượng"
+    },
+    {
+      "ten": "ampe",
+      "ky_hieu": "A",
+      "dai_luong": "Cường độ dòng điện"
+    },
+    {
+      "ten": "kelvin",
+      "ky_hieu": "K",
+      "dai_luong": "Nhiệt độ"
+    },
+    {
+      "ten": "mol",
+      "ky_hieu": "mol",
+      "dai_luong": "Số hạt"
+    },
+    {
+      "ten": "candela",
+      "ky_hieu": "cd",
+      "dai_luong": "Cường độ chiếu sáng"
+    }
+  ],
+  "meta": {
+    "title": "Bảy đơn vị cơ bản SI - Free Download",
+    "description": "Bảy đơn vị cơ bản của Hệ đo lường quốc tế (SI) với tên gọi tiếng Việt, ký hiệu và đại lượng đo. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bảy đơn vị cơ bản SI | ListBase",
+    "seo_description": "Download Bảy đơn vị cơ bản SI — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Hệ_đo_lường_quốc_tế"
+    ]
+  }
+}
