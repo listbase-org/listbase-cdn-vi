@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-01T02:19:03.981Z",
-  "total_datasets": 644,
-  "total_records": 133190,
+  "generated": "2026-12-01T02:19:12.806Z",
+  "total_datasets": 645,
+  "total_records": 133212,
   "categories": [
     {
       "id": "agriculture",
@@ -102,7 +102,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -19404,6 +19404,32 @@
         "xlsx": {
           "name": "vi-don-vi-do-luong-co_VI.xlsx",
           "size": 9331
+        }
+      }
+    },
+    {
+      "id": "vi-don-vi-ngoai-si",
+      "name": "Các đơn vị đo ngoài hệ SI",
+      "category": "units",
+      "record_count": 22,
+      "columns": [
+        "ten",
+        "ky_hieu",
+        "dai_luong",
+        "tuong_duong_si",
+        "nhom"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Hệ_đo_lường_quốc_tế",
+      "updated": "2026-12",
+      "size": 7642,
+      "files": {
+        "csv": {
+          "name": "vi-don-vi-ngoai-si_VI.csv",
+          "size": 3427
+        },
+        "xlsx": {
+          "name": "vi-don-vi-ngoai-si_VI.xlsx",
+          "size": 8084
         }
       }
     },
