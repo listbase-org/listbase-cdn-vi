@@ -1,0 +1,556 @@
+{
+  "id": "vi-ho-tai-ha-noi",
+  "name": "Danh sách hồ tại Hà Nội",
+  "title": "Danh sách hồ tại Hà Nội",
+  "description": "Các hồ nước tại Hà Nội, xếp theo quận/huyện/thị xã (đơn vị hành chính cấp huyện cũ, trước khi bỏ cấp huyện năm 2025), kèm ghi chú.",
+  "category": "geography",
+  "source": "https://vi.wikipedia.org/wiki/Danh_sách_hồ_tại_Hà_Nội",
+  "source_url": "https://vi.wikipedia.org/wiki/Danh_sách_hồ_tại_Hà_Nội",
+  "updated": "2026-12",
+  "record_count": 103,
+  "columns": [
+    {
+      "key": "ho",
+      "label": "Ho",
+      "type": "string"
+    },
+    {
+      "key": "quan_huyen_cu",
+      "label": "Quan Huyen Cu",
+      "type": "string"
+    },
+    {
+      "key": "ghi_chu",
+      "label": "Ghi Chu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ho": "Hồ Bách Thảo",
+      "quan_huyen_cu": "Ba Đình",
+      "ghi_chu": "Cụm hai hồ nước nhỏ nằm trong Vườn bách thảo Hà Nội"
+    },
+    {
+      "ho": "Hồ Trúc Bạch",
+      "quan_huyen_cu": "Ba Đình",
+      "ghi_chu": "Nằm phía đông nam hồ Tây, từng là một phần hồ Tây"
+    },
+    {
+      "ho": "Hồ Giảng Võ",
+      "quan_huyen_cu": "Ba Đình",
+      "ghi_chu": "Nằm giữa phố Ngọc Khánh và Trần Huy Liệu"
+    },
+    {
+      "ho": "Hồ Thủ Lệ",
+      "quan_huyen_cu": "Ba Đình",
+      "ghi_chu": "Nằm giữa phố Kim Mã, phố Đào Tấn và phố Nguyễn Văn Ngọc, là hồ điều hòa của công viên Thủ Lệ"
+    },
+    {
+      "ho": "Hồ Ngọc Khánh",
+      "quan_huyen_cu": "Ba Đình",
+      "ghi_chu": "Nằm giữa đường Nguyễn Chí Thanh, phố Phạm Huy Thông và ngõ 535 phố Kim Mã"
+    },
+    {
+      "ho": "Hồ Thành Công",
+      "quan_huyen_cu": "Ba Đình",
+      "ghi_chu": "Nằm giữa phố Thành Công, phố Láng Hạ, phố Huỳnh Thúc Kháng và phố Nguyên Hồng"
+    },
+    {
+      "ho": "Hồ Hữu Tiệp",
+      "quan_huyen_cu": "Ba Đình",
+      "ghi_chu": "Là di tích lịch sử, nằm ở Ngọc Hà, tại đây vẫn còn một phần của chiếc máy bay B-52 bị bắn rơi năm 1972"
+    },
+    {
+      "ho": "Hồ Nghĩa Đô",
+      "quan_huyen_cu": "Cầu Giấy",
+      "ghi_chu": "Nằm trong khuôn viên công viên Nghĩa Đô trên đường Nguyễn Văn Huyên"
+    },
+    {
+      "ho": "Ao Cầu",
+      "quan_huyen_cu": "Cầu Giấy",
+      "ghi_chu": "Một trong những ao hiếm hoi còn sót lại ở trung tâm Hà Nội. Ao nằm trong làng An Phú tại ngõ 5 đường Hoàng Quốc Việt, nổi tiếng với những điển tích là nơi xuất thân của một sĩ tử thời nhà Trần đỗ Trạng có hiệu là Đặng Huy Phong"
+    },
+    {
+      "ho": "Hồ Dịch Vọng",
+      "quan_huyen_cu": "Cầu Giấy",
+      "ghi_chu": "Nằm trong công viên Cầu Giấy thuộc phường Dịch Vọng, nằm cạnh phố Thành Thái và phố Trần Thái Tông"
+    },
+    {
+      "ho": "Hồ Hoàng Cầu (hồ Đống Đa)",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm giữa phố Hoàng Cầu, phố Đặng Tiến Đông và phố Mai Anh Tuấn"
+    },
+    {
+      "ho": "Hồ Ba Mẫu",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm bên cạnh hồ Bảy Mẫu ở công viên Thống Nhất"
+    },
+    {
+      "ho": "Hồ Hào Nam",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm gần ga Cát Linh của tuyến đường sắt đô thị Cát Linh - Hà Đông"
+    },
+    {
+      "ho": "Hồ Xã Đàn",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm trong khu Trung Tự, giữa phố Hồ Đắc Di và phố Đặng Văn Ngữ"
+    },
+    {
+      "ho": "Hồ Văn Chương",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm trong ngõ Văn Chương"
+    },
+    {
+      "ho": "Hồ Thiên Quang Tĩnh",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm trong quần thể Văn Miếu – Quốc Tử Giám"
+    },
+    {
+      "ho": "Hồ Linh Quang",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm giữa ngõ Linh Quang, ngõ Văn Chương và ngõ Lương Sử"
+    },
+    {
+      "ho": "Hồ Sót",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Đằng sau bệnh viện Đống Đa"
+    },
+    {
+      "ho": "Hồ Giám",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm trên phố Quốc Tử Giám, đối diện với Văn Miếu"
+    },
+    {
+      "ho": "Hồ Khương Thượng",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm trong phố Khương Thượng thuộc phường Khương Thượng"
+    },
+    {
+      "ho": "Hồ Hố Mẻ",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm góc phố Tôn Thất Tùng và đường Trường Chinh, cạnh trường Đại học Y"
+    },
+    {
+      "ho": "Hồ Láng",
+      "quan_huyen_cu": "Đống Đa",
+      "ghi_chu": "Nằm giữa phố Chùa Láng và đại sứ quán Nga"
+    },
+    {
+      "ho": "Hồ Văn Quán và hồ Than Thở",
+      "quan_huyen_cu": "Hà Đông",
+      "ghi_chu": "Cặp hồ nằm đối diện nhau qua đường 19/5 trong khu đô thị Văn Quán"
+    },
+    {
+      "ho": "Hồ Văn Yên",
+      "quan_huyen_cu": "Hà Đông",
+      "ghi_chu": "Hồ nhỏ nằm phía nam hồ Văn Quán"
+    },
+    {
+      "ho": "Đầm Khê",
+      "quan_huyen_cu": "Hà Đông",
+      "ghi_chu": "Nằm trong khu đô thị Văn Khê phường Hà Cầu"
+    },
+    {
+      "ho": "Hồ Hoàn Kiếm",
+      "quan_huyen_cu": "Hoàn Kiếm",
+      "ghi_chu": "Nằm trong khu phố cổ Hà Nội, có lịch sử văn hóa lâu đời gắn liền với thành phố"
+    },
+    {
+      "ho": "Hồ Bảy Mẫu",
+      "quan_huyen_cu": "Hai Bà Trưng",
+      "ghi_chu": "Hồ điều hòa của công viên Thống Nhất, nằm kẹp giữa ba đường Lê Duẩn - Đại Cồ Việt - Nguyễn Đình Chiểu"
+    },
+    {
+      "ho": "Hồ Thiền Quang",
+      "quan_huyen_cu": "Hai Bà Trưng",
+      "ghi_chu": "Nằm giữa phố Quang Trung, Nguyễn Du, Trần Bình Trọng và Trần Nhân Tông"
+    },
+    {
+      "ho": "Hồ Hai Bà Trưng",
+      "quan_huyen_cu": "Hai Bà Trưng",
+      "ghi_chu": "Thường gọi là hồ Hai Bà, nằm giữa phố Thọ Lão, phố Đồng Nhân và phố Lê Gia Định"
+    },
+    {
+      "ho": "Hồ Thanh Nhàn",
+      "quan_huyen_cu": "Hai Bà Trưng",
+      "ghi_chu": "Nằm giữa phố Võ Thị Sáu, đường Trần Khát Chân, phố Kim Ngưu và Thanh Nhàn, nay nằm trong Công viên Tuổi trẻ Thủ đô"
+    },
+    {
+      "ho": "Hồ Quỳnh",
+      "quan_huyen_cu": "Hai Bà Trưng",
+      "ghi_chu": "Nằm giữa ngõ Quỳnh và phố Võ Thị Sáu."
+    },
+    {
+      "ho": "Hồ Tây",
+      "quan_huyen_cu": "Tây Hồ",
+      "ghi_chu": "Hồ tự nhiên lớn nhất thành phố Hà Nội, hình thành từ sự chuyển dòng của sông Hồng"
+    },
+    {
+      "ho": "Hồ Quảng Bá",
+      "quan_huyen_cu": "Tây Hồ",
+      "ghi_chu": "Hồ nhỏ nằm phía bắc hồ Tây, từng là một phần của hồ Tây"
+    },
+    {
+      "ho": "Hồ Bụng Cá (Hồ Tứ Liên)",
+      "quan_huyen_cu": "Tây Hồ",
+      "ghi_chu": "Hồ thuôn, dài khoảng 750 m, nằm kẹp giữa đường Xuân Diệu và đường Âu Cơ"
+    },
+    {
+      "ho": "Đầm Bảy",
+      "quan_huyen_cu": "Tây Hồ",
+      "ghi_chu": "Trước thả rất nhiều sen và rộng chừng 7 hecta nhưng nay đã bị chia nhỏ ra thành nhiều ao nhỏ"
+    },
+    {
+      "ho": "Ao Hàm Long",
+      "quan_huyen_cu": "Tây Hồ",
+      "ghi_chu": "Nằm ở phần gốc bán đảo Từ Hoa"
+    },
+    {
+      "ho": "Hồ Linh Đàm",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Bao quanh khu đô thị Linh Đàm (bán đảo Linh Đàm)"
+    },
+    {
+      "ho": "Hồ Định Công",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Nằm giữa Định Công Hạ, Định Công Thượng và sông Lừ hiện tại đang được cải tạo và kè để giữ được diện tích mặt nước hồ"
+    },
+    {
+      "ho": "Đầm Sòi",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Nằm trong khu đô thị Định Công giữa đường Lê Trọng Tấn, Trần Điền và ngõ 192 Lê Trọng Tấn"
+    },
+    {
+      "ho": "Đầm Dọc Ngang",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Nằm trong ngõ 192 Lê trọng Tấn, hiện nay đầm chỉ còn khoảng 1/10 so với diện tích trước kia do sự lấn chiếm của các hộ dân"
+    },
+    {
+      "ho": "Đầm Đỗi",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Giữa phố Định Công, Nguyễn Cảnh Dị và đường Giải Phóng hiện cũng đang bị san lấp để xây chung cư"
+    },
+    {
+      "ho": "Hồ Yên Sở",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Là một phần của đầm Lớn giờ đã bị chia cắt thành nhiều hồ nhỏ khác nhau, nằm trong công viên Yên Sở, là một hồ điều hòa của thành phố"
+    },
+    {
+      "ho": "Hồ Giáp Bát",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Nằm gần đường Kim Đồng"
+    },
+    {
+      "ho": "Hồ Đền Lừ",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Nằm trong khuôn viên công viên Đền Lừ giáp với đường Tân Mai thuộc phường Hoàng Văn Thụ"
+    },
+    {
+      "ho": "Hồ Đồng Mụ và hồ Đồng Nổi",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Nằm giữa đường Pháp Vân, sông Tô Lịch, đường Giải Phóng và ngõ Trung Kênh"
+    },
+    {
+      "ho": "Hồ Đồng Vàng",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Nằm giữa đường Pháp Vân, đường Pháp Vân - Cầu Giẽ và nhà máy nước Pháp Vân"
+    },
+    {
+      "ho": "Hồ Đồng Riêng",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Giữa sông Kim Ngưu, đường Pháp Vân, trung tâm Metro II đường Tam Trinh"
+    },
+    {
+      "ho": "Hồ Đồng Khuyến và hồ Thanh Lan",
+      "quan_huyen_cu": "Hoàng Mai",
+      "ghi_chu": "Giữa đường Pháp Vân, đường Tam Trinh và hồ Yên Sở, cũng là một phần của đầm Lớn"
+    },
+    {
+      "ho": "Hồ Cầu Tình",
+      "quan_huyen_cu": "Long Biên",
+      "ghi_chu": "Nằm giữa phố Ngọc Lâm, phố Nguyễn Sơn và phố Ngô Gia Khảm"
+    },
+    {
+      "ho": "Hồ Tai Trâu",
+      "quan_huyen_cu": "Long Biên",
+      "ghi_chu": "Hồ hẹp và dài khoảng 650 m, nằm gần đường lên cầu Long Biên"
+    },
+    {
+      "ho": "Hồ bến xe Gia Lâm và hồ vườn hoa Ngọc Lâm",
+      "quan_huyen_cu": "Long Biên",
+      "ghi_chu": "Nằm cạnh phố Ngọc Lâm, là hồ điều hòa của vườn hoa Ngọc Lâm và bến xe Gia Lâm"
+    },
+    {
+      "ho": "Hồ Kim Quan",
+      "quan_huyen_cu": "Long Biên",
+      "ghi_chu": "Nằm đối diện với UBND quận Long Biên"
+    },
+    {
+      "ho": "Hồ Harmony",
+      "quan_huyen_cu": "Long Biên",
+      "ghi_chu": "Nằm giữa đường Đoàn Khuê và đường Chu Huy Mân"
+    },
+    {
+      "ho": "Hồ Hòa Bình",
+      "quan_huyen_cu": "Bắc Từ Liêm và Nam Từ Liêm",
+      "ghi_chu": "Hồ nhân tạo nằm trong công viên Hòa Bình"
+    },
+    {
+      "ho": "Hồ Phú Diễn",
+      "quan_huyen_cu": "Bắc Từ Liêm và Nam Từ Liêm",
+      "ghi_chu": "Trong làng Phú Diễn gần ga Diễn"
+    },
+    {
+      "ho": "Hồ Trung Văn",
+      "quan_huyen_cu": "Bắc Từ Liêm và Nam Từ Liêm",
+      "ghi_chu": "Nằm trong khu Trung Văn, gần làng Việt kiều châu Âu"
+    },
+    {
+      "ho": "Hồ Phùng Khoang",
+      "quan_huyen_cu": "Bắc Từ Liêm và Nam Từ Liêm",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ nhà thờ Phùng Khoang",
+      "quan_huyen_cu": "Bắc Từ Liêm và Nam Từ Liêm",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Rẻ Quạt",
+      "quan_huyen_cu": "Thanh Xuân",
+      "ghi_chu": "Nằm trong khu Hạ Đình"
+    },
+    {
+      "ho": "Hồ Mễ Trì",
+      "quan_huyen_cu": "Thanh Xuân",
+      "ghi_chu": "Nằm bên đường Lương Thế Vinh, Vũ Hữu và Khuất Duy Tiến"
+    },
+    {
+      "ho": "Hồ Hình Thang",
+      "quan_huyen_cu": "Thanh Xuân",
+      "ghi_chu": "Giữa Lê Trọng Tấn và Trấn Diễn"
+    },
+    {
+      "ho": "Hồ Lấn lớn, Hồ Lấn nhỏ, Hồ Lấn dần",
+      "quan_huyen_cu": "Thanh Xuân",
+      "ghi_chu": "Các hồ này hiện đang ngày càng bị thu hẹp do người dân đang lấn chiếm trái phép"
+    },
+    {
+      "ho": "Đầm Chuối",
+      "quan_huyen_cu": "Thanh Xuân",
+      "ghi_chu": "Nằm giữa đường Bùi Xương Trạch và Vũ Tông Phan thuộc phường Khương Trung"
+    },
+    {
+      "ho": "Đầm Hồng",
+      "quan_huyen_cu": "Thanh Xuân",
+      "ghi_chu": "Nằm trong quần thể các hồ Lấn nhưng hiện chỉ còn đầm Hồng còn nguyên vẹn và được quy hoạch thành công viên Định Công"
+    },
+    {
+      "ho": "Đầm Mực",
+      "quan_huyen_cu": "Thanh Trì",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Trúc Lâm",
+      "quan_huyen_cu": "Gia Lâm",
+      "ghi_chu": "Đối diện đền Trúc Lâm thuộc làng Công Đình"
+    },
+    {
+      "ho": "Đầm Hoà Bình",
+      "quan_huyen_cu": "Gia Lâm",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Xóm Dâu",
+      "quan_huyen_cu": "Gia Lâm",
+      "ghi_chu": "Thuộc làng Phù Đổng"
+    },
+    {
+      "ho": "Đầm Vân Trì",
+      "quan_huyen_cu": "Đông Anh",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Hải Bối",
+      "quan_huyen_cu": "Đông Anh",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Sen",
+      "quan_huyen_cu": "Đông Anh",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Lộc Hà",
+      "quan_huyen_cu": "Đông Anh",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Đầm Sơn Du",
+      "quan_huyen_cu": "Đông Anh",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Toản Xuyến",
+      "quan_huyen_cu": "Đông Anh",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Đồng Quan",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Thuộc xã Quang Tiến, nằm dưới chân núi Sóc, là hồ lớn nhất của huyện Sóc Sơn"
+    },
+    {
+      "ho": "Hồ Đồng Đò",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Thuộc xã Minh Trí, là một khu du lịch nổi tiếng. Đập hồ được xây dựng năm 2000, trữ nước của sông Đồng Đò phục vụ thủy lợi"
+    },
+    {
+      "ho": "Hồ Hàm Lợn",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Hồ thủy lợi nằm ở hõm vòng cung chính giữa dưới chân núi Hàm Lợn, là một khu dã ngoại nổi tiếng"
+    },
+    {
+      "ho": "Hồ Hoa Sơn (hồ Chòm Núi)",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Thuộc địa phận làng Hoa Sơn dưới chân núi Hàm Lợn, còn gọi là hồ Chòm Núi"
+    },
+    {
+      "ho": "Hồ Núi Đền",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Nằm cạnh quần thể đền Sóc"
+    },
+    {
+      "ho": "Hồ Cầu Bãi",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Hồ thủy lợi nằm ở phía bắc núi Hàm Lợn"
+    },
+    {
+      "ho": "Hồ Kèo Cà",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Nằm dọc theo đường 35, ở giữa Núi Sóc và núi Hàm Lợn"
+    },
+    {
+      "ho": "Hồ Ban Tiện",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Hồ thủy lợi nhỏ hơn nằm bên cạnh hồ Đồng Đò"
+    },
+    {
+      "ho": "Hồ Dược Thượng",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Lương Châu và ngòi Lương Châu",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": "Một hệ thống liên thông dài khoảng 3,3 km chạy xung quanh làng Lương Châu và Đồng Chầm, từng là một phần của sông Cà Lồ"
+    },
+    {
+      "ho": "Hồ Đất Trắng",
+      "quan_huyen_cu": "Sóc Sơn",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Đồng Mô",
+      "quan_huyen_cu": "Sơn Tây",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Xuân Khanh",
+      "quan_huyen_cu": "Sơn Tây",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Suối Hai",
+      "quan_huyen_cu": "Ba Vì",
+      "ghi_chu": "Hồ nhân tạo lớn nhất Hà Nội, trữ nước từ hai con suối Yên Cư và Cầu Rồng dưới chân núi Ba Vì"
+    },
+    {
+      "ho": "Đầm Long",
+      "quan_huyen_cu": "Ba Vì",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Yên Thịnh",
+      "quan_huyen_cu": "Ba Vì",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Ao Vua",
+      "quan_huyen_cu": "Ba Vì",
+      "ghi_chu": "Nằm dưới chân núi Ba Vì, là một khu du lịch nổi tiếng"
+    },
+    {
+      "ho": "Hồ Long Trì",
+      "quan_huyen_cu": "Quốc Oai",
+      "ghi_chu": "Hồ nhỏ nằm cạnh chùa Thầy, dưới chân núi Thầy"
+    },
+    {
+      "ho": "Hồ Gai",
+      "quan_huyen_cu": "Quốc Oai",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Cụ",
+      "quan_huyen_cu": "Quốc Oai",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Đình",
+      "quan_huyen_cu": "Quốc Oai",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Bàng",
+      "quan_huyen_cu": "Quốc Oai",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Quốc Oai",
+      "quan_huyen_cu": "Quốc Oai",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Đại Đồng",
+      "quan_huyen_cu": "Quốc Oai",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Hồ Đồng Sương",
+      "quan_huyen_cu": "Chương Mỹ",
+      "ghi_chu": "Hồ thủy lợi thuộc địa phận thôn Miếu Môn"
+    },
+    {
+      "ho": "Hồ Xuân Mai",
+      "quan_huyen_cu": "Chương Mỹ",
+      "ghi_chu": "Nằm ở thị trấn Xuân Mai"
+    },
+    {
+      "ho": "Hồ Kỳ Viên",
+      "quan_huyen_cu": "Chương Mỹ",
+      "ghi_chu": "Nằm cạnh làng Kỳ Viên"
+    },
+    {
+      "ho": "Vực Ninh",
+      "quan_huyen_cu": "Chương Mỹ",
+      "ghi_chu": "Hồ nhỏ nằm dưới chân núi Ninh, thị trấn Chúc Sơn"
+    },
+    {
+      "ho": "Hồ Quan Sơn và hồ Tuy Lai",
+      "quan_huyen_cu": "Mỹ Đức",
+      "ghi_chu": "Một hệ thống liên thông hai hồ nối liền với nhau dài khoảng 13 km"
+    }
+  ],
+  "meta": {
+    "title": "Danh sách hồ tại Hà Nội - Free Download",
+    "description": "Các hồ nước tại Hà Nội, xếp theo quận/huyện/thị xã (đơn vị hành chính cấp huyện cũ, trước khi bỏ cấp huyện năm 2025), kèm ghi chú. Contains 103 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách hồ tại Hà Nội | ListBase",
+    "seo_description": "Download Danh sách hồ tại Hà Nội — 103 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 103 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Danh_sách_hồ_tại_Hà_Nội"
+    ]
+  }
+}

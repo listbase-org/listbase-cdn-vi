@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-02T02:36:21.651Z",
-  "total_datasets": 648,
-  "total_records": 133705,
+  "generated": "2026-12-02T02:36:30.318Z",
+  "total_datasets": 649,
+  "total_records": 133808,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 41
+      "dataset_count": 42
     },
     {
       "id": "health",
@@ -3704,6 +3704,30 @@
         "xlsx": {
           "name": "vi-ho_VI.xlsx",
           "size": 12808
+        }
+      }
+    },
+    {
+      "id": "vi-ho-tai-ha-noi",
+      "name": "Danh sách hồ tại Hà Nội",
+      "category": "geography",
+      "record_count": 103,
+      "columns": [
+        "ho",
+        "quan_huyen_cu",
+        "ghi_chu"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_hồ_tại_Hà_Nội",
+      "updated": "2026-12",
+      "size": 19505,
+      "files": {
+        "csv": {
+          "name": "vi-ho-tai-ha-noi_VI.csv",
+          "size": 11047
+        },
+        "xlsx": {
+          "name": "vi-ho-tai-ha-noi_VI.xlsx",
+          "size": 11853
         }
       }
     },
