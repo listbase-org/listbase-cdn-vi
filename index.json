@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-01T02:19:21.995Z",
-  "total_datasets": 646,
-  "total_records": 133262,
+  "generated": "2026-12-02T02:36:12.770Z",
+  "total_datasets": 647,
+  "total_records": 133529,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -5783,6 +5783,30 @@
         "xlsx": {
           "name": "vi-bai-hat-trinh-cong-son_VI.xlsx",
           "size": 20201
+        }
+      }
+    },
+    {
+      "id": "vi-bai-hat-ve-chien-tranh-viet-nam",
+      "name": "Danh sách bài hát về chiến tranh Việt Nam",
+      "category": "music",
+      "record_count": 267,
+      "columns": [
+        "ten_bai_hat",
+        "tac_gia",
+        "nam"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_bài_hát_về_chiến_tranh_Việt_Nam",
+      "updated": "2026-12",
+      "size": 33876,
+      "files": {
+        "csv": {
+          "name": "vi-bai-hat-ve-chien-tranh-viet-nam_VI.csv",
+          "size": 14898
+        },
+        "xlsx": {
+          "name": "vi-bai-hat-ve-chien-tranh-viet-nam_VI.xlsx",
+          "size": 15834
         }
       }
     },
