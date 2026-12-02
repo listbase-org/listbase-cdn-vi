@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-02T02:36:12.770Z",
-  "total_datasets": 647,
-  "total_records": 133529,
+  "generated": "2026-12-02T02:36:21.651Z",
+  "total_datasets": 648,
+  "total_records": 133705,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -5859,6 +5859,35 @@
         "xlsx": {
           "name": "vi-bai-hat-ve-sai-gon_VI.xlsx",
           "size": 18020
+        }
+      }
+    },
+    {
+      "id": "vi-buoi-bieu-dien-nghe-si-quoc-te-tai-viet-nam",
+      "name": "Các buổi biểu diễn âm nhạc của nghệ sĩ quốc tế tại Việt Nam",
+      "category": "music",
+      "record_count": 176,
+      "columns": [
+        "nam",
+        "ngay",
+        "nghe_si",
+        "quoc_gia",
+        "ten_buoi_bieu_dien",
+        "thanh_pho",
+        "dia_diem",
+        "ghi_chu"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_buổi_biểu_diễn_âm_nhạc_của_nghệ_sĩ_quốc_tế_tổ_chức_tại_Việt_Nam",
+      "updated": "2026-12",
+      "size": 57277,
+      "files": {
+        "csv": {
+          "name": "vi-buoi-bieu-dien-nghe-si-quoc-te-tai-viet-nam_VI.csv",
+          "size": 26195
+        },
+        "xlsx": {
+          "name": "vi-buoi-bieu-dien-nghe-si-quoc-te-tai-viet-nam_VI.xlsx",
+          "size": 17820
         }
       }
     },
