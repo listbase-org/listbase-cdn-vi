@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-03T02:26:40.887Z",
-  "total_datasets": 650,
-  "total_records": 133820,
+  "generated": "2026-12-03T02:26:49.972Z",
+  "total_datasets": 651,
+  "total_records": 133837,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -5400,6 +5400,33 @@
         "xlsx": {
           "name": "vi-tu-muon-tieng-phap-anh-nga_VI.xlsx",
           "size": 14405
+        }
+      }
+    },
+    {
+      "id": "vi-tu-vung-so-sanh-nhom-ngon-ngu-viet-muong",
+      "name": "So sánh từ vựng các ngôn ngữ nhóm Việt–Mường",
+      "category": "language",
+      "record_count": 17,
+      "columns": [
+        "proto_vietic",
+        "tieng_viet",
+        "tieng_muong",
+        "tieng_ruc",
+        "tieng_thavung",
+        "tieng_tho_cuoi_cham"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt",
+      "updated": "2026-12",
+      "size": 5765,
+      "files": {
+        "csv": {
+          "name": "vi-tu-vung-so-sanh-nhom-ngon-ngu-viet-muong_VI.csv",
+          "size": 1142
+        },
+        "xlsx": {
+          "name": "vi-tu-vung-so-sanh-nhom-ngon-ngu-viet-muong_VI.xlsx",
+          "size": 7774
         }
       }
     },

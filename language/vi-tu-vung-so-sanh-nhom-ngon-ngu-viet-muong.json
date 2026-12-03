@@ -1,0 +1,192 @@
+{
+  "id": "vi-tu-vung-so-sanh-nhom-ngon-ngu-viet-muong",
+  "name": "So sánh từ vựng các ngôn ngữ nhóm Việt–Mường",
+  "title": "So sánh từ vựng các ngôn ngữ nhóm Việt–Mường",
+  "description": "Bảng so sánh một số từ cơ bản giữa ngôn ngữ Việt–Mường nguyên thủy (Proto-Vietic) và tiếng Việt, tiếng Mường, tiếng Rục, tiếng Thavưng, tiếng Thổ (Cuối Chăm).",
+  "category": "language",
+  "source": "https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt",
+  "source_url": "https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "proto_vietic",
+      "label": "Proto Vietic",
+      "type": "string"
+    },
+    {
+      "key": "tieng_viet",
+      "label": "Tieng Viet",
+      "type": "string"
+    },
+    {
+      "key": "tieng_muong",
+      "label": "Tieng Muong",
+      "type": "string"
+    },
+    {
+      "key": "tieng_ruc",
+      "label": "Tieng Ruc",
+      "type": "string"
+    },
+    {
+      "key": "tieng_thavung",
+      "label": "Tieng Thavung",
+      "type": "string"
+    },
+    {
+      "key": "tieng_tho_cuoi_cham",
+      "label": "Tieng Tho Cuoi Cham",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "proto_vietic": "*b-ləːj",
+      "tieng_viet": "trời",
+      "tieng_muong": "blời/tlời",
+      "tieng_ruc": "pləːj²",
+      "tieng_thavung": "",
+      "tieng_tho_cuoi_cham": "bləːj¹"
+    },
+    {
+      "proto_vietic": "*ɓaːlʔ",
+      "tieng_viet": "mái",
+      "tieng_muong": "bảl",
+      "tieng_ruc": "ɓaːl³",
+      "tieng_thavung": "",
+      "tieng_tho_cuoi_cham": "maːj³"
+    },
+    {
+      "proto_vietic": "*k-ceːt",
+      "tieng_viet": "chết",
+      "tieng_muong": "chít",
+      "tieng_ruc": "kəciːt⁷",
+      "tieng_thavung": "cəːt⁷",
+      "tieng_tho_cuoi_cham": "ceːt⁷"
+    },
+    {
+      "proto_vietic": "*ɗam",
+      "tieng_viet": "(số) năm",
+      "tieng_muong": "đăm/đằm",
+      "tieng_ruc": "dam¹",
+      "tieng_thavung": "dam¹",
+      "tieng_tho_cuoi_cham": "dam¹"
+    },
+    {
+      "proto_vietic": "*ʔiːt",
+      "tieng_viet": "ít",
+      "tieng_muong": "ít",
+      "tieng_ruc": "ʔit⁷",
+      "tieng_thavung": "ʔiːt⁷",
+      "tieng_tho_cuoi_cham": "ʔiːt⁷"
+    },
+    {
+      "proto_vietic": "*k-lɔːŋ",
+      "tieng_viet": "(bên) trong",
+      "tieng_muong": "tlong",
+      "tieng_ruc": "klɔːŋ¹",
+      "tieng_thavung": "kʰəlɔːŋ¹/lɔːŋ¹",
+      "tieng_tho_cuoi_cham": "klɒːŋ¹"
+    },
+    {
+      "proto_vietic": "*kʰɔːjʔ/*k-hɔːjʔ",
+      "tieng_viet": "khói",
+      "tieng_muong": "khỏi",
+      "tieng_ruc": "kəhɔːj³",
+      "tieng_thavung": "kəhɔːj³",
+      "tieng_tho_cuoi_cham": "kʰɒːj³"
+    },
+    {
+      "proto_vietic": "*kuːs/guːs",
+      "tieng_viet": "củi",
+      "tieng_muong": "cúi",
+      "tieng_ruc": "kuːrʰ¹",
+      "tieng_thavung": "kuːjʰ¹",
+      "tieng_tho_cuoi_cham": "kuːl⁶"
+    },
+    {
+      "proto_vietic": "*m-laɲ",
+      "tieng_viet": "nhanh/ lanh",
+      "tieng_muong": "nhanh/ lanh",
+      "tieng_ruc": "laɲ¹",
+      "tieng_thavung": "",
+      "tieng_tho_cuoi_cham": "læŋ¹"
+    },
+    {
+      "proto_vietic": "*muːs",
+      "tieng_viet": "mũi",
+      "tieng_muong": "mũi",
+      "tieng_ruc": "muːlʰ¹",
+      "tieng_thavung": "muːjʰ¹",
+      "tieng_tho_cuoi_cham": "muːl⁶"
+    },
+    {
+      "proto_vietic": "*-naŋʔ",
+      "tieng_viet": "nặng",
+      "tieng_muong": "nẵng",
+      "tieng_ruc": "naŋ⁶",
+      "tieng_thavung": "nâ̰ŋ",
+      "tieng_tho_cuoi_cham": "naŋ³"
+    },
+    {
+      "proto_vietic": "*p-leːʔ",
+      "tieng_viet": "trái [quả]",
+      "tieng_muong": "plải/tlải",
+      "tieng_ruc": "pəliː³",
+      "tieng_thavung": "pʰaləː³",
+      "tieng_tho_cuoi_cham": "pleː³"
+    },
+    {
+      "proto_vietic": "*poːŋ",
+      "tieng_viet": "bông [hoa]",
+      "tieng_muong": "pông",
+      "tieng_ruc": "",
+      "tieng_thavung": "poːŋ¹",
+      "tieng_tho_cuoi_cham": "pɔːŋ¹"
+    },
+    {
+      "proto_vietic": "*pʰaː",
+      "tieng_viet": "pha (trộn)",
+      "tieng_muong": "pha",
+      "tieng_ruc": "pʰaː¹",
+      "tieng_thavung": "",
+      "tieng_tho_cuoi_cham": "pʰaː¹"
+    },
+    {
+      "proto_vietic": "*tʰəh",
+      "tieng_viet": "thở",
+      "tieng_muong": "thớ/sớ",
+      "tieng_ruc": "",
+      "tieng_thavung": "",
+      "tieng_tho_cuoi_cham": "tʰəː⁵"
+    },
+    {
+      "proto_vietic": "*tɔh",
+      "tieng_viet": "đỏ",
+      "tieng_muong": "tó",
+      "tieng_ruc": "tɔh¹",
+      "tieng_thavung": "tɔh¹",
+      "tieng_tho_cuoi_cham": ""
+    },
+    {
+      "proto_vietic": "*tiː",
+      "tieng_viet": "đi",
+      "tieng_muong": "đi/ti",
+      "tieng_ruc": "tiː²",
+      "tieng_thavung": "tiː²",
+      "tieng_tho_cuoi_cham": "tiː²"
+    }
+  ],
+  "meta": {
+    "title": "So sánh từ vựng các ngôn ngữ nhóm Việt–Mường - Free Download",
+    "description": "Bảng so sánh một số từ cơ bản giữa ngôn ngữ Việt–Mường nguyên thủy (Proto-Vietic) và tiếng Việt, tiếng Mường, tiếng Rục, tiếng Thavưng, tiếng Thổ (Cuối Chăm). Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "So sánh từ vựng các ngôn ngữ nhóm Việt–Mường | ListBase",
+    "seo_description": "Download So sánh từ vựng các ngôn ngữ nhóm Việt–Mường — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt"
+    ]
+  }
+}
