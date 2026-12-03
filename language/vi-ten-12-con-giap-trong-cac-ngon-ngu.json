@@ -1,0 +1,237 @@
+{
+  "id": "vi-ten-12-con-giap-trong-cac-ngon-ngu",
+  "name": "Tên gọi 12 con giáp trong tiếng Việt, tiếng Mường và các ngôn ngữ lân cận",
+  "title": "Tên gọi 12 con giáp trong tiếng Việt, tiếng Mường và các ngôn ngữ lân cận",
+  "description": "Bảng đối chiếu tên 12 con giáp giữa tiếng Việt, tiếng Mường, tiếng Cuối, tiếng Kri, Việt–Mường nguyên thủy với tiếng Khmer (các thời kỳ) và tiếng Thái Lan.",
+  "category": "language",
+  "source": "https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt",
+  "source_url": "https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "con_giap",
+      "label": "Con Giap",
+      "type": "string"
+    },
+    {
+      "key": "tieng_thai",
+      "label": "Tieng Thai",
+      "type": "string"
+    },
+    {
+      "key": "tieng_khmer_ipa",
+      "label": "Tieng Khmer Ipa",
+      "type": "string"
+    },
+    {
+      "key": "tieng_khmer_hien_dai",
+      "label": "Tieng Khmer Hien Dai",
+      "type": "string"
+    },
+    {
+      "key": "tieng_khmer_angkor",
+      "label": "Tieng Khmer Angkor",
+      "type": "string"
+    },
+    {
+      "key": "tieng_khmer_co",
+      "label": "Tieng Khmer Co",
+      "type": "string"
+    },
+    {
+      "key": "viet_muong_nguyen_thuy",
+      "label": "Viet Muong Nguyen Thuy",
+      "type": "string"
+    },
+    {
+      "key": "tieng_viet",
+      "label": "Tieng Viet",
+      "type": "string"
+    },
+    {
+      "key": "tieng_muong",
+      "label": "Tieng Muong",
+      "type": "string"
+    },
+    {
+      "key": "tieng_cuoi",
+      "label": "Tieng Cuoi",
+      "type": "string"
+    },
+    {
+      "key": "tieng_kri",
+      "label": "Tieng Kri",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "con_giap": "鼠 Tý",
+      "tieng_thai": "Chuat (ชวด)",
+      "tieng_khmer_ipa": "cuːt",
+      "tieng_khmer_hien_dai": "jūt (ជូត)",
+      "tieng_khmer_angkor": "ɟuot",
+      "tieng_khmer_co": "ɟuot",
+      "viet_muong_nguyen_thuy": "*ɟuot",
+      "tieng_viet": "chuột",
+      "tieng_muong": "chuột /cuot⁸/",
+      "tieng_cuoi": "",
+      "tieng_kri": ""
+    },
+    {
+      "con_giap": "牛 Sửu",
+      "tieng_thai": "Chalu (ฉลู)",
+      "tieng_khmer_ipa": "cʰlou",
+      "tieng_khmer_hien_dai": "chlūv (ឆ្លូវ)",
+      "tieng_khmer_angkor": "caluu",
+      "tieng_khmer_co": "c.luː",
+      "viet_muong_nguyen_thuy": "*c.luː",
+      "tieng_viet": "trâu",
+      "tieng_muong": "tlu /tluː¹/",
+      "tieng_cuoi": "kluː¹",
+      "tieng_kri": "săluː²"
+    },
+    {
+      "con_giap": "虎 Dần",
+      "tieng_thai": "Khan (ขาล)",
+      "tieng_khmer_ipa": "kʰaːl",
+      "tieng_khmer_hien_dai": "khāl (ខាល)",
+      "tieng_khmer_angkor": "kʰaal",
+      "tieng_khmer_co": "kʰa:l",
+      "viet_muong_nguyen_thuy": "*k.haːlˀ",
+      "tieng_viet": "khái",
+      "tieng_muong": "khảl /kʰaːl³/",
+      "tieng_cuoi": "kʰaːl³",
+      "tieng_kri": ""
+    },
+    {
+      "con_giap": "兔 Mão",
+      "tieng_thai": "Thɔ (เถาะ)",
+      "tieng_khmer_ipa": "tʰɑh",
+      "tieng_khmer_hien_dai": "thoḥ (ថោះ)",
+      "tieng_khmer_angkor": "tʰɔh",
+      "tieng_khmer_co": "tʰɔh",
+      "viet_muong_nguyen_thuy": "*tʰɔh",
+      "tieng_viet": "thỏ",
+      "tieng_muong": "thó /tʰɔː⁵/",
+      "tieng_cuoi": "tʰɔː³",
+      "tieng_kri": ""
+    },
+    {
+      "con_giap": "龍 Thìn",
+      "tieng_thai": "Marong (มะโรง)",
+      "tieng_khmer_ipa": "roːŋ",
+      "tieng_khmer_hien_dai": "roṅ (រោង)",
+      "tieng_khmer_angkor": "marooŋ",
+      "tieng_khmer_co": "m.roːŋ",
+      "viet_muong_nguyen_thuy": "*m.roːŋ",
+      "tieng_viet": "rồng",
+      "tieng_muong": "rồng /roːŋ²/",
+      "tieng_cuoi": "",
+      "tieng_kri": "roːŋ¹"
+    },
+    {
+      "con_giap": "蛇 Tỵ",
+      "tieng_thai": "Maseng (มะเส็ง)",
+      "tieng_khmer_ipa": "mə̆saɲ",
+      "tieng_khmer_hien_dai": "msāñ' (ម្សាញ់)",
+      "tieng_khmer_angkor": "masaɲ",
+      "tieng_khmer_co": "m.saɲ",
+      "viet_muong_nguyen_thuy": "*m.səɲˀ",
+      "tieng_viet": "rắn",
+      "tieng_muong": "thẳnh /tʰaɲ³/",
+      "tieng_cuoi": "siŋ³",
+      "tieng_kri": ""
+    },
+    {
+      "con_giap": "馬 Ngọ",
+      "tieng_thai": "Mamia (มะเมีย)",
+      "tieng_khmer_ipa": "mə̆miː",
+      "tieng_khmer_hien_dai": "mamī (មមី)",
+      "tieng_khmer_angkor": "mamia",
+      "tieng_khmer_co": "m.ŋɨa",
+      "viet_muong_nguyen_thuy": "*m.ŋǝːˀ",
+      "tieng_viet": "ngựa",
+      "tieng_muong": "ngữa /ŋɨa⁴/",
+      "tieng_cuoi": "",
+      "tieng_kri": "măŋəː⁴"
+    },
+    {
+      "con_giap": "羊 Mùi",
+      "tieng_thai": "Mamɛɛ (มะแม)",
+      "tieng_khmer_ipa": "mə̆mɛː",
+      "tieng_khmer_hien_dai": "mamæ (មមែ)",
+      "tieng_khmer_angkor": "mamɛɛ",
+      "tieng_khmer_co": "m.ɓɛː",
+      "viet_muong_nguyen_thuy": "*m.ɓɛːˀ",
+      "tieng_viet": "",
+      "tieng_muong": "bẻ /ɓɛ:³/",
+      "tieng_cuoi": "",
+      "tieng_kri": ""
+    },
+    {
+      "con_giap": "猴 Thân",
+      "tieng_thai": "Wɔɔk (วอก)",
+      "tieng_khmer_ipa": "vɔːk",
+      "tieng_khmer_hien_dai": "vak (វក)",
+      "tieng_khmer_angkor": "vɔɔk",
+      "tieng_khmer_co": "vɔːk",
+      "viet_muong_nguyen_thuy": "*vɔːk",
+      "tieng_viet": "voọc",
+      "tieng_muong": "voọc /vɔːk⁸/",
+      "tieng_cuoi": "vɔːk⁸",
+      "tieng_kri": ""
+    },
+    {
+      "con_giap": "雞 Dậu",
+      "tieng_thai": "Rakaa (ระกา)",
+      "tieng_khmer_ipa": "rə̆kaː",
+      "tieng_khmer_hien_dai": "rakā (រកា)",
+      "tieng_khmer_angkor": "rakaa",
+      "tieng_khmer_co": "r.kaː",
+      "viet_muong_nguyen_thuy": "*r.kaː",
+      "tieng_viet": "gà",
+      "tieng_muong": "ca /kaː¹/",
+      "tieng_cuoi": "kaː¹",
+      "tieng_kri": "kaː¹"
+    },
+    {
+      "con_giap": "狗 Tuất",
+      "tieng_thai": "Jɔɔ (จอ)",
+      "tieng_khmer_ipa": "cɑː",
+      "tieng_khmer_hien_dai": "ca (ច)",
+      "tieng_khmer_angkor": "cɔɔ",
+      "tieng_khmer_co": "cɔː",
+      "viet_muong_nguyen_thuy": "*ʔ.cɔːˀ",
+      "tieng_viet": "chó",
+      "tieng_muong": "chỏ /cɔː³/",
+      "tieng_cuoi": "cɔː³",
+      "tieng_kri": "cɔː³"
+    },
+    {
+      "con_giap": "豬 Hợi",
+      "tieng_thai": "Kun (กุน)",
+      "tieng_khmer_ipa": "kao/kol",
+      "tieng_khmer_hien_dai": "kur (កុរ)",
+      "tieng_khmer_angkor": "kur",
+      "tieng_khmer_co": "kur",
+      "viet_muong_nguyen_thuy": "*kuːrˀ",
+      "tieng_viet": "cúi",
+      "tieng_muong": "củi /kuːj³/",
+      "tieng_cuoi": "kuːl⁴",
+      "tieng_kri": "kuːl⁴"
+    }
+  ],
+  "meta": {
+    "title": "Tên gọi 12 con giáp trong tiếng Việt, tiếng Mường và các ngôn ngữ lân cận - Free Download",
+    "description": "Bảng đối chiếu tên 12 con giáp giữa tiếng Việt, tiếng Mường, tiếng Cuối, tiếng Kri, Việt–Mường nguyên thủy với tiếng Khmer (các thời kỳ) và tiếng Thái Lan. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tên gọi 12 con giáp trong tiếng Việt, tiếng Mường và các ngôn ngữ lân cận | ListBase",
+    "seo_description": "Download Tên gọi 12 con giáp trong tiếng Việt, tiếng Mường và các ngôn ngữ lân cận — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt"
+    ]
+  }
+}

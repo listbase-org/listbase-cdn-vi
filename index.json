@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-02T02:36:30.318Z",
-  "total_datasets": 649,
-  "total_records": 133808,
+  "generated": "2026-12-03T02:26:40.887Z",
+  "total_datasets": 650,
+  "total_records": 133820,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -5293,6 +5293,38 @@
         "xlsx": {
           "name": "vi-ngon-ngu-the-gioi_VI.xlsx",
           "size": 22974
+        }
+      }
+    },
+    {
+      "id": "vi-ten-12-con-giap-trong-cac-ngon-ngu",
+      "name": "Tên gọi 12 con giáp trong tiếng Việt, tiếng Mường và các ngôn ngữ lân cận",
+      "category": "language",
+      "record_count": 12,
+      "columns": [
+        "con_giap",
+        "tieng_thai",
+        "tieng_khmer_ipa",
+        "tieng_khmer_hien_dai",
+        "tieng_khmer_angkor",
+        "tieng_khmer_co",
+        "viet_muong_nguyen_thuy",
+        "tieng_viet",
+        "tieng_muong",
+        "tieng_cuoi",
+        "tieng_kri"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Nhóm_ngôn_ngữ_Việt",
+      "updated": "2026-12",
+      "size": 7774,
+      "files": {
+        "csv": {
+          "name": "vi-ten-12-con-giap-trong-cac-ngon-ngu_VI.csv",
+          "size": 1807
+        },
+        "xlsx": {
+          "name": "vi-ten-12-con-giap-trong-cac-ngon-ngu_VI.xlsx",
+          "size": 8327
         }
       }
     },
