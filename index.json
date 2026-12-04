@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-04T02:26:04.382Z",
-  "total_datasets": 652,
-  "total_records": 133872,
+  "generated": "2026-12-04T02:26:13.564Z",
+  "total_datasets": 653,
+  "total_records": 133982,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1537,6 +1537,34 @@
         "xlsx": {
           "name": "vi-truong-thpt-chuyen_VI.xlsx",
           "size": 11256
+        }
+      }
+    },
+    {
+      "id": "vi-truong-thpt-cong-lap-tp-ho-chi-minh",
+      "name": "Danh sách trường THPT công lập tại Thành phố Hồ Chí Minh",
+      "category": "education",
+      "record_count": 110,
+      "columns": [
+        "ten_truong",
+        "quan_huyen_cu",
+        "thanh_lap",
+        "dia_chi",
+        "hieu_truong",
+        "website",
+        "ghi_chu"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_trường_trung_học_phổ_thông_tại_Thành_phố_Hồ_Chí_Minh",
+      "updated": "2026-12",
+      "size": 37961,
+      "files": {
+        "csv": {
+          "name": "vi-truong-thpt-cong-lap-tp-ho-chi-minh_VI.csv",
+          "size": 18632
+        },
+        "xlsx": {
+          "name": "vi-truong-thpt-cong-lap-tp-ho-chi-minh_VI.xlsx",
+          "size": 14871
         }
       }
     },
