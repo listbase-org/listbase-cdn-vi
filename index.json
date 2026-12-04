@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-04T02:26:13.564Z",
-  "total_datasets": 653,
-  "total_records": 133982,
+  "generated": "2026-12-04T02:26:24.269Z",
+  "total_datasets": 654,
+  "total_records": 133996,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "math",
@@ -5679,6 +5679,32 @@
         "xlsx": {
           "name": "vi-trai-giam_VI.xlsx",
           "size": 8984
+        }
+      }
+    },
+    {
+      "id": "vi-van-ban-huong-dan-bo-luat-hinh-su-2015",
+      "name": "Văn bản hướng dẫn thi hành Bộ luật Hình sự 2015",
+      "category": "law",
+      "record_count": 14,
+      "columns": [
+        "loai_van_ban",
+        "so_hieu",
+        "nam",
+        "noi_dung",
+        "co_quan_ban_hanh"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Bộ_luật_Hình_sự_(Việt_Nam)",
+      "updated": "2026-12",
+      "size": 7528,
+      "files": {
+        "csv": {
+          "name": "vi-van-ban-huong-dan-bo-luat-hinh-su-2015_VI.csv",
+          "size": 3734
+        },
+        "xlsx": {
+          "name": "vi-van-ban-huong-dan-bo-luat-hinh-su-2015_VI.xlsx",
+          "size": 8042
         }
       }
     },
