@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-03T02:26:49.972Z",
-  "total_datasets": 651,
-  "total_records": 133837,
+  "generated": "2026-12-04T02:26:04.382Z",
+  "total_datasets": 652,
+  "total_records": 133872,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -15345,6 +15345,33 @@
         "xlsx": {
           "name": "vi-ty-le-ho-ngheo-34-tinh-thanh_VI.xlsx",
           "size": 8992
+        }
+      }
+    },
+    {
+      "id": "vi-chung-ket-cup-quoc-gia",
+      "name": "Các trận chung kết Cúp Quốc gia Việt Nam (1992–2026)",
+      "category": "sports",
+      "record_count": 35,
+      "columns": [
+        "mua_giai",
+        "vo_dich",
+        "lan_vo_dich",
+        "ty_so_chung_ket",
+        "a_quan",
+        "hang_ba"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Giải_bóng_đá_Cúp_Quốc_gia_Việt_Nam",
+      "updated": "2026-12",
+      "size": 10662,
+      "files": {
+        "csv": {
+          "name": "vi-chung-ket-cup-quoc-gia_VI.csv",
+          "size": 3778
+        },
+        "xlsx": {
+          "name": "vi-chung-ket-cup-quoc-gia_VI.xlsx",
+          "size": 8659
         }
       }
     },
