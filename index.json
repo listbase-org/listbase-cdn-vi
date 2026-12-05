@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-04T02:26:24.269Z",
-  "total_datasets": 654,
-  "total_records": 133996,
+  "generated": "2026-12-05T02:28:09.447Z",
+  "total_datasets": 655,
+  "total_records": 134172,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -1760,6 +1760,37 @@
         "xlsx": {
           "name": "vi-phim-bi-cam-phat-hanh_VI.xlsx",
           "size": 9368
+        }
+      }
+    },
+    {
+      "id": "vi-phim-co-trang-viet-nam",
+      "name": "Danh sách phim cổ trang Việt Nam",
+      "category": "entertainment",
+      "record_count": 176,
+      "columns": [
+        "ten_phim",
+        "nam",
+        "loai_hinh",
+        "giai_doan",
+        "dao_dien",
+        "dien_vien",
+        "thoi_luong",
+        "thoi_dai",
+        "giai_thuong",
+        "ghi_chu"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_phim_cổ_trang_Việt_Nam",
+      "updated": "2026-12",
+      "size": 82784,
+      "files": {
+        "csv": {
+          "name": "vi-phim-co-trang-viet-nam_VI.csv",
+          "size": 44868
+        },
+        "xlsx": {
+          "name": "vi-phim-co-trang-viet-nam_VI.xlsx",
+          "size": 23939
         }
       }
     },
