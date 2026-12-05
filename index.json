@@ -1,12 +1,12 @@
 {
   "lang": "vi",
-  "generated": "2026-12-05T02:28:09.447Z",
-  "total_datasets": 655,
-  "total_records": 134172,
+  "generated": "2026-12-05T02:29:37.167Z",
+  "total_datasets": 656,
+  "total_records": 134418,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -381,6 +381,36 @@
         "xlsx": {
           "name": "vi-san-luong-lua-ca-nam-theo-tinh_VI.xlsx",
           "size": 20043
+        }
+      }
+    },
+    {
+      "id": "vi-san-luong-thit-hoi-xuat-chuong-34-tinh-thanh",
+      "name": "Sản lượng thịt hơi xuất chuồng phân theo địa phương – 34 tỉnh thành (2020–2025)",
+      "category": "agriculture",
+      "record_count": 246,
+      "columns": [
+        "dia_phuong",
+        "cap",
+        "vung",
+        "nam",
+        "so_bo",
+        "thit_trau_tan",
+        "thit_bo_tan",
+        "thit_lon_tan",
+        "thit_gia_cam_tan"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.37.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+      "updated": "2026-12",
+      "size": 75041,
+      "files": {
+        "csv": {
+          "name": "vi-san-luong-thit-hoi-xuat-chuong-34-tinh-thanh_VI.csv",
+          "size": 27839
+        },
+        "xlsx": {
+          "name": "vi-san-luong-thit-hoi-xuat-chuong-34-tinh-thanh_VI.xlsx",
+          "size": 19071
         }
       }
     },
