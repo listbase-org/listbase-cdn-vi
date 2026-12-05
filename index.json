@@ -1,12 +1,12 @@
 {
   "lang": "vi",
-  "generated": "2026-12-05T02:29:37.167Z",
-  "total_datasets": 656,
-  "total_records": 134418,
+  "generated": "2026-12-05T02:30:55.042Z",
+  "total_datasets": 657,
+  "total_records": 134664,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -285,6 +285,35 @@
         "xlsx": {
           "name": "vi-go-nhom-1_VI.xlsx",
           "size": 8932
+        }
+      }
+    },
+    {
+      "id": "vi-luong-thuc-co-hat-34-tinh-thanh",
+      "name": "Diện tích, sản lượng và bình quân lương thực có hạt theo địa phương – 34 tỉnh thành (2020–2025)",
+      "category": "agriculture",
+      "record_count": 246,
+      "columns": [
+        "dia_phuong",
+        "cap",
+        "vung",
+        "nam",
+        "so_bo",
+        "dien_tich_gieo_trong_nghin_ha",
+        "san_luong_nghin_tan",
+        "binh_quan_dau_nguoi_kg"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.04.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+      "updated": "2026-12",
+      "size": 74175,
+      "files": {
+        "csv": {
+          "name": "vi-luong-thuc-co-hat-34-tinh-thanh_VI.csv",
+          "size": 24514
+        },
+        "xlsx": {
+          "name": "vi-luong-thuc-co-hat-34-tinh-thanh_VI.xlsx",
+          "size": 16644
         }
       }
     },

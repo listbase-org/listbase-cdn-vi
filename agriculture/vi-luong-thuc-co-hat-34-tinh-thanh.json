@@ -1,0 +1,2526 @@
+{
+  "id": "vi-luong-thuc-co-hat-34-tinh-thanh",
+  "name": "Diện tích, sản lượng và bình quân lương thực có hạt theo địa phương – 34 tỉnh thành (2020–2025)",
+  "title": "Diện tích, sản lượng và bình quân lương thực có hạt theo địa phương – 34 tỉnh thành (2020–2025)",
+  "description": "Diện tích gieo trồng cây lương thực có hạt (nghìn ha), sản lượng lương thực có hạt (lúa và ngô, nghìn tấn) và sản lượng lương thực có hạt bình quân đầu người (kg) của cả nước, 6 vùng và 34 tỉnh, thành phố theo đơn vị hành chính mới, giai đoạn 2020–2025 (số liệu 2025 là sơ bộ). Nguồn: Cục Thống kê (NSO), bảng PL.V06.03–05.",
+  "category": "agriculture",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.04.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.04.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "updated": "2026-12",
+  "record_count": 246,
+  "columns": [
+    {
+      "key": "dia_phuong",
+      "label": "Dia Phuong",
+      "type": "string"
+    },
+    {
+      "key": "cap",
+      "label": "Cap",
+      "type": "string"
+    },
+    {
+      "key": "vung",
+      "label": "Vung",
+      "type": "string"
+    },
+    {
+      "key": "nam",
+      "label": "Nam",
+      "type": "number"
+    },
+    {
+      "key": "so_bo",
+      "label": "So Bo",
+      "type": "string"
+    },
+    {
+      "key": "dien_tich_gieo_trong_nghin_ha",
+      "label": "Dien Tich Gieo Trong Nghin Ha",
+      "type": "number"
+    },
+    {
+      "key": "san_luong_nghin_tan",
+      "label": "San Luong Nghin Tan",
+      "type": "number"
+    },
+    {
+      "key": "binh_quan_dau_nguoi_kg",
+      "label": "Binh Quan Dau Nguoi Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 8222.6,
+      "san_luong_nghin_tan": 47325.5,
+      "binh_quan_dau_nguoi_kg": 485
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 8142.9,
+      "san_luong_nghin_tan": 48301,
+      "binh_quan_dau_nguoi_kg": 490.3
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 7997,
+      "san_luong_nghin_tan": 47085.6,
+      "binh_quan_dau_nguoi_kg": 473.4
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 8004.2,
+      "san_luong_nghin_tan": 47935.7,
+      "binh_quan_dau_nguoi_kg": 477.9
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 7998.8,
+      "san_luong_nghin_tan": 47854.6,
+      "binh_quan_dau_nguoi_kg": 472.2
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 7984.6,
+      "san_luong_nghin_tan": 47765.8,
+      "binh_quan_dau_nguoi_kg": 466.7
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1095.4,
+      "san_luong_nghin_tan": 6630.9,
+      "binh_quan_dau_nguoi_kg": 281.1
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1077.9,
+      "san_luong_nghin_tan": 6593.2,
+      "binh_quan_dau_nguoi_kg": 275.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1058,
+      "san_luong_nghin_tan": 6482.3,
+      "binh_quan_dau_nguoi_kg": 268.4
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1038.4,
+      "san_luong_nghin_tan": 6357.8,
+      "binh_quan_dau_nguoi_kg": 260.1
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1029.5,
+      "san_luong_nghin_tan": 5838.4,
+      "binh_quan_dau_nguoi_kg": 235.9
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 1008,
+      "san_luong_nghin_tan": 6110.1,
+      "binh_quan_dau_nguoi_kg": 243.7
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 179.4,
+      "san_luong_nghin_tan": 1044.7,
+      "binh_quan_dau_nguoi_kg": 126.7
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 175.3,
+      "san_luong_nghin_tan": 1053.3,
+      "binh_quan_dau_nguoi_kg": 126.4
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 172.2,
+      "san_luong_nghin_tan": 1024.9,
+      "binh_quan_dau_nguoi_kg": 121.5
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 167.2,
+      "san_luong_nghin_tan": 1003.6,
+      "binh_quan_dau_nguoi_kg": 116.9
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 165,
+      "san_luong_nghin_tan": 924,
+      "binh_quan_dau_nguoi_kg": 106
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 160.7,
+      "san_luong_nghin_tan": 958,
+      "binh_quan_dau_nguoi_kg": 108.2
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 175.8,
+      "san_luong_nghin_tan": 1036.7,
+      "binh_quan_dau_nguoi_kg": 317.9
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 172.7,
+      "san_luong_nghin_tan": 1030.1,
+      "binh_quan_dau_nguoi_kg": 308.6
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 168.8,
+      "san_luong_nghin_tan": 1005.9,
+      "binh_quan_dau_nguoi_kg": 297.7
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 165.8,
+      "san_luong_nghin_tan": 978.9,
+      "binh_quan_dau_nguoi_kg": 284.6
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 164.2,
+      "san_luong_nghin_tan": 883.7,
+      "binh_quan_dau_nguoi_kg": 251.8
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 161.4,
+      "san_luong_nghin_tan": 902.3,
+      "binh_quan_dau_nguoi_kg": 252.6
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 45.2,
+      "san_luong_nghin_tan": 226.4,
+      "binh_quan_dau_nguoi_kg": 169.3
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 44.1,
+      "san_luong_nghin_tan": 223.2,
+      "binh_quan_dau_nguoi_kg": 165.2
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 43.2,
+      "san_luong_nghin_tan": 223.3,
+      "binh_quan_dau_nguoi_kg": 163.9
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 42.7,
+      "san_luong_nghin_tan": 218,
+      "binh_quan_dau_nguoi_kg": 157.8
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 42.9,
+      "san_luong_nghin_tan": 212,
+      "binh_quan_dau_nguoi_kg": 151.8
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 42.7,
+      "san_luong_nghin_tan": 216.6,
+      "binh_quan_dau_nguoi_kg": 153.4
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 175.7,
+      "san_luong_nghin_tan": 1085,
+      "binh_quan_dau_nguoi_kg": 273.3
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 173.4,
+      "san_luong_nghin_tan": 1096.5,
+      "binh_quan_dau_nguoi_kg": 273.5
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 171,
+      "san_luong_nghin_tan": 1086.3,
+      "binh_quan_dau_nguoi_kg": 269.2
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 168.4,
+      "san_luong_nghin_tan": 1066.2,
+      "binh_quan_dau_nguoi_kg": 262.5
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 167.6,
+      "san_luong_nghin_tan": 948,
+      "binh_quan_dau_nguoi_kg": 231.1
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 164,
+      "san_luong_nghin_tan": 1032.2,
+      "binh_quan_dau_nguoi_kg": 248.7
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 227.5,
+      "san_luong_nghin_tan": 1468.6,
+      "binh_quan_dau_nguoi_kg": 467.8
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 223.1,
+      "san_luong_nghin_tan": 1431.8,
+      "binh_quan_dau_nguoi_kg": 453.3
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 217.5,
+      "san_luong_nghin_tan": 1402.5,
+      "binh_quan_dau_nguoi_kg": 442.5
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 212.2,
+      "san_luong_nghin_tan": 1365.9,
+      "binh_quan_dau_nguoi_kg": 429.1
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 210.2,
+      "san_luong_nghin_tan": 1198,
+      "binh_quan_dau_nguoi_kg": 373.4
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 205.9,
+      "san_luong_nghin_tan": 1327,
+      "binh_quan_dau_nguoi_kg": 410.2
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 291.8,
+      "san_luong_nghin_tan": 1769.5,
+      "binh_quan_dau_nguoi_kg": 486.6
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 289.2,
+      "san_luong_nghin_tan": 1758.2,
+      "binh_quan_dau_nguoi_kg": 472.8
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 285.3,
+      "san_luong_nghin_tan": 1739.3,
+      "binh_quan_dau_nguoi_kg": 461.9
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 282.1,
+      "san_luong_nghin_tan": 1725.2,
+      "binh_quan_dau_nguoi_kg": 455.2
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 279.7,
+      "san_luong_nghin_tan": 1672.7,
+      "binh_quan_dau_nguoi_kg": 438
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 273.3,
+      "san_luong_nghin_tan": 1674,
+      "binh_quan_dau_nguoi_kg": 435.5
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1044.8,
+      "san_luong_nghin_tan": 4841.6,
+      "binh_quan_dau_nguoi_kg": 401.6
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1030.3,
+      "san_luong_nghin_tan": 4864.5,
+      "binh_quan_dau_nguoi_kg": 397.4
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1021.3,
+      "san_luong_nghin_tan": 4842,
+      "binh_quan_dau_nguoi_kg": 392.7
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1013.4,
+      "san_luong_nghin_tan": 4827.4,
+      "binh_quan_dau_nguoi_kg": 387.7
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1003.2,
+      "san_luong_nghin_tan": 4719.2,
+      "binh_quan_dau_nguoi_kg": 374.5
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 998.6,
+      "san_luong_nghin_tan": 4777.3,
+      "binh_quan_dau_nguoi_kg": 375.3
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 69.8,
+      "san_luong_nghin_tan": 281.4,
+      "binh_quan_dau_nguoi_kg": 527.9
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 70.5,
+      "san_luong_nghin_tan": 290.2,
+      "binh_quan_dau_nguoi_kg": 535.2
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 71.5,
+      "san_luong_nghin_tan": 299,
+      "binh_quan_dau_nguoi_kg": 550.6
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 71.4,
+      "san_luong_nghin_tan": 288.1,
+      "binh_quan_dau_nguoi_kg": 525.8
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 71,
+      "san_luong_nghin_tan": 283.7,
+      "binh_quan_dau_nguoi_kg": 508.1
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 69.8,
+      "san_luong_nghin_tan": 271.4,
+      "binh_quan_dau_nguoi_kg": 482
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 156.5,
+      "san_luong_nghin_tan": 763.6,
+      "binh_quan_dau_nguoi_kg": 459.1
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 155.2,
+      "san_luong_nghin_tan": 765,
+      "binh_quan_dau_nguoi_kg": 453
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 155.3,
+      "san_luong_nghin_tan": 765.3,
+      "binh_quan_dau_nguoi_kg": 450.6
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 154.5,
+      "san_luong_nghin_tan": 755.4,
+      "binh_quan_dau_nguoi_kg": 441.2
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 152,
+      "san_luong_nghin_tan": 744.1,
+      "binh_quan_dau_nguoi_kg": 429.7
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 155.2,
+      "san_luong_nghin_tan": 760.5,
+      "binh_quan_dau_nguoi_kg": 435
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 144.6,
+      "san_luong_nghin_tan": 660.9,
+      "binh_quan_dau_nguoi_kg": 418.8
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 142.5,
+      "san_luong_nghin_tan": 659,
+      "binh_quan_dau_nguoi_kg": 410.7
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 140.3,
+      "san_luong_nghin_tan": 659.2,
+      "binh_quan_dau_nguoi_kg": 407.4
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 140.4,
+      "san_luong_nghin_tan": 647.6,
+      "binh_quan_dau_nguoi_kg": 396
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 138.2,
+      "san_luong_nghin_tan": 621.1,
+      "binh_quan_dau_nguoi_kg": 374.9
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 138.7,
+      "san_luong_nghin_tan": 651.3,
+      "binh_quan_dau_nguoi_kg": 388.7
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 123,
+      "san_luong_nghin_tan": 640.2,
+      "binh_quan_dau_nguoi_kg": 394.1
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 121.8,
+      "san_luong_nghin_tan": 641.7,
+      "binh_quan_dau_nguoi_kg": 389.6
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 120.5,
+      "san_luong_nghin_tan": 637.5,
+      "binh_quan_dau_nguoi_kg": 384
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 119.3,
+      "san_luong_nghin_tan": 620.8,
+      "binh_quan_dau_nguoi_kg": 370.2
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 118.3,
+      "san_luong_nghin_tan": 587.3,
+      "binh_quan_dau_nguoi_kg": 346.6
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 117.2,
+      "san_luong_nghin_tan": 587.6,
+      "binh_quan_dau_nguoi_kg": 343.3
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 67.5,
+      "san_luong_nghin_tan": 304.2,
+      "binh_quan_dau_nguoi_kg": 385.7
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 65.9,
+      "san_luong_nghin_tan": 296.9,
+      "binh_quan_dau_nguoi_kg": 372.6
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 67.3,
+      "san_luong_nghin_tan": 309.6,
+      "binh_quan_dau_nguoi_kg": 386
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 67.8,
+      "san_luong_nghin_tan": 316.9,
+      "binh_quan_dau_nguoi_kg": 392.6
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 67.9,
+      "san_luong_nghin_tan": 321.8,
+      "binh_quan_dau_nguoi_kg": 395.3
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 67.8,
+      "san_luong_nghin_tan": 313.9,
+      "binh_quan_dau_nguoi_kg": 382.5
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 212.2,
+      "san_luong_nghin_tan": 1139.9,
+      "binh_quan_dau_nguoi_kg": 324.4
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 210.8,
+      "san_luong_nghin_tan": 1162.6,
+      "binh_quan_dau_nguoi_kg": 325.6
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 210.2,
+      "san_luong_nghin_tan": 1124.7,
+      "binh_quan_dau_nguoi_kg": 313.3
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 205.3,
+      "san_luong_nghin_tan": 1144.7,
+      "binh_quan_dau_nguoi_kg": 316
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 205,
+      "san_luong_nghin_tan": 1110.8,
+      "binh_quan_dau_nguoi_kg": 303.2
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 203.2,
+      "san_luong_nghin_tan": 1140.3,
+      "binh_quan_dau_nguoi_kg": 308.1
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 80.3,
+      "san_luong_nghin_tan": 268.1,
+      "binh_quan_dau_nguoi_kg": 437
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 81,
+      "san_luong_nghin_tan": 277.1,
+      "binh_quan_dau_nguoi_kg": 443.3
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 80.7,
+      "san_luong_nghin_tan": 282.9,
+      "binh_quan_dau_nguoi_kg": 444.9
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 80,
+      "san_luong_nghin_tan": 285.5,
+      "binh_quan_dau_nguoi_kg": 441.8
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 79.5,
+      "san_luong_nghin_tan": 287,
+      "binh_quan_dau_nguoi_kg": 437.1
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 76.6,
+      "san_luong_nghin_tan": 281.6,
+      "binh_quan_dau_nguoi_kg": 422
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 54,
+      "san_luong_nghin_tan": 220.1,
+      "binh_quan_dau_nguoi_kg": 468.5
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 53.1,
+      "san_luong_nghin_tan": 226.5,
+      "binh_quan_dau_nguoi_kg": 473.4
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 52.5,
+      "san_luong_nghin_tan": 228.5,
+      "binh_quan_dau_nguoi_kg": 474.1
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 51,
+      "san_luong_nghin_tan": 225.2,
+      "binh_quan_dau_nguoi_kg": 460.3
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 50.5,
+      "san_luong_nghin_tan": 228.3,
+      "binh_quan_dau_nguoi_kg": 460.7
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 49.5,
+      "san_luong_nghin_tan": 227.1,
+      "binh_quan_dau_nguoi_kg": 453.1
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 136.9,
+      "san_luong_nghin_tan": 563.2,
+      "binh_quan_dau_nguoi_kg": 443.3
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 129.4,
+      "san_luong_nghin_tan": 545.4,
+      "binh_quan_dau_nguoi_kg": 423.6
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 123,
+      "san_luong_nghin_tan": 535.2,
+      "binh_quan_dau_nguoi_kg": 411.6
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 123.7,
+      "san_luong_nghin_tan": 543.2,
+      "binh_quan_dau_nguoi_kg": 413.6
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 120.8,
+      "san_luong_nghin_tan": 535,
+      "binh_quan_dau_nguoi_kg": 402.1
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 120.7,
+      "san_luong_nghin_tan": 543.7,
+      "binh_quan_dau_nguoi_kg": 405.4
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 781.6,
+      "san_luong_nghin_tan": 4245.4,
+      "binh_quan_dau_nguoi_kg": 386
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 784.5,
+      "san_luong_nghin_tan": 4460.8,
+      "binh_quan_dau_nguoi_kg": 400
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 773.5,
+      "san_luong_nghin_tan": 4227.4,
+      "binh_quan_dau_nguoi_kg": 378
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 765.8,
+      "san_luong_nghin_tan": 4394.4,
+      "binh_quan_dau_nguoi_kg": 390.8
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 765.1,
+      "san_luong_nghin_tan": 4460.5,
+      "binh_quan_dau_nguoi_kg": 393.7
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 759.5,
+      "san_luong_nghin_tan": 4020.6,
+      "binh_quan_dau_nguoi_kg": 353
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 273.9,
+      "san_luong_nghin_tan": 1574.1,
+      "binh_quan_dau_nguoi_kg": 429.5
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 273.8,
+      "san_luong_nghin_tan": 1611.8,
+      "binh_quan_dau_nguoi_kg": 433.7
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 270.1,
+      "san_luong_nghin_tan": 1584.6,
+      "binh_quan_dau_nguoi_kg": 425.7
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 264.5,
+      "san_luong_nghin_tan": 1571.3,
+      "binh_quan_dau_nguoi_kg": 420.2
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 264.3,
+      "san_luong_nghin_tan": 1569.1,
+      "binh_quan_dau_nguoi_kg": 416.8
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 261.1,
+      "san_luong_nghin_tan": 1454,
+      "binh_quan_dau_nguoi_kg": 385.5
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 225.7,
+      "san_luong_nghin_tan": 1177.8,
+      "binh_quan_dau_nguoi_kg": 350
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 225.1,
+      "san_luong_nghin_tan": 1250.9,
+      "binh_quan_dau_nguoi_kg": 366.9
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 218.9,
+      "san_luong_nghin_tan": 1207.2,
+      "binh_quan_dau_nguoi_kg": 353
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 215.7,
+      "san_luong_nghin_tan": 1221.8,
+      "binh_quan_dau_nguoi_kg": 355
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 214.3,
+      "san_luong_nghin_tan": 1234.2,
+      "binh_quan_dau_nguoi_kg": 355.4
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 211.9,
+      "san_luong_nghin_tan": 1079.9,
+      "binh_quan_dau_nguoi_kg": 308.7
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 114.3,
+      "san_luong_nghin_tan": 580.4,
+      "binh_quan_dau_nguoi_kg": 447.6
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 117.1,
+      "san_luong_nghin_tan": 633.3,
+      "binh_quan_dau_nguoi_kg": 482
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 117.7,
+      "san_luong_nghin_tan": 616.7,
+      "binh_quan_dau_nguoi_kg": 468.2
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 118.6,
+      "san_luong_nghin_tan": 646.1,
+      "binh_quan_dau_nguoi_kg": 488.1
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 118.8,
+      "san_luong_nghin_tan": 670.8,
+      "binh_quan_dau_nguoi_kg": 504.4
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 119.5,
+      "san_luong_nghin_tan": 564.2,
+      "binh_quan_dau_nguoi_kg": 422.6
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 112,
+      "san_luong_nghin_tan": 587,
+      "binh_quan_dau_nguoi_kg": 381.3
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 113.1,
+      "san_luong_nghin_tan": 616.5,
+      "binh_quan_dau_nguoi_kg": 395.6
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 112.5,
+      "san_luong_nghin_tan": 546.4,
+      "binh_quan_dau_nguoi_kg": 349.2
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 112,
+      "san_luong_nghin_tan": 614.3,
+      "binh_quan_dau_nguoi_kg": 390.6
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 112.8,
+      "san_luong_nghin_tan": 634.4,
+      "binh_quan_dau_nguoi_kg": 400.5
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 112.2,
+      "san_luong_nghin_tan": 590.5,
+      "binh_quan_dau_nguoi_kg": 370.4
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 55.7,
+      "san_luong_nghin_tan": 326.1,
+      "binh_quan_dau_nguoi_kg": 287.7
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 55.4,
+      "san_luong_nghin_tan": 348.3,
+      "binh_quan_dau_nguoi_kg": 301.9
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 54.3,
+      "san_luong_nghin_tan": 272.5,
+      "binh_quan_dau_nguoi_kg": 234.9
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 55,
+      "san_luong_nghin_tan": 340.8,
+      "binh_quan_dau_nguoi_kg": 292.1
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 55,
+      "san_luong_nghin_tan": 352,
+      "binh_quan_dau_nguoi_kg": 298.7
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 54.8,
+      "san_luong_nghin_tan": 332,
+      "binh_quan_dau_nguoi_kg": 278.9
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 989.3,
+      "san_luong_nghin_tan": 5802.2,
+      "binh_quan_dau_nguoi_kg": 379.8
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1013.6,
+      "san_luong_nghin_tan": 6100,
+      "binh_quan_dau_nguoi_kg": 394.4
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1009.8,
+      "san_luong_nghin_tan": 6048.7,
+      "binh_quan_dau_nguoi_kg": 388.7
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1016.7,
+      "san_luong_nghin_tan": 6237.5,
+      "binh_quan_dau_nguoi_kg": 397.6
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1009.9,
+      "san_luong_nghin_tan": 6332.9,
+      "binh_quan_dau_nguoi_kg": 399
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 1017.1,
+      "san_luong_nghin_tan": 6357.6,
+      "binh_quan_dau_nguoi_kg": 396.7
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 100.1,
+      "san_luong_nghin_tan": 539.6,
+      "binh_quan_dau_nguoi_kg": 201.8
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 99.2,
+      "san_luong_nghin_tan": 551.7,
+      "binh_quan_dau_nguoi_kg": 203.3
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 99.7,
+      "san_luong_nghin_tan": 521.3,
+      "binh_quan_dau_nguoi_kg": 190.3
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 99.2,
+      "san_luong_nghin_tan": 554.6,
+      "binh_quan_dau_nguoi_kg": 200.1
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 99.4,
+      "san_luong_nghin_tan": 577.3,
+      "binh_quan_dau_nguoi_kg": 204.7
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 99.5,
+      "san_luong_nghin_tan": 572.8,
+      "binh_quan_dau_nguoi_kg": 200.5
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 110.2,
+      "san_luong_nghin_tan": 589.7,
+      "binh_quan_dau_nguoi_kg": 329.6
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 112.2,
+      "san_luong_nghin_tan": 620.5,
+      "binh_quan_dau_nguoi_kg": 342.3
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 113,
+      "san_luong_nghin_tan": 612.3,
+      "binh_quan_dau_nguoi_kg": 335.4
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 112.1,
+      "san_luong_nghin_tan": 623.9,
+      "binh_quan_dau_nguoi_kg": 339.2
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 111,
+      "san_luong_nghin_tan": 632.9,
+      "binh_quan_dau_nguoi_kg": 340
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 111.7,
+      "san_luong_nghin_tan": 639,
+      "binh_quan_dau_nguoi_kg": 339.7
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 81.8,
+      "san_luong_nghin_tan": 453.1,
+      "binh_quan_dau_nguoi_kg": 149.6
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 106.4,
+      "san_luong_nghin_tan": 610.6,
+      "binh_quan_dau_nguoi_kg": 198.4
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 105.1,
+      "san_luong_nghin_tan": 603.7,
+      "binh_quan_dau_nguoi_kg": 195
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 109,
+      "san_luong_nghin_tan": 627.5,
+      "binh_quan_dau_nguoi_kg": 201.1
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 106.8,
+      "san_luong_nghin_tan": 630.7,
+      "binh_quan_dau_nguoi_kg": 200
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 106,
+      "san_luong_nghin_tan": 602.9,
+      "binh_quan_dau_nguoi_kg": 189.4
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 222,
+      "san_luong_nghin_tan": 1260.5,
+      "binh_quan_dau_nguoi_kg": 687.3
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 216.6,
+      "san_luong_nghin_tan": 1271.5,
+      "binh_quan_dau_nguoi_kg": 689.5
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 215.9,
+      "san_luong_nghin_tan": 1290.7,
+      "binh_quan_dau_nguoi_kg": 696.7
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 216.2,
+      "san_luong_nghin_tan": 1320.6,
+      "binh_quan_dau_nguoi_kg": 709.3
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 213.6,
+      "san_luong_nghin_tan": 1315,
+      "binh_quan_dau_nguoi_kg": 698.7
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 216.3,
+      "san_luong_nghin_tan": 1339.6,
+      "binh_quan_dau_nguoi_kg": 705.6
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 254.3,
+      "san_luong_nghin_tan": 1642.9,
+      "binh_quan_dau_nguoi_kg": 595
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 251.9,
+      "san_luong_nghin_tan": 1664.2,
+      "binh_quan_dau_nguoi_kg": 597.6
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 254,
+      "san_luong_nghin_tan": 1658.2,
+      "binh_quan_dau_nguoi_kg": 593.2
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 255.9,
+      "san_luong_nghin_tan": 1727,
+      "binh_quan_dau_nguoi_kg": 614.8
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 254.8,
+      "san_luong_nghin_tan": 1771.5,
+      "binh_quan_dau_nguoi_kg": 625.7
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 258.6,
+      "san_luong_nghin_tan": 1799.3,
+      "binh_quan_dau_nguoi_kg": 631.5
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 220.9,
+      "san_luong_nghin_tan": 1316.4,
+      "binh_quan_dau_nguoi_kg": 413.1
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 227.4,
+      "san_luong_nghin_tan": 1381.5,
+      "binh_quan_dau_nguoi_kg": 427.4
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 222,
+      "san_luong_nghin_tan": 1362.6,
+      "binh_quan_dau_nguoi_kg": 418.6
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 224.3,
+      "san_luong_nghin_tan": 1383.8,
+      "binh_quan_dau_nguoi_kg": 421.1
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 224.3,
+      "san_luong_nghin_tan": 1405.5,
+      "binh_quan_dau_nguoi_kg": 422.8
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 225.1,
+      "san_luong_nghin_tan": 1404,
+      "binh_quan_dau_nguoi_kg": 418.3
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 823.3,
+      "san_luong_nghin_tan": 4640.5,
+      "binh_quan_dau_nguoi_kg": 231.4
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 825.2,
+      "san_luong_nghin_tan": 4729,
+      "binh_quan_dau_nguoi_kg": 236
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 816,
+      "san_luong_nghin_tan": 4647.1,
+      "binh_quan_dau_nguoi_kg": 226.2
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 823,
+      "san_luong_nghin_tan": 4884.8,
+      "binh_quan_dau_nguoi_kg": 235.3
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 846.4,
+      "san_luong_nghin_tan": 5044.9,
+      "binh_quan_dau_nguoi_kg": 240.3
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 857.8,
+      "san_luong_nghin_tan": 5091.5,
+      "binh_quan_dau_nguoi_kg": 239.3
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 655.4,
+      "san_luong_nghin_tan": 3658.8,
+      "binh_quan_dau_nguoi_kg": 1265.2
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 664.7,
+      "san_luong_nghin_tan": 3766.8,
+      "binh_quan_dau_nguoi_kg": 1295.5
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 662.2,
+      "san_luong_nghin_tan": 3701.8,
+      "binh_quan_dau_nguoi_kg": 1266.4
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 670.3,
+      "san_luong_nghin_tan": 3932.7,
+      "binh_quan_dau_nguoi_kg": 1338.4
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 694.6,
+      "san_luong_nghin_tan": 4084.9,
+      "binh_quan_dau_nguoi_kg": 1380.5
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 706.2,
+      "san_luong_nghin_tan": 4125,
+      "binh_quan_dau_nguoi_kg": 1384.1
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 106.4,
+      "san_luong_nghin_tan": 663.9,
+      "binh_quan_dau_nguoi_kg": 158.5
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 103.2,
+      "san_luong_nghin_tan": 651.3,
+      "binh_quan_dau_nguoi_kg": 155.3
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 100.9,
+      "san_luong_nghin_tan": 648.9,
+      "binh_quan_dau_nguoi_kg": 151.2
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 99.9,
+      "san_luong_nghin_tan": 649.4,
+      "binh_quan_dau_nguoi_kg": 149.1
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 98,
+      "san_luong_nghin_tan": 649.6,
+      "binh_quan_dau_nguoi_kg": 146.7
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 97.6,
+      "san_luong_nghin_tan": 656.9,
+      "binh_quan_dau_nguoi_kg": 146.2
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 61.5,
+      "san_luong_nghin_tan": 317.8,
+      "binh_quan_dau_nguoi_kg": 24.5
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 57.3,
+      "san_luong_nghin_tan": 310.9,
+      "binh_quan_dau_nguoi_kg": 24
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 52.9,
+      "san_luong_nghin_tan": 296.4,
+      "binh_quan_dau_nguoi_kg": 22.2
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 52.8,
+      "san_luong_nghin_tan": 302.7,
+      "binh_quan_dau_nguoi_kg": 22.5
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 53.8,
+      "san_luong_nghin_tan": 310.4,
+      "binh_quan_dau_nguoi_kg": 22.8
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 54,
+      "san_luong_nghin_tan": 309.6,
+      "binh_quan_dau_nguoi_kg": 22.4
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 3488.2,
+      "san_luong_nghin_tan": 21164.9,
+      "binh_quan_dau_nguoi_kg": 1356.3
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 3411.4,
+      "san_luong_nghin_tan": 21553.6,
+      "binh_quan_dau_nguoi_kg": 1373.1
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 3318.3,
+      "san_luong_nghin_tan": 20838.1,
+      "binh_quan_dau_nguoi_kg": 1327.5
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 3347.1,
+      "san_luong_nghin_tan": 21233.9,
+      "binh_quan_dau_nguoi_kg": 1350.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 3344.7,
+      "san_luong_nghin_tan": 21458.6,
+      "binh_quan_dau_nguoi_kg": 1358.9
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 3343.7,
+      "san_luong_nghin_tan": 21408.8,
+      "binh_quan_dau_nguoi_kg": 1350.4
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 378.2,
+      "san_luong_nghin_tan": 1918.8,
+      "binh_quan_dau_nguoi_kg": 577
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 385.3,
+      "san_luong_nghin_tan": 2159.2,
+      "binh_quan_dau_nguoi_kg": 645.8
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 340.3,
+      "san_luong_nghin_tan": 1874.5,
+      "binh_quan_dau_nguoi_kg": 560.2
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 343.6,
+      "san_luong_nghin_tan": 1924.8,
+      "binh_quan_dau_nguoi_kg": 574.8
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 332.7,
+      "san_luong_nghin_tan": 1927.9,
+      "binh_quan_dau_nguoi_kg": 572.5
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 333.5,
+      "san_luong_nghin_tan": 1859.7,
+      "binh_quan_dau_nguoi_kg": 550.3
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 658.5,
+      "san_luong_nghin_tan": 4232.2,
+      "binh_quan_dau_nguoi_kg": 1254.9
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 642.4,
+      "san_luong_nghin_tan": 4219.2,
+      "binh_quan_dau_nguoi_kg": 1248
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 623.3,
+      "san_luong_nghin_tan": 4117.6,
+      "binh_quan_dau_nguoi_kg": 1216.3
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 634.8,
+      "san_luong_nghin_tan": 4166.5,
+      "binh_quan_dau_nguoi_kg": 1228.7
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 623.5,
+      "san_luong_nghin_tan": 4130.9,
+      "binh_quan_dau_nguoi_kg": 1216
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 618.8,
+      "san_luong_nghin_tan": 4153.9,
+      "binh_quan_dau_nguoi_kg": 1220.4
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1369.1,
+      "san_luong_nghin_tan": 8588.7,
+      "binh_quan_dau_nguoi_kg": 2363.8
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1346.1,
+      "san_luong_nghin_tan": 8703.1,
+      "binh_quan_dau_nguoi_kg": 2376.7
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1310.6,
+      "san_luong_nghin_tan": 8403.5,
+      "binh_quan_dau_nguoi_kg": 2297.8
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1334.9,
+      "san_luong_nghin_tan": 8674.1,
+      "binh_quan_dau_nguoi_kg": 2368.9
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 1350.3,
+      "san_luong_nghin_tan": 8827.7,
+      "binh_quan_dau_nguoi_kg": 2399.3
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 1349.6,
+      "san_luong_nghin_tan": 8795.9,
+      "binh_quan_dau_nguoi_kg": 2380.8
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 781.6,
+      "san_luong_nghin_tan": 4803.2,
+      "binh_quan_dau_nguoi_kg": 1517
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 745.7,
+      "san_luong_nghin_tan": 4782.7,
+      "binh_quan_dau_nguoi_kg": 1502.2
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 743.4,
+      "san_luong_nghin_tan": 4696.4,
+      "binh_quan_dau_nguoi_kg": 1477
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 730,
+      "san_luong_nghin_tan": 4656.5,
+      "binh_quan_dau_nguoi_kg": 1461.6
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 732.2,
+      "san_luong_nghin_tan": 4726.4,
+      "binh_quan_dau_nguoi_kg": 1473.8
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 725.8,
+      "san_luong_nghin_tan": 4682.5,
+      "binh_quan_dau_nguoi_kg": 1452
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 300.8,
+      "san_luong_nghin_tan": 1622,
+      "binh_quan_dau_nguoi_kg": 769.7
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 291.9,
+      "san_luong_nghin_tan": 1689.4,
+      "binh_quan_dau_nguoi_kg": 794.2
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 300.7,
+      "san_luong_nghin_tan": 1746.1,
+      "binh_quan_dau_nguoi_kg": 820
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 303.8,
+      "san_luong_nghin_tan": 1812.1,
+      "binh_quan_dau_nguoi_kg": 849.7
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_bo": "",
+      "dien_tich_gieo_trong_nghin_ha": 305.9,
+      "san_luong_nghin_tan": 1845.6,
+      "binh_quan_dau_nguoi_kg": 862.1
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_bo": "Sơ bộ",
+      "dien_tich_gieo_trong_nghin_ha": 316,
+      "san_luong_nghin_tan": 1916.8,
+      "binh_quan_dau_nguoi_kg": 891.3
+    }
+  ],
+  "meta": {
+    "title": "Diện tích, sản lượng và bình quân lương thực có hạt theo địa phương – 34 tỉnh thành (2020–2025) - Free Download",
+    "description": "Diện tích gieo trồng cây lương thực có hạt (nghìn ha), sản lượng lương thực có hạt (lúa và ngô, nghìn tấn) và sản lượng lương thực có hạt bình quân đầu người (kg) của cả nước, 6 vùng và 34 tỉnh, thành phố theo đơn vị hành chính mới, giai đoạn 2020–2025 (số liệu 2025 là sơ bộ). Nguồn: Cục Thống kê (NSO), bảng PL.V06.03–05. Contains 246 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Diện tích, sản lượng và bình quân lương thực có hạt theo địa phương – 34 tỉnh thành (2020–2025) | ListBase",
+    "seo_description": "Download Diện tích, sản lượng và bình quân lương thực có hạt theo địa phương – 34 tỉnh thành (2020–2025) — 246 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 246 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.04.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2"
+    ]
+  }
+}
