@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-05T02:30:55.042Z",
-  "total_datasets": 657,
-  "total_records": 134664,
+  "generated": "2026-12-06T02:34:15.193Z",
+  "total_datasets": 658,
+  "total_records": 134797,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1704,6 +1704,32 @@
         "xlsx": {
           "name": "vi-dai-dien-thi-hoa-hau-quoc-te_VI.xlsx",
           "size": 18195
+        }
+      }
+    },
+    {
+      "id": "vi-giai-canh-dieu-vang",
+      "name": "Các tác phẩm đoạt Giải Cánh diều Vàng",
+      "category": "entertainment",
+      "record_count": 133,
+      "columns": [
+        "nam",
+        "hang_muc",
+        "tac_pham",
+        "dao_dien_tac_gia",
+        "don_vi_san_xuat"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Giải_Cánh_diều",
+      "updated": "2026-12",
+      "size": 34914,
+      "files": {
+        "csv": {
+          "name": "vi-giai-canh-dieu-vang_VI.csv",
+          "size": 17559
+        },
+        "xlsx": {
+          "name": "vi-giai-canh-dieu-vang_VI.xlsx",
+          "size": 13685
         }
       }
     },
