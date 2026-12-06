@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-06T02:34:25.195Z",
-  "total_datasets": 659,
-  "total_records": 134821,
+  "generated": "2026-12-06T02:34:34.041Z",
+  "total_datasets": 660,
+  "total_records": 134852,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3152,6 +3152,43 @@
         "xlsx": {
           "name": "vi-nha-hang-michelin_VI.xlsx",
           "size": 65804
+        }
+      }
+    },
+    {
+      "id": "vi-san-luong-thuc-pham-che-bien-chu-yeu",
+      "name": "Sản lượng một số sản phẩm thực phẩm, đồ uống chế biến chủ yếu của Việt Nam (1995–2025)",
+      "category": "food",
+      "record_count": 31,
+      "columns": [
+        "nam",
+        "so_bo",
+        "gao_xay_xat_nghin_tan",
+        "dau_thuc_vat_tinh_luyen_nghin_tan",
+        "bot_ngot_nghin_tan",
+        "che_che_bien_nghin_tan",
+        "ca_phe_bot_va_hoa_tan_nghin_tan",
+        "sua_tuoi_trieu_lit",
+        "sua_bot_nghin_tan",
+        "nuoc_mam_trieu_lit",
+        "muoi_bien_nghin_tan",
+        "thuy_san_uop_dong_nghin_tan",
+        "qua_va_hat_dong_hop_nghin_tan",
+        "bia_trieu_lit",
+        "ruou_manh_va_ruou_trang_trieu_lit",
+        "nuoc_khoang_trieu_lit"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/C%C3%B4ng%20nghi%E1%BB%87p/C%C3%B4ng%20nghi%E1%BB%87p/V07.05.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+      "updated": "2026-12",
+      "size": 22895,
+      "files": {
+        "csv": {
+          "name": "vi-san-luong-thuc-pham-che-bien-chu-yeu_VI.csv",
+          "size": 3806
+        },
+        "xlsx": {
+          "name": "vi-san-luong-thuc-pham-che-bien-chu-yeu_VI.xlsx",
+          "size": 9815
         }
       }
     },
