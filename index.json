@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-06T02:34:15.193Z",
-  "total_datasets": 658,
-  "total_records": 134797,
+  "generated": "2026-12-06T02:34:25.195Z",
+  "total_datasets": 659,
+  "total_records": 134821,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1400,6 +1400,38 @@
         "xlsx": {
           "name": "vi-bo-truong-bo-giao-duc_VI.xlsx",
           "size": 8781
+        }
+      }
+    },
+    {
+      "id": "vi-giao-duc-dai-hoc-theo-nam",
+      "name": "Giáo dục đại học ở Việt Nam qua các năm (2000–2023)",
+      "category": "education",
+      "record_count": 24,
+      "columns": [
+        "nam",
+        "so_truong",
+        "truong_cong_lap",
+        "truong_ngoai_cong_lap",
+        "giang_vien_nghin_nguoi",
+        "giang_vien_nu_nghin_nguoi",
+        "sinh_vien_nghin_nguoi",
+        "sinh_vien_nu_nghin_nguoi",
+        "sinh_vien_ngoai_cong_lap_nghin_nguoi",
+        "sinh_vien_tot_nghiep_nghin_nguoi",
+        "sinh_vien_tren_10000_dan"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/V13.24.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+      "updated": "2026-12",
+      "size": 13676,
+      "files": {
+        "csv": {
+          "name": "vi-giao-duc-dai-hoc-theo-nam_VI.csv",
+          "size": 2113
+        },
+        "xlsx": {
+          "name": "vi-giao-duc-dai-hoc-theo-nam_VI.xlsx",
+          "size": 8453
         }
       }
     },

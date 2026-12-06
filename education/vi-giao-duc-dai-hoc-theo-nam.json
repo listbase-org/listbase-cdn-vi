@@ -1,0 +1,393 @@
+{
+  "id": "vi-giao-duc-dai-hoc-theo-nam",
+  "name": "Giáo dục đại học ở Việt Nam qua các năm (2000–2023)",
+  "title": "Giáo dục đại học ở Việt Nam qua các năm (2000–2023)",
+  "description": "Số trường đại học (công lập, ngoài công lập), số giảng viên, số sinh viên, sinh viên nữ, sinh viên ngoài công lập, sinh viên tốt nghiệp (nghìn người) và số sinh viên trên 10.000 dân của Việt Nam theo năm (2000–2023). Nguồn: Cục Thống kê (bảng V13.24).",
+  "category": "education",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/V13.24.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/V13.24.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "nam",
+      "label": "Nam",
+      "type": "number"
+    },
+    {
+      "key": "so_truong",
+      "label": "So Truong",
+      "type": "number"
+    },
+    {
+      "key": "truong_cong_lap",
+      "label": "Truong Cong Lap",
+      "type": "number"
+    },
+    {
+      "key": "truong_ngoai_cong_lap",
+      "label": "Truong Ngoai Cong Lap",
+      "type": "number"
+    },
+    {
+      "key": "giang_vien_nghin_nguoi",
+      "label": "Giang Vien Nghin Nguoi",
+      "type": "number"
+    },
+    {
+      "key": "giang_vien_nu_nghin_nguoi",
+      "label": "Giang Vien Nu Nghin Nguoi",
+      "type": "number"
+    },
+    {
+      "key": "sinh_vien_nghin_nguoi",
+      "label": "Sinh Vien Nghin Nguoi",
+      "type": "number"
+    },
+    {
+      "key": "sinh_vien_nu_nghin_nguoi",
+      "label": "Sinh Vien Nu Nghin Nguoi",
+      "type": "number"
+    },
+    {
+      "key": "sinh_vien_ngoai_cong_lap_nghin_nguoi",
+      "label": "Sinh Vien Ngoai Cong Lap Nghin Nguoi",
+      "type": "number"
+    },
+    {
+      "key": "sinh_vien_tot_nghiep_nghin_nguoi",
+      "label": "Sinh Vien Tot Nghiep Nghin Nguoi",
+      "type": "number"
+    },
+    {
+      "key": "sinh_vien_tren_10000_dan",
+      "label": "Sinh Vien Tren 10000 Dan",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nam": 2000,
+      "so_truong": 178,
+      "truong_cong_lap": 148,
+      "truong_ngoai_cong_lap": 30,
+      "giang_vien_nghin_nguoi": 32.3,
+      "giang_vien_nu_nghin_nguoi": "",
+      "sinh_vien_nghin_nguoi": 899.5,
+      "sinh_vien_nu_nghin_nguoi": "",
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 103.9,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 162.5,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2001,
+      "so_truong": 191,
+      "truong_cong_lap": 168,
+      "truong_ngoai_cong_lap": 23,
+      "giang_vien_nghin_nguoi": 35.9,
+      "giang_vien_nu_nghin_nguoi": "",
+      "sinh_vien_nghin_nguoi": 974.1,
+      "sinh_vien_nu_nghin_nguoi": "",
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 101.1,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 168.9,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2002,
+      "so_truong": 202,
+      "truong_cong_lap": 179,
+      "truong_ngoai_cong_lap": 23,
+      "giang_vien_nghin_nguoi": 38.7,
+      "giang_vien_nu_nghin_nguoi": "",
+      "sinh_vien_nghin_nguoi": 1020.7,
+      "sinh_vien_nu_nghin_nguoi": "",
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 111.9,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 166.8,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2003,
+      "so_truong": 214,
+      "truong_cong_lap": 187,
+      "truong_ngoai_cong_lap": 27,
+      "giang_vien_nghin_nguoi": 40,
+      "giang_vien_nu_nghin_nguoi": "",
+      "sinh_vien_nghin_nguoi": 1131,
+      "sinh_vien_nu_nghin_nguoi": "",
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 137.1,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 165.7,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2004,
+      "so_truong": 230,
+      "truong_cong_lap": 201,
+      "truong_ngoai_cong_lap": 29,
+      "giang_vien_nghin_nguoi": 47.6,
+      "giang_vien_nu_nghin_nguoi": "",
+      "sinh_vien_nghin_nguoi": 1319.8,
+      "sinh_vien_nu_nghin_nguoi": "",
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 137.8,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 195.6,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2005,
+      "so_truong": 277,
+      "truong_cong_lap": 243,
+      "truong_ngoai_cong_lap": 34,
+      "giang_vien_nghin_nguoi": 48.6,
+      "giang_vien_nu_nghin_nguoi": 20.5,
+      "sinh_vien_nghin_nguoi": 1387.1,
+      "sinh_vien_nu_nghin_nguoi": 672.6,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 160.4,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 210.9,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2006,
+      "so_truong": 322,
+      "truong_cong_lap": 275,
+      "truong_ngoai_cong_lap": 47,
+      "giang_vien_nghin_nguoi": 53.4,
+      "giang_vien_nu_nghin_nguoi": "",
+      "sinh_vien_nghin_nguoi": 1666.2,
+      "sinh_vien_nu_nghin_nguoi": "",
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 209.5,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 232.5,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2007,
+      "so_truong": 369,
+      "truong_cong_lap": 305,
+      "truong_ngoai_cong_lap": 64,
+      "giang_vien_nghin_nguoi": 56.1,
+      "giang_vien_nu_nghin_nguoi": 25.3,
+      "sinh_vien_nghin_nguoi": 1603.5,
+      "sinh_vien_nu_nghin_nguoi": 786.2,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 188.8,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 234,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2008,
+      "so_truong": 393,
+      "truong_cong_lap": 322,
+      "truong_ngoai_cong_lap": 71,
+      "giang_vien_nghin_nguoi": 60.7,
+      "giang_vien_nu_nghin_nguoi": 28.3,
+      "sinh_vien_nghin_nguoi": 1719.5,
+      "sinh_vien_nu_nghin_nguoi": 846.9,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 218.2,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 222.7,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2009,
+      "so_truong": 403,
+      "truong_cong_lap": 326,
+      "truong_ngoai_cong_lap": 77,
+      "giang_vien_nghin_nguoi": 69.6,
+      "giang_vien_nu_nghin_nguoi": 32.8,
+      "sinh_vien_nghin_nguoi": 1956.2,
+      "sinh_vien_nu_nghin_nguoi": 965.7,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 299.8,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 246.6,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2010,
+      "so_truong": 414,
+      "truong_cong_lap": 334,
+      "truong_ngoai_cong_lap": 80,
+      "giang_vien_nghin_nguoi": 74.6,
+      "giang_vien_nu_nghin_nguoi": 35.4,
+      "sinh_vien_nghin_nguoi": 2162.1,
+      "sinh_vien_nu_nghin_nguoi": 1079.5,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 333.9,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 318.4,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2011,
+      "so_truong": 419,
+      "truong_cong_lap": 337,
+      "truong_ngoai_cong_lap": 82,
+      "giang_vien_nghin_nguoi": 84.1,
+      "giang_vien_nu_nghin_nguoi": 41.1,
+      "sinh_vien_nghin_nguoi": 2208.1,
+      "sinh_vien_nu_nghin_nguoi": 1102.5,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 335,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 398.2,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2012,
+      "so_truong": 421,
+      "truong_cong_lap": 340,
+      "truong_ngoai_cong_lap": 81,
+      "giang_vien_nghin_nguoi": 87.7,
+      "giang_vien_nu_nghin_nguoi": 42.8,
+      "sinh_vien_nghin_nguoi": 2178.6,
+      "sinh_vien_nu_nghin_nguoi": 1087.8,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 323.4,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 425.2,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2013,
+      "so_truong": 428,
+      "truong_cong_lap": 343,
+      "truong_ngoai_cong_lap": 85,
+      "giang_vien_nghin_nguoi": 91.6,
+      "giang_vien_nu_nghin_nguoi": 44.9,
+      "sinh_vien_nghin_nguoi": 2061.6,
+      "sinh_vien_nu_nghin_nguoi": 1045.8,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 269.6,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 406.3,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2014,
+      "so_truong": 436,
+      "truong_cong_lap": 347,
+      "truong_ngoai_cong_lap": 89,
+      "giang_vien_nghin_nguoi": 91.4,
+      "giang_vien_nu_nghin_nguoi": 49.1,
+      "sinh_vien_nghin_nguoi": 2363.9,
+      "sinh_vien_nu_nghin_nguoi": 1247.5,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 313.6,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 441.8,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2015,
+      "so_truong": 223,
+      "truong_cong_lap": 163,
+      "truong_ngoai_cong_lap": 60,
+      "giang_vien_nghin_nguoi": 69.591,
+      "giang_vien_nu_nghin_nguoi": 32.69,
+      "sinh_vien_nghin_nguoi": 1753.174,
+      "sinh_vien_nu_nghin_nguoi": 932.063,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 232.367,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 352.789,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2016,
+      "so_truong": 235,
+      "truong_cong_lap": 170,
+      "truong_ngoai_cong_lap": 65,
+      "giang_vien_nghin_nguoi": 72.792,
+      "giang_vien_nu_nghin_nguoi": 35.064,
+      "sinh_vien_nghin_nguoi": 1767.879,
+      "sinh_vien_nu_nghin_nguoi": 934.476,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 243.975,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 318.066,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2017,
+      "so_truong": 236,
+      "truong_cong_lap": 171,
+      "truong_ngoai_cong_lap": 65,
+      "giang_vien_nghin_nguoi": 74.991,
+      "giang_vien_nu_nghin_nguoi": 36.55,
+      "sinh_vien_nghin_nguoi": 1707.025,
+      "sinh_vien_nu_nghin_nguoi": 906.849,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 267.53,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 341.577,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2018,
+      "so_truong": 237,
+      "truong_cong_lap": 172,
+      "truong_ngoai_cong_lap": 65,
+      "giang_vien_nghin_nguoi": 73.312,
+      "giang_vien_nu_nghin_nguoi": 36.808,
+      "sinh_vien_nghin_nguoi": 1526.111,
+      "sinh_vien_nu_nghin_nguoi": 780.289,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 264.582,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 311.599,
+      "sinh_vien_tren_10000_dan": ""
+    },
+    {
+      "nam": 2019,
+      "so_truong": 237,
+      "truong_cong_lap": 172,
+      "truong_ngoai_cong_lap": 65,
+      "giang_vien_nghin_nguoi": 73.132,
+      "giang_vien_nu_nghin_nguoi": 36.421,
+      "sinh_vien_nghin_nguoi": 1672.881,
+      "sinh_vien_nu_nghin_nguoi": 912.66,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 313.479,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 263.172,
+      "sinh_vien_tren_10000_dan": 173.4
+    },
+    {
+      "nam": 2020,
+      "so_truong": 241,
+      "truong_cong_lap": 175,
+      "truong_ngoai_cong_lap": 66,
+      "giang_vien_nghin_nguoi": 76.576,
+      "giang_vien_nu_nghin_nguoi": 38.399,
+      "sinh_vien_nghin_nguoi": 1905.956,
+      "sinh_vien_nu_nghin_nguoi": 1025.205,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 365.357,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 242.378,
+      "sinh_vien_tren_10000_dan": 195.3
+    },
+    {
+      "nam": 2021,
+      "so_truong": 242,
+      "truong_cong_lap": 175,
+      "truong_ngoai_cong_lap": 67,
+      "giang_vien_nghin_nguoi": 78.19,
+      "giang_vien_nu_nghin_nguoi": 39.123,
+      "sinh_vien_nghin_nguoi": 2145.426,
+      "sinh_vien_nu_nghin_nguoi": 1163.878,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 416.57,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 245.173,
+      "sinh_vien_tren_10000_dan": 217.8
+    },
+    {
+      "nam": 2022,
+      "so_truong": 242,
+      "truong_cong_lap": 175,
+      "truong_ngoai_cong_lap": 67,
+      "giang_vien_nghin_nguoi": 79.473,
+      "giang_vien_nu_nghin_nguoi": 40.601,
+      "sinh_vien_nghin_nguoi": 2036.689,
+      "sinh_vien_nu_nghin_nguoi": 1109.9,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 423.938,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 228.092,
+      "sinh_vien_tren_10000_dan": 204.8
+    },
+    {
+      "nam": 2023,
+      "so_truong": 243,
+      "truong_cong_lap": 176,
+      "truong_ngoai_cong_lap": 67,
+      "giang_vien_nghin_nguoi": 84.031,
+      "giang_vien_nu_nghin_nguoi": 42.587,
+      "sinh_vien_nghin_nguoi": 2355.711,
+      "sinh_vien_nu_nghin_nguoi": 1268.308,
+      "sinh_vien_ngoai_cong_lap_nghin_nguoi": 536.295,
+      "sinh_vien_tot_nghiep_nghin_nguoi": 313.572,
+      "sinh_vien_tren_10000_dan": 234.8
+    }
+  ],
+  "meta": {
+    "title": "Giáo dục đại học ở Việt Nam qua các năm (2000–2023) - Free Download",
+    "description": "Số trường đại học (công lập, ngoài công lập), số giảng viên, số sinh viên, sinh viên nữ, sinh viên ngoài công lập, sinh viên tốt nghiệp (nghìn người) và số sinh viên trên 10.000 dân của Việt Nam theo năm (2000–2023). Nguồn: Cục Thống kê (bảng V13.24). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Giáo dục đại học ở Việt Nam qua các năm (2000–2023) | ListBase",
+    "seo_description": "Download Giáo dục đại học ở Việt Nam qua các năm (2000–2023) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/Khoa%20hoc%20c%C3%B4ng%20ngh%E1%BB%87%2C%20Gi%C3%A1o%20d%E1%BB%A5c/V13.24.px/?rxid=0b61a958-199c-42e3-b0fa-94cc2676dad2"
+    ]
+  }
+}
