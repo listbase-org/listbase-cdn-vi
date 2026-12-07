@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-07T02:29:03.280Z",
-  "total_datasets": 661,
-  "total_records": 134930,
+  "generated": "2026-12-07T02:29:12.457Z",
+  "total_datasets": 662,
+  "total_records": 135327,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "language",
@@ -5228,6 +5228,34 @@
         "xlsx": {
           "name": "vi-di-tich-quoc-gia-dac-biet_VI.xlsx",
           "size": 138580
+        }
+      }
+    },
+    {
+      "id": "vi-hau-phi-viet-nam",
+      "name": "Danh sách hậu phi Việt Nam qua các triều đại",
+      "category": "history",
+      "record_count": 397,
+      "columns": [
+        "trieu_dai",
+        "loai",
+        "vua_chua",
+        "hau_phi",
+        "ten_that",
+        "chuc_vi",
+        "ghi_chu"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Hậu_phi_Việt_Nam",
+      "updated": "2026-12",
+      "size": 132320,
+      "files": {
+        "csv": {
+          "name": "vi-hau-phi-viet-nam_VI.csv",
+          "size": 75194
+        },
+        "xlsx": {
+          "name": "vi-hau-phi-viet-nam_VI.xlsx",
+          "size": 32055
         }
       }
     },
