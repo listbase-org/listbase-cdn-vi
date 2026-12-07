@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-07T02:29:12.457Z",
-  "total_datasets": 662,
-  "total_records": 135327,
+  "generated": "2026-12-07T02:29:54.703Z",
+  "total_datasets": 663,
+  "total_records": 135338,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3053,6 +3053,29 @@
         "xlsx": {
           "name": "vi-cac-mon-bun_VI.xlsx",
           "size": 8245
+        }
+      }
+    },
+    {
+      "id": "vi-dac-san-am-thuc-hue",
+      "name": "Một số đặc sản ẩm thực Huế",
+      "category": "food",
+      "record_count": 11,
+      "columns": [
+        "ten",
+        "mo_ta"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Ẩm_thực_Huế",
+      "updated": "2026-12",
+      "size": 8902,
+      "files": {
+        "csv": {
+          "name": "vi-dac-san-am-thuc-hue_VI.csv",
+          "size": 6911
+        },
+        "xlsx": {
+          "name": "vi-dac-san-am-thuc-hue_VI.xlsx",
+          "size": 9654
         }
       }
     },
