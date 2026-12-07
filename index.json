@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-06T02:34:34.041Z",
-  "total_datasets": 660,
-  "total_records": 134852,
+  "generated": "2026-12-07T02:29:03.280Z",
+  "total_datasets": 661,
+  "total_records": 134930,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -4764,6 +4764,33 @@
         "xlsx": {
           "name": "vi-anh-hung-luc-luong-vu-trang_VI.xlsx",
           "size": 41646
+        }
+      }
+    },
+    {
+      "id": "vi-cac-tinh-cu-da-giai-the-1945-1976",
+      "name": "Các tỉnh cũ đã giải thể của Việt Nam (giai đoạn 1945–1976)",
+      "category": "history",
+      "record_count": 78,
+      "columns": [
+        "tinh",
+        "che_do",
+        "giai_doan",
+        "nam_thanh_lap",
+        "nam_giai_the",
+        "thuoc_dia_phan_ngay_nay"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_tỉnh_cũ_Việt_Nam",
+      "updated": "2026-12",
+      "size": 20815,
+      "files": {
+        "csv": {
+          "name": "vi-cac-tinh-cu-da-giai-the-1945-1976_VI.csv",
+          "size": 7539
+        },
+        "xlsx": {
+          "name": "vi-cac-tinh-cu-da-giai-the-1945-1976_VI.xlsx",
+          "size": 9858
         }
       }
     },
