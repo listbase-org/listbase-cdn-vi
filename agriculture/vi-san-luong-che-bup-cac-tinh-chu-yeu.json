@@ -1,0 +1,406 @@
+{
+  "id": "vi-san-luong-che-bup-cac-tinh-chu-yeu",
+  "name": "Sản lượng chè búp của cả nước và các tỉnh trồng chè chủ yếu (2020–2025)",
+  "title": "Sản lượng chè búp của cả nước và các tỉnh trồng chè chủ yếu (2020–2025)",
+  "description": "Sản lượng chè búp (nghìn tấn) của cả nước và 9 tỉnh, thành phố trồng chè chủ yếu theo đơn vị hành chính mới (34 tỉnh thành) như Thái Nguyên, Lâm Đồng, Phú Thọ, Tuyên Quang, giai đoạn 2020–2025 (số liệu 2025 là sơ bộ). Nguồn: Cục Thống kê (NSO).",
+  "category": "agriculture",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.29.px/",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.29.px/",
+  "updated": "2026-12",
+  "record_count": 60,
+  "columns": [
+    {
+      "key": "dia_phuong",
+      "label": "Dia Phuong",
+      "type": "string"
+    },
+    {
+      "key": "nam",
+      "label": "Nam",
+      "type": "number"
+    },
+    {
+      "key": "so_lieu",
+      "label": "So Lieu",
+      "type": "string"
+    },
+    {
+      "key": "san_luong_che_bup_nghin_tan",
+      "label": "San Luong Che Bup Nghin Tan",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "dia_phuong": "Cả nước",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 1065
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 1091.1
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 1116.7
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 1125
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 1154.1
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 1158.1
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 19.4
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 17.1
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 16.8
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 16.4
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 16.6
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 15.3
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 154.9
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 160
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 158.3
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 156.5
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 160.9
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 159.2
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 111.2
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 106.3
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 109.8
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 110
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 115.6
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 116.6
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 254
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 258.4
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 268.7
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 272.3
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 280.5
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 266
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 189.3
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 192.6
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 186.2
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 185.9
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 187.9
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 193.9
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 40.8
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 44.00271
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 51.82171
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 55.2
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 66.4
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 70.9
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 48.6
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 51.17283
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 54.16285
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 54.3
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 53.3
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 58.5
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 78.7
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 91.5
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 101.2
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 112.6
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 116.6
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 123.4
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 130.7
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 129.3
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 124.3
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 118.7
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "san_luong_che_bup_nghin_tan": 114.2
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "san_luong_che_bup_nghin_tan": 113
+    }
+  ],
+  "meta": {
+    "title": "Sản lượng chè búp của cả nước và các tỉnh trồng chè chủ yếu (2020–2025) - Free Download",
+    "description": "Sản lượng chè búp (nghìn tấn) của cả nước và 9 tỉnh, thành phố trồng chè chủ yếu theo đơn vị hành chính mới (34 tỉnh thành) như Thái Nguyên, Lâm Đồng, Phú Thọ, Tuyên Quang, giai đoạn 2020–2025 (số liệu 2025 là sơ bộ). Nguồn: Cục Thống kê (NSO). Contains 60 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sản lượng chè búp của cả nước và các tỉnh trồng chè chủ yếu (2020–2025) | ListBase",
+    "seo_description": "Download Sản lượng chè búp của cả nước và các tỉnh trồng chè chủ yếu (2020–2025) — 60 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 60 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.29.px/"
+    ]
+  }
+}

@@ -1,12 +1,12 @@
 {
   "lang": "vi",
-  "generated": "2026-12-08T02:41:18.878Z",
-  "total_datasets": 665,
-  "total_records": 135830,
+  "generated": "2026-12-08T02:42:03.291Z",
+  "total_datasets": 666,
+  "total_records": 135890,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "culture",
@@ -356,6 +356,31 @@
         "xlsx": {
           "name": "vi-san-luong-cay-lau-nam-chu-yeu_VI.xlsx",
           "size": 8533
+        }
+      }
+    },
+    {
+      "id": "vi-san-luong-che-bup-cac-tinh-chu-yeu",
+      "name": "Sản lượng chè búp của cả nước và các tỉnh trồng chè chủ yếu (2020–2025)",
+      "category": "agriculture",
+      "record_count": 60,
+      "columns": [
+        "dia_phuong",
+        "nam",
+        "so_lieu",
+        "san_luong_che_bup_nghin_tan"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PLV06N%C3%B4ng%20nghi%E1%BB%87p%2C%20l%C3%A2m%20nghi%E1%BB%87p%20v%C3%A0%20th%E1%BB%A7y%20s%E1%BA%A3n/PL.V06.29.px/",
+      "updated": "2026-12",
+      "size": 11446,
+      "files": {
+        "csv": {
+          "name": "vi-san-luong-che-bup-cac-tinh-chu-yeu_VI.csv",
+          "size": 2645
+        },
+        "xlsx": {
+          "name": "vi-san-luong-che-bup-cac-tinh-chu-yeu_VI.xlsx",
+          "size": 7997
         }
       }
     },
