@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-08T02:41:09.791Z",
-  "total_datasets": 664,
-  "total_records": 135584,
+  "generated": "2026-12-08T02:41:18.878Z",
+  "total_datasets": 665,
+  "total_records": 135830,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -4788,6 +4788,34 @@
         "xlsx": {
           "name": "vi-ty-le-tiem-chung-day-du-tre-em-theo-tinh_VI.xlsx",
           "size": 12971
+        }
+      }
+    },
+    {
+      "id": "vi-ty-suat-chet-tre-em-34-tinh-thanh",
+      "name": "Tỷ suất chết của trẻ em dưới 1 tuổi và dưới 5 tuổi theo địa phương – 34 tỉnh thành (2020–2025)",
+      "category": "health",
+      "record_count": 246,
+      "columns": [
+        "dia_phuong",
+        "cap",
+        "vung",
+        "nam",
+        "so_lieu",
+        "ty_suat_chet_tre_duoi_1_tuoi_phan_nghin",
+        "ty_suat_chet_tre_duoi_5_tuoi_phan_nghin"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV02D%C3%A2n%20s%E1%BB%91%20v%C3%A0%20lao%20%C4%91%E1%BB%99ng/PLV02D%C3%A2n%20s%E1%BB%91%20v%C3%A0%20lao%20%C4%91%E1%BB%99ng/PL.V02.11.px/",
+      "updated": "2026-12",
+      "size": 74429,
+      "files": {
+        "csv": {
+          "name": "vi-ty-suat-chet-tre-em-34-tinh-thanh_VI.csv",
+          "size": 25116
+        },
+        "xlsx": {
+          "name": "vi-ty-suat-chet-tre-em-34-tinh-thanh_VI.xlsx",
+          "size": 15184
         }
       }
     },
