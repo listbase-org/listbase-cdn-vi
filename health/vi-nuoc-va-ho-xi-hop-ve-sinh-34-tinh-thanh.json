@@ -1,0 +1,2275 @@
+{
+  "id": "vi-nuoc-va-ho-xi-hop-ve-sinh-34-tinh-thanh",
+  "name": "Tỷ lệ dân số dùng nước và hố xí hợp vệ sinh theo địa phương – 34 tỉnh thành (2020–2025)",
+  "title": "Tỷ lệ dân số dùng nước và hố xí hợp vệ sinh theo địa phương – 34 tỉnh thành (2020–2025)",
+  "description": "Tỷ lệ dân số được sử dụng nguồn nước hợp vệ sinh và tỷ lệ dân số dùng hố xí hợp vệ sinh (%) của cả nước, các vùng kinh tế – xã hội và 34 tỉnh, thành phố theo đơn vị hành chính mới, giai đoạn 2020–2025 (số liệu năm 2025 là sơ bộ). Nguồn: Cục Thống kê (NSO).",
+  "category": "health",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.26.px/",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.26.px/",
+  "updated": "2026-12",
+  "record_count": 246,
+  "columns": [
+    {
+      "key": "dia_phuong",
+      "label": "Dia Phuong",
+      "type": "string"
+    },
+    {
+      "key": "cap",
+      "label": "Cap",
+      "type": "string"
+    },
+    {
+      "key": "vung",
+      "label": "Vung",
+      "type": "string"
+    },
+    {
+      "key": "nam",
+      "label": "Nam",
+      "type": "number"
+    },
+    {
+      "key": "so_lieu",
+      "label": "So Lieu",
+      "type": "string"
+    },
+    {
+      "key": "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct",
+      "label": "Ty Le Dan So Dung Nuoc Hop Ve Sinh Pct",
+      "type": "number"
+    },
+    {
+      "key": "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct",
+      "label": "Ty Le Dan So Dung Ho Xi Hop Ve Sinh Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.9
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.04,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.97
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.43,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.45
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.46,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.22
+    },
+    {
+      "dia_phuong": "Cả nước",
+      "cap": "Cả nước",
+      "vung": "",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.48
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.7
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Hồng",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.9
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hà Nội",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.93,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.9
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.7
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.7
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.9
+    },
+    {
+      "dia_phuong": "Bắc Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.71,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.94
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.9
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.3
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.8
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.7
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97
+    },
+    {
+      "dia_phuong": "Quảng Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.31,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.98
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.9
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hải Phòng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.86,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Hưng Yên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.6
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.3
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Ninh Bình",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Hồng",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 85.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 84.1
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 88.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 88.1
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 91.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 90.7
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 93.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.8
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 93,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.2
+    },
+    {
+      "dia_phuong": "Trung du và miền núi phía Bắc",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 93.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.6
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 65.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 63.3
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 72.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 77.2
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 77.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 79.3
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 74.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 70.8
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 66,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 77.3
+    },
+    {
+      "dia_phuong": "Cao Bằng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 67.65,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 79.12
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 70,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 71.9
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 79.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 80
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 84,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 81.2
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 86.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 87.1
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 84.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.1
+    },
+    {
+      "dia_phuong": "Tuyên Quang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 88.14,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.1
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 84.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 85.8
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 88.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.1
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 87.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.4
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 93.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.6
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.2
+    },
+    {
+      "dia_phuong": "Lào Cai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.22
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.1
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.1
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.5
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.4
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.5
+    },
+    {
+      "dia_phuong": "Thái Nguyên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.97,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.42
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 89.6
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.5
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 93.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.8
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 95.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.5
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.6
+    },
+    {
+      "dia_phuong": "Lạng Sơn",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.34,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.49
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.2
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.3
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.7
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.9
+    },
+    {
+      "dia_phuong": "Phú Thọ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.56,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.85
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 79.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 60.4
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 73,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 66.9
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 85.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 75.1
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 93.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 88.4
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 88,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 88.6
+    },
+    {
+      "dia_phuong": "Điện Biên",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 74.76,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 81.43
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 88.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 72.5
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 83.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 67.7
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 79.4
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 91.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 74.8
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 75.3
+    },
+    {
+      "dia_phuong": "Lai Châu",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.76,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 76.68
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 72,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 71.4
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 78,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 75.3
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 87,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 79.4
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 90.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.3
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 85.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 87.3
+    },
+    {
+      "dia_phuong": "Sơn La",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Trung du và miền núi phía Bắc",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 88.05,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.72
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 95.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.8
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.7
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.4
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.3
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.6
+    },
+    {
+      "dia_phuong": "Bắc Trung Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.6
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.7
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.9
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.7
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.5
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.8
+    },
+    {
+      "dia_phuong": "Thanh Hóa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.26,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.62
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 88.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 91.4
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.9
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.7
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.8
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.8
+    },
+    {
+      "dia_phuong": "Nghệ An",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.52
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.4
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.4
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.7
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.3
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.9
+    },
+    {
+      "dia_phuong": "Hà Tĩnh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.15,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.78
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 84.9
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 91.6
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.5
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.1
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.2
+    },
+    {
+      "dia_phuong": "Quảng Trị",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.86,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.26
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.1
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.7
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.5
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.8
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.6
+    },
+    {
+      "dia_phuong": "Huế",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Bắc Trung Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.92
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 90
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.2
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.1
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.2
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94
+    },
+    {
+      "dia_phuong": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.1
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.8
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.6
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.6
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.3
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.5
+    },
+    {
+      "dia_phuong": "Đà Nẵng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.01,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.82
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 91,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 83.7
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 95.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.3
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.6
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 91
+    },
+    {
+      "dia_phuong": "Quảng Ngãi",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 95.36,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.99
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 85
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.4
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 88.7
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 87.2
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.5
+    },
+    {
+      "dia_phuong": "Gia Lai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.32,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.95
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.9
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.4
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.4
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.1
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.8
+    },
+    {
+      "dia_phuong": "Khánh Hòa",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.24,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.84
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 87.6
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 89.3
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.8
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 88.2
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.6
+    },
+    {
+      "dia_phuong": "Đắk Lắk",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.69,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.85
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.4
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.9
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.6,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.9
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.3
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.9
+    },
+    {
+      "dia_phuong": "Lâm Đồng",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.65,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.73
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.1
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.2
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.4
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.6
+    },
+    {
+      "dia_phuong": "Đông Nam Bộ",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.6
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.6
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.6
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.4
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.9
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.9
+    },
+    {
+      "dia_phuong": "Tây Ninh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.77,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.28
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.2
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.8
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 98.4
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.1
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.4
+    },
+    {
+      "dia_phuong": "Đồng Nai",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.74,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.73
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.9
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.9
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "TP. Hồ Chí Minh",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đông Nam Bộ",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 100,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 100
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 85.4
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 89.4
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.5,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 90.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.8
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.5
+    },
+    {
+      "dia_phuong": "Đồng bằng sông Cửu Long",
+      "cap": "Vùng",
+      "vung": "",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.4
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 95.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 82.7
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.6
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 88.5
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 91
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.9
+    },
+    {
+      "dia_phuong": "Vĩnh Long",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.42,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.78
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 94.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 91.5
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.1
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 96.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.6
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.1,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.8
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.2
+    },
+    {
+      "dia_phuong": "Đồng Tháp",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.17,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 99.44
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 97.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 87.1
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 90.3
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.5
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.3,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 94.4
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 96.6
+    },
+    {
+      "dia_phuong": "An Giang",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.73
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 79.4
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 86.2
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 87.3
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 87.6
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.2,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.8
+    },
+    {
+      "dia_phuong": "Cần Thơ",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.23,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 92.41
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2020,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 85.4
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2021,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 90.1
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2022,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 98.4,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 89.3
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2023,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.8,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 93.1
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2024,
+      "so_lieu": "chính thức",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.9,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 95.7
+    },
+    {
+      "dia_phuong": "Cà Mau",
+      "cap": "Tỉnh/thành phố",
+      "vung": "Đồng bằng sông Cửu Long",
+      "nam": 2025,
+      "so_lieu": "sơ bộ",
+      "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct": 99.7,
+      "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct": 97.53
+    }
+  ],
+  "meta": {
+    "title": "Tỷ lệ dân số dùng nước và hố xí hợp vệ sinh theo địa phương – 34 tỉnh thành (2020–2025) - Free Download",
+    "description": "Tỷ lệ dân số được sử dụng nguồn nước hợp vệ sinh và tỷ lệ dân số dùng hố xí hợp vệ sinh (%) của cả nước, các vùng kinh tế – xã hội và 34 tỉnh, thành phố theo đơn vị hành chính mới, giai đoạn 2020–2025 (số liệu năm 2025 là sơ bộ). Nguồn: Cục Thống kê (NSO). Contains 246 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tỷ lệ dân số dùng nước và hố xí hợp vệ sinh theo địa phương – 34 tỉnh thành (2020–2025) | ListBase",
+    "seo_description": "Download Tỷ lệ dân số dùng nước và hố xí hợp vệ sinh theo địa phương – 34 tỉnh thành (2020–2025) — 246 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 246 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.26.px/"
+    ]
+  }
+}

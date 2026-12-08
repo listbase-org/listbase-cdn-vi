@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-07T02:29:54.703Z",
-  "total_datasets": 663,
-  "total_records": 135338,
+  "generated": "2026-12-08T02:41:09.791Z",
+  "total_datasets": 664,
+  "total_records": 135584,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -4640,6 +4640,34 @@
         "xlsx": {
           "name": "vi-hiv-aids-theo-tinh-2024_VI.xlsx",
           "size": 10461
+        }
+      }
+    },
+    {
+      "id": "vi-nuoc-va-ho-xi-hop-ve-sinh-34-tinh-thanh",
+      "name": "Tỷ lệ dân số dùng nước và hố xí hợp vệ sinh theo địa phương – 34 tỉnh thành (2020–2025)",
+      "category": "health",
+      "record_count": 246,
+      "columns": [
+        "dia_phuong",
+        "cap",
+        "vung",
+        "nam",
+        "so_lieu",
+        "ty_le_dan_so_dung_nuoc_hop_ve_sinh_pct",
+        "ty_le_dan_so_dung_ho_xi_hop_ve_sinh_pct"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PLV14Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/PL.V14.26.px/",
+      "updated": "2026-12",
+      "size": 73763,
+      "files": {
+        "csv": {
+          "name": "vi-nuoc-va-ho-xi-hop-ve-sinh-34-tinh-thanh_VI.csv",
+          "size": 24710
+        },
+        "xlsx": {
+          "name": "vi-nuoc-va-ho-xi-hop-ve-sinh-34-tinh-thanh_VI.xlsx",
+          "size": 14691
         }
       }
     },
