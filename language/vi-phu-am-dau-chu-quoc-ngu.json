@@ -1,0 +1,220 @@
+{
+  "id": "vi-phu-am-dau-chu-quoc-ngu",
+  "name": "Phụ âm đầu trong chữ Quốc ngữ và cách phát âm theo phương ngữ",
+  "title": "Phụ âm đầu trong chữ Quốc ngữ và cách phát âm theo phương ngữ",
+  "description": "Các chữ cái và tổ hợp chữ ghi phụ âm đầu trong chữ Quốc ngữ, âm tương ứng theo ký hiệu ngữ âm quốc tế (IPA) ở phương ngữ miền Bắc và miền Nam, kèm ghi chú về quy tắc chính tả và hiện tượng đồng âm.",
+  "category": "language",
+  "source": "https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ",
+  "source_url": "https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ",
+  "updated": "2026-12",
+  "record_count": 29,
+  "columns": [
+    {
+      "key": "chu_cai",
+      "label": "Chu Cai",
+      "type": "string"
+    },
+    {
+      "key": "am_mien_bac_ipa",
+      "label": "Am Mien Bac Ipa",
+      "type": "string"
+    },
+    {
+      "key": "am_mien_nam_ipa",
+      "label": "Am Mien Nam Ipa",
+      "type": "string"
+    },
+    {
+      "key": "ghi_chu",
+      "label": "Ghi Chu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "chu_cai": "b",
+      "am_mien_bac_ipa": "/ɓ/",
+      "am_mien_nam_ipa": "/ɓ/",
+      "ghi_chu": "Đừng nhầm ký hiệu /ɓ/ với chữ b."
+    },
+    {
+      "chu_cai": "c",
+      "am_mien_bac_ipa": "/k/",
+      "am_mien_nam_ipa": "/k/",
+      "ghi_chu": "Giống chữ K"
+    },
+    {
+      "chu_cai": "ch",
+      "am_mien_bac_ipa": "/tɕ/",
+      "am_mien_nam_ipa": "/c/",
+      "ghi_chu": "Trong phương ngữ miền Bắc ch ở đầu từ và tr đồng âm với nhau, cả hai đều được phát âm là /tɕ/. Âm /ʈ͡ʂ/ đang dần biến mất khỏi phương ngữ miền Nam. Ngày càng có nhiều người nói phương ngữ miền Nam phát âm ch ở đầu từ và tr giống nhau, cả hai đều được phát âm là /c/. Đừng nhầm ký hiệu /t͡ɕ/ với ký hiệu /ʈ͡ʂ/. /t͡ɕ/ là ký hiệu ngữ âm quốc tế của âm tắc xát chân răng-vòm vô thanh. /ʈ͡ʂ/ là ký hiệu ngữ âm quốc tế của âm tắc xát quặt lưỡi vô thanh. /c/ là ký hiệu ngữ âm quốc tế của âm tắc vòm vô thanh."
+    },
+    {
+      "chu_cai": "d",
+      "am_mien_bac_ipa": "/z/",
+      "am_mien_nam_ipa": "/j/",
+      "ghi_chu": "Giống chữ Z trong các ngôn ngữ khác. Trong phương ngữ miền Bắc d, gi, r đồng âm với nhau, cả ba chữ này đều được phát âm là /z/. Trong phương ngữ miền Nam d, gi, v đồng âm với nhau, cả ba chữ này đều được phát âm là /j/."
+    },
+    {
+      "chu_cai": "đ",
+      "am_mien_bac_ipa": "/ɗ/",
+      "am_mien_nam_ipa": "/ɗ/",
+      "ghi_chu": "Đừng nhầm ký hiệu /ɗ/ với chữ d. Phần lớn các ngôn ngữ khác sử dụng chữ D."
+    },
+    {
+      "chu_cai": "g",
+      "am_mien_bac_ipa": "/ɣ/",
+      "am_mien_nam_ipa": "/ɣ/",
+      "ghi_chu": "G được phát âm là /ɣ/ khi sau g là một trong tám chữ cái nguyên âm sau: a, ă, â, o, ô, ơ, u, ư. Ví dụ: g à, g ặt, g ấp, g ọt, g ối, g ỡ, g uốc, g ương. G biến đổi thành dạng \"gh\" khi đứng trước các nguyên âm i, e, ê."
+    },
+    {
+      "chu_cai": "gh",
+      "am_mien_bac_ipa": "/ɣ/",
+      "am_mien_nam_ipa": "/ɣ/",
+      "ghi_chu": "G biến đổi thành dạng \"gh\" khi đứng trước các nguyên âm i, e, ê. Do trong tiếng Bồ Đào Nha, vì g đứng trước i, e, ê sẽ mang âm giống \"gi\" (như từ gen đọc là \"gien\")."
+    },
+    {
+      "chu_cai": "gi",
+      "am_mien_bac_ipa": "/z/",
+      "am_mien_nam_ipa": "/j/",
+      "ghi_chu": "Gần giống chữ J trong các ngôn ngữ khác. Trong phương ngữ miền Bắc gi, d, r đồng âm với nhau, cả ba chữ này đều được phát âm là /z/. Trong phương ngữ miền Nam gi, d, v đồng âm với nhau, cả ba chữ này đều được phát âm là /j/. Trong các từ g ì (vần i), g í (vần i) g ích (vần ích), g ìm (vần im), g ìn (mang vần in), g íp (mang vần íp), g iếc (mang vần iếc), g iêng (vần iêng), g iếng (mang vần iêng), g iết (mang vần iết), g iễu (mang vần iêu),..., theo đúng lối ghép chữ thì phải có hai chữ i nhưng đã có sự giản lược một ký tự 'i'. Tại miền Bắc, theo truyền thống để giúp phân biệt chính tả, một số nhà trường dạy học sinh phát âm d là /z/, gi là /ʒ/, r là /r/ như chữ Quốc ngữ đã ghi, khác với cách phát âm của phương ngữ Trung - Nam Bộ. Tại miền Nam, các nhà trường dạy học sinh phát âm d là /j/, gi là /z/. Tuy nhiên cả hai cách phát âm trên chỉ nhằm mục đích giúp học sinh phân biệt chính tả, hiếm khi thấy có trong thực tiễn phát âm hàng ngày."
+    },
+    {
+      "chu_cai": "h",
+      "am_mien_bac_ipa": "/h/",
+      "am_mien_nam_ipa": "/h/, ∅",
+      "ghi_chu": "Trong phương ngữ miền Nam chữ h thường không được phát âm trong trường hợp đứng trước âm đệm /w/, cụ thể trong hai trường hợp sau: Sau chữ h là chữ u, sau chữ u là một trong bốn chữ â, ê, ơ, y. Ví dụ: h uân, h uênh, h uơ, h uýt. Sau chữ h là chữ o, sau chữ o là một trong ba chữ a, ă, e. Ví dụ: h oàng, h oặc, h oè."
+    },
+    {
+      "chu_cai": "k",
+      "am_mien_bac_ipa": "/k/",
+      "am_mien_nam_ipa": "/k/",
+      "ghi_chu": "Giống chữ C"
+    },
+    {
+      "chu_cai": "kh",
+      "am_mien_bac_ipa": "/x/",
+      "am_mien_nam_ipa": "/x/",
+      "ghi_chu": "Trong phương ngữ Nam Bộ, /x/ còn được phát âm bật hơi /k h /. Cách phát âm này cũng bắt gặp ở một vài thổ ngữ Bắc Trung Bộ hay cách phát âm của người cao tuổi vùng nông thôn Bắc Bộ. Ở Nam Bộ, chùm /xw/ có thể bị thay thế bằng /f/. Cách phát âm này không xuất hiện ở người có trình độ học thức."
+    },
+    {
+      "chu_cai": "l",
+      "am_mien_bac_ipa": "/l/",
+      "am_mien_nam_ipa": "/l/",
+      "ghi_chu": "Tại các địa phương thuộc Đông Bắc Bộ (trừ trung tâm Hà Nội), hai phụ âm /l/ và /n/ bị lẫn lộn với nhau. Dân gian gọi đây là hiện tượng nói ngọng."
+    },
+    {
+      "chu_cai": "m",
+      "am_mien_bac_ipa": "/m/",
+      "am_mien_nam_ipa": "/m/",
+      "ghi_chu": ""
+    },
+    {
+      "chu_cai": "n",
+      "am_mien_bac_ipa": "/n/",
+      "am_mien_nam_ipa": "/n/",
+      "ghi_chu": "Tại các địa phương thuộc Đông Bắc Bộ (trừ trung tâm Hà Nội), hai phụ âm /l/ và /n/ bị lẫn lộn với nhau. Dân gian gọi đây là hiện tượng nói ngọng."
+    },
+    {
+      "chu_cai": "ng",
+      "am_mien_bac_ipa": "/ŋ/",
+      "am_mien_nam_ipa": "/ŋ/",
+      "ghi_chu": "Chữ Ng biến đổi thành dạng Ngh khi đứng trước các nguyên âm i, e, ê. Ở Nam Bộ âm ŋ/ có thể bị lược khi đứng trước âm /w/."
+    },
+    {
+      "chu_cai": "ngh",
+      "am_mien_bac_ipa": "/ŋ/",
+      "am_mien_nam_ipa": "/ŋ/",
+      "ghi_chu": "Chữ Ng biến đổi thành dạng Ngh khi đứng trước các nguyên âm i, e, ê. Ở Nam Bộ âm ŋ/ có thể bị lược khi đứng trước âm /w/."
+    },
+    {
+      "chu_cai": "nh",
+      "am_mien_bac_ipa": "/ɲ/",
+      "am_mien_nam_ipa": "/ɲ/",
+      "ghi_chu": ""
+    },
+    {
+      "chu_cai": "p",
+      "am_mien_bac_ipa": "/p, ɓ/",
+      "am_mien_nam_ipa": "/p, ɓ/",
+      "ghi_chu": "Chữ p được phát âm như b trong phương ngữ miền Nam."
+    },
+    {
+      "chu_cai": "ph",
+      "am_mien_bac_ipa": "/f/",
+      "am_mien_nam_ipa": "/f/",
+      "ghi_chu": "Ở một số địa phương thuộc vùng nông thôn Nam Bộ Việt Nam ph được phát âm là /p h /. Cách phát âm này cũng bắt gặp ở một vài thổ ngữ Bắc Trung Bộ hay cách phát âm của người cao tuổi vùng nông thôn Bắc Bộ. Một vài nơi còn phát âm bằng âm môi-môi /ɸ/ như Lý Sơn (Quảng Ngãi)."
+    },
+    {
+      "chu_cai": "q",
+      "am_mien_bac_ipa": "/k/",
+      "am_mien_nam_ipa": "∅",
+      "ghi_chu": "Chữ q trong phương ngữ miền Nam không được phát âm. Q được người nói phương ngữ miền Nam phát âm là /k/ khi người ta phát âm dựa theo chính tả."
+    },
+    {
+      "chu_cai": "qu",
+      "am_mien_bac_ipa": "/kʷ/",
+      "am_mien_nam_ipa": "/w/",
+      "ghi_chu": "Chữ q trong phương ngữ miền Nam không được phát âm. Q được người nói phương ngữ miền Nam phát âm là /k/ khi người ta phát âm dựa theo chính tả."
+    },
+    {
+      "chu_cai": "o/u",
+      "am_mien_bac_ipa": "/w/",
+      "am_mien_nam_ipa": "/ʔʷ/",
+      "ghi_chu": "Chữ o/u vừa làm âm đầu: [ vd: oai = /ʔʷaj/ ] vừa làm bán nguyên âm (âm lướt)[ vd khoa = /xʷa/ ] nhưng bản chất của nó là ʷ: labialization (sự môi hóa) Trong phương ngữ miền Bắc chữ o/u khi đứng đầu sẽ hoàn toàn biến thành âm w. Trong phương ngữ miền Trung, Nam chữ o/u đôi khi cũng bị biến đổi thành w."
+    },
+    {
+      "chu_cai": "r",
+      "am_mien_bac_ipa": "/z/, /r/",
+      "am_mien_nam_ipa": "/r/, /ɹ/, /ʐ/",
+      "ghi_chu": "Trong phương ngữ miền Bắc r, d, gi đồng âm với nhau, cả ba chữ này đều được phát âm là /z/. Tuy vậy trong các từ vay mượn r lại được đọc là /ɹ/. Ở một số tỉnh miền Bắc như Nam Định, Thái Bình, chữ r được phát âm theo cách rung lưỡi /r/. Cách phát âm tương tự cũng xuất hiện ở một vài tỉnh miền Trung. Ở miền Trung (Huế) chữ r được phát âm quặt lưỡi /ʐ/. Trong thơ ca dân gian và truyền thống ở Trung và Nam bộ, chữ r được phát âm là /ʐ/. Khi hát dân ca Trung và Nam bộ, ca sĩ luôn hát chữ r (bó rơm, rừng tràm) bằng âm /ʐ/. Ở Nam Trung Bộ và đa số các tỉnh miền Nam, chữ r thường được phát âm là /ɹ/ khi giao tiếp hằng ngày. Ngoài ra cũng còn nhiều biến thể tự do khác nữa. Phương ngữ Nam bộ, đặc biệt là ở Tây Nam Bộ, chữ r thường được phát âm giống chữ g."
+    },
+    {
+      "chu_cai": "s",
+      "am_mien_bac_ipa": "/s/",
+      "am_mien_nam_ipa": "/s, ʂ/",
+      "ghi_chu": "Trong phương ngữ miền Bắc s đồng âm với x, cả hai đều được phát âm là /s/. Âm /ʂ/ đang dần biến mất khỏi phương ngữ miền Nam. Ngày càng có nhiều người nói phương ngữ miền Nam phát âm s và x giống nhau, cả hai đều được phát âm là /s/ giống như phương ngữ miền Bắc. Khi hát dân ca Trung và Nam bộ, chữ s luôn được phát âm là /ʂ/ để phân biệt với x. Ví dụ: dòng sông, sóng xô. Đừng nhầm ký hiệu /s/ với ký hiệu /ʂ/. /s/ là ký hiệu ngữ âm quốc tế của âm xát xuýt chân răng vô thanh. /ʂ/ là ký hiệu ngữ âm quốc tế của âm xát quặt lưỡi vô thanh."
+    },
+    {
+      "chu_cai": "t",
+      "am_mien_bac_ipa": "/t̪/",
+      "am_mien_nam_ipa": "/t̪/",
+      "ghi_chu": ""
+    },
+    {
+      "chu_cai": "th",
+      "am_mien_bac_ipa": "/t̪ʰ/",
+      "am_mien_nam_ipa": "/t̪ʰ/",
+      "ghi_chu": ""
+    },
+    {
+      "chu_cai": "tr",
+      "am_mien_bac_ipa": "/t͡ɕ/",
+      "am_mien_nam_ipa": "/c, ʈ͡ʂ/",
+      "ghi_chu": "Trong phương ngữ miền Bắc tr và ch ở đầu từ đồng âm với nhau, cả hai đều được phát âm là /t͡ɕ/. Âm /ʈ͡ʂ/ đang dần biến mất khỏi phương ngữ miền Nam. Ngày càng có nhiều người nói phương ngữ miền Nam phát âm ch ở đầu từ và tr giống nhau, cả hai đều được phát âm là /c/. Khi hát dân ca Trung và Nam bộ, chữ tr luôn được phát âm là /ʈ͡ʂ/ để phân biệt với ch. Ví dụ: Thủy triều, em đi trên cỏ non. Đừng nhầm ký hiệu /t͡ɕ/ với ký hiệu /ʈ͡ʂ/. /t͡ɕ/ là ký hiệu ngữ âm quốc tế của âm tắc xát chân răng-vòm vô thanh. /ʈ͡ʂ/ là ký hiệu ngữ âm quốc tế của âm tắc xát quặt lưỡi vô thanh. /c/ là ký hiệu ngữ âm quốc tế của âm tắc vòm vô thanh."
+    },
+    {
+      "chu_cai": "v",
+      "am_mien_bac_ipa": "/v/",
+      "am_mien_nam_ipa": "/j/",
+      "ghi_chu": "Chữ v thường được người nói phương ngữ miền Nam phát âm là /j/, đồng âm với d, gi. V được người nói phương ngữ miền Nam phát âm là /vj/ hoặc /ɓj/ để phân biệt với d, g, gi khi người ta phát âm dựa theo chính tả."
+    },
+    {
+      "chu_cai": "x",
+      "am_mien_bac_ipa": "/s/",
+      "am_mien_nam_ipa": "/s/",
+      "ghi_chu": "Trong phương ngữ miền Bắc x và s đồng âm với nhau, cả hai đều được phát âm là /s/. Trong phương ngữ miền Nam người nào phát âm chữ s là /s/ thì x sẽ đồng âm với s, người nào phát âm chữ s là /ʂ/ thì x và s không đồng âm. Âm /ʂ/ đang dần biến mất khỏi phương ngữ miền Nam. Ngày càng có nhiều người nói phương ngữ miền Nam phát âm hai chữ s, x là /s/ giống như phương ngữ miền Bắc. Đừng nhầm ký hiệu /s/ với ký hiệu /ʂ/. /s/ là ký hiệu ngữ âm quốc tế của âm xát xuýt chân răng vô thanh. /ʂ/ là ký hiệu ngữ âm quốc tế của âm xát quặt lưỡi vô thanh."
+    }
+  ],
+  "meta": {
+    "title": "Phụ âm đầu trong chữ Quốc ngữ và cách phát âm theo phương ngữ - Free Download",
+    "description": "Các chữ cái và tổ hợp chữ ghi phụ âm đầu trong chữ Quốc ngữ, âm tương ứng theo ký hiệu ngữ âm quốc tế (IPA) ở phương ngữ miền Bắc và miền Nam, kèm ghi chú về quy tắc chính tả và hiện tượng đồng âm. Contains 29 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Phụ âm đầu trong chữ Quốc ngữ và cách phát âm theo phương ngữ | ListBase",
+    "seo_description": "Download Phụ âm đầu trong chữ Quốc ngữ và cách phát âm theo phương ngữ — 29 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 29 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-08T02:42:03.291Z",
-  "total_datasets": 666,
-  "total_records": 135890,
+  "generated": "2026-12-09T02:30:36.941Z",
+  "total_datasets": 667,
+  "total_records": 135919,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -5665,6 +5665,31 @@
         "xlsx": {
           "name": "vi-ngon-ngu-the-gioi_VI.xlsx",
           "size": 22974
+        }
+      }
+    },
+    {
+      "id": "vi-phu-am-dau-chu-quoc-ngu",
+      "name": "Phụ âm đầu trong chữ Quốc ngữ và cách phát âm theo phương ngữ",
+      "category": "language",
+      "record_count": 29,
+      "columns": [
+        "chu_cai",
+        "am_mien_bac_ipa",
+        "am_mien_nam_ipa",
+        "ghi_chu"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ",
+      "updated": "2026-12",
+      "size": 14709,
+      "files": {
+        "csv": {
+          "name": "vi-phu-am-dau-chu-quoc-ngu_VI.csv",
+          "size": 9757
+        },
+        "xlsx": {
+          "name": "vi-phu-am-dau-chu-quoc-ngu_VI.xlsx",
+          "size": 9824
         }
       }
     },
