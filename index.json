@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-09T02:30:36.941Z",
-  "total_datasets": 667,
-  "total_records": 135919,
+  "generated": "2026-12-09T02:30:45.330Z",
+  "total_datasets": 668,
+  "total_records": 135925,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -5722,6 +5722,36 @@
         "xlsx": {
           "name": "vi-ten-12-con-giap-trong-cac-ngon-ngu_VI.xlsx",
           "size": 8327
+        }
+      }
+    },
+    {
+      "id": "vi-thanh-dieu-tieng-viet-theo-phuong-ngu",
+      "name": "Sáu thanh điệu tiếng Việt: dấu thanh và cách phát âm theo phương ngữ",
+      "category": "language",
+      "record_count": 6,
+      "columns": [
+        "thanh_dieu",
+        "dau_phu",
+        "nguyen_am_mang_dau",
+        "bac_bo",
+        "bac_trung_bo_vinh",
+        "bac_trung_bo_thanh_chuong",
+        "bac_trung_bo_ha_tinh",
+        "trung_bo",
+        "nam_bo"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ",
+      "updated": "2026-12",
+      "size": 4944,
+      "files": {
+        "csv": {
+          "name": "vi-thanh-dieu-tieng-viet-theo-phuong-ngu_VI.csv",
+          "size": 1049
+        },
+        "xlsx": {
+          "name": "vi-thanh-dieu-tieng-viet-theo-phuong-ngu_VI.xlsx",
+          "size": 7480
         }
       }
     },

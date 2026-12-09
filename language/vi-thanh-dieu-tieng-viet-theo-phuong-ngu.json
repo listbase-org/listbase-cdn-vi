@@ -1,0 +1,137 @@
+{
+  "id": "vi-thanh-dieu-tieng-viet-theo-phuong-ngu",
+  "name": "Sáu thanh điệu tiếng Việt: dấu thanh và cách phát âm theo phương ngữ",
+  "title": "Sáu thanh điệu tiếng Việt: dấu thanh và cách phát âm theo phương ngữ",
+  "description": "Sáu thanh điệu của tiếng Việt (ngang, huyền, sắc, hỏi, ngã, nặng) với dấu phụ, các nguyên âm mang dấu và giá trị âm vực (ký hiệu Chao) ở Bắc Bộ, các vùng Bắc Trung Bộ (Vinh, Thanh Chương, Hà Tĩnh), Trung Bộ và Nam Bộ.",
+  "category": "language",
+  "source": "https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ",
+  "source_url": "https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ",
+  "updated": "2026-12",
+  "record_count": 6,
+  "columns": [
+    {
+      "key": "thanh_dieu",
+      "label": "Thanh Dieu",
+      "type": "string"
+    },
+    {
+      "key": "dau_phu",
+      "label": "Dau Phu",
+      "type": "string"
+    },
+    {
+      "key": "nguyen_am_mang_dau",
+      "label": "Nguyen Am Mang Dau",
+      "type": "string"
+    },
+    {
+      "key": "bac_bo",
+      "label": "Bac Bo",
+      "type": "string"
+    },
+    {
+      "key": "bac_trung_bo_vinh",
+      "label": "Bac Trung Bo Vinh",
+      "type": "string"
+    },
+    {
+      "key": "bac_trung_bo_thanh_chuong",
+      "label": "Bac Trung Bo Thanh Chuong",
+      "type": "string"
+    },
+    {
+      "key": "bac_trung_bo_ha_tinh",
+      "label": "Bac Trung Bo Ha Tinh",
+      "type": "string"
+    },
+    {
+      "key": "trung_bo",
+      "label": "Trung Bo",
+      "type": "string"
+    },
+    {
+      "key": "nam_bo",
+      "label": "Nam Bo",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "thanh_dieu": "ngang",
+      "dau_phu": "(Không có)",
+      "nguyen_am_mang_dau": "a, ă, â, e, ê, i, o, ô, ơ, u, ư, y",
+      "bac_bo": "˧ 33",
+      "bac_trung_bo_vinh": "˧˥ 35",
+      "bac_trung_bo_thanh_chuong": "˧˥ 35",
+      "bac_trung_bo_ha_tinh": "˧˥ 35, ˧˥˧ 353",
+      "trung_bo": "˧˥ 35",
+      "nam_bo": "˧ 33"
+    },
+    {
+      "thanh_dieu": "huyền",
+      "dau_phu": "Dấu huyền",
+      "nguyen_am_mang_dau": "à, ằ, ầ, è, ề, ì, ò, ồ, ờ, ù, ừ, ỳ",
+      "bac_bo": "˨˩̤ 21̤",
+      "bac_trung_bo_vinh": "˧ 33",
+      "bac_trung_bo_thanh_chuong": "˧ 33",
+      "bac_trung_bo_ha_tinh": "˧ 33",
+      "trung_bo": "˧ 33",
+      "nam_bo": "˨˩ 21"
+    },
+    {
+      "thanh_dieu": "sắc",
+      "dau_phu": "Dấu sắc",
+      "nguyen_am_mang_dau": "á, ắ, ấ, é, ế, í, ó, ố, ớ, ú, ứ, ý",
+      "bac_bo": "˧˥ 35",
+      "bac_trung_bo_vinh": "˩ 11",
+      "bac_trung_bo_thanh_chuong": "˩ 11, ˩˧̰ 13̰",
+      "bac_trung_bo_ha_tinh": "˩˧̰ 13̰",
+      "trung_bo": "˩˧̰ 13̰",
+      "nam_bo": "˧˥ 35"
+    },
+    {
+      "thanh_dieu": "hỏi",
+      "dau_phu": "Dấu hỏi",
+      "nguyen_am_mang_dau": "ả, ẳ, ẩ, ẻ, ể, ỉ, ỏ, ổ, ở, ủ, ử, ỷ",
+      "bac_bo": "˧˩˧̰ 31̰3",
+      "bac_trung_bo_vinh": "˧˩ 31",
+      "bac_trung_bo_thanh_chuong": "˧˩ 31",
+      "bac_trung_bo_ha_tinh": "˧˩̰ʔ 31̰ʔ",
+      "trung_bo": "˧˩˨ 312",
+      "nam_bo": "˨˩˦ 214"
+    },
+    {
+      "thanh_dieu": "ngã",
+      "dau_phu": "Dấu ngã",
+      "nguyen_am_mang_dau": "ã, ẵ, ẫ, ẽ, ễ, ĩ, õ, ỗ, ỡ, ũ, ữ, ỹ",
+      "bac_bo": "˧ʔ˥ 3ʔ5",
+      "bac_trung_bo_vinh": "˩˧̰ 13̰",
+      "bac_trung_bo_thanh_chuong": "˧˩ 31",
+      "bac_trung_bo_ha_tinh": "˨̰ 22̰",
+      "trung_bo": "˧˩˨ 312",
+      "nam_bo": "˨˩˦ 214"
+    },
+    {
+      "thanh_dieu": "nặng",
+      "dau_phu": "Dấu nặng",
+      "nguyen_am_mang_dau": "ạ, ặ, ậ, ẹ, ệ, ị, ọ, ộ, ợ, ụ, ự, ỵ",
+      "bac_bo": "˨˩̰ʔ 21̰ʔ",
+      "bac_trung_bo_vinh": "˨ 22",
+      "bac_trung_bo_thanh_chuong": "˨̰ 22̰",
+      "bac_trung_bo_ha_tinh": "˨̰ 22̰",
+      "trung_bo": "˨̰ 22̰",
+      "nam_bo": "˨˩˨ 212"
+    }
+  ],
+  "meta": {
+    "title": "Sáu thanh điệu tiếng Việt: dấu thanh và cách phát âm theo phương ngữ - Free Download",
+    "description": "Sáu thanh điệu của tiếng Việt (ngang, huyền, sắc, hỏi, ngã, nặng) với dấu phụ, các nguyên âm mang dấu và giá trị âm vực (ký hiệu Chao) ở Bắc Bộ, các vùng Bắc Trung Bộ (Vinh, Thanh Chương, Hà Tĩnh), Trung Bộ và Nam Bộ. Contains 6 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sáu thanh điệu tiếng Việt: dấu thanh và cách phát âm theo phương ngữ | ListBase",
+    "seo_description": "Download Sáu thanh điệu tiếng Việt: dấu thanh và cách phát âm theo phương ngữ — 6 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 6 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Chữ_Quốc_ngữ"
+    ]
+  }
+}
