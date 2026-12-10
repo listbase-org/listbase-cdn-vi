@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-10T02:26:32.853Z",
-  "total_datasets": 670,
-  "total_records": 135952,
+  "generated": "2026-12-10T02:27:32.125Z",
+  "total_datasets": 671,
+  "total_records": 136097,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -6498,6 +6498,32 @@
         "xlsx": {
           "name": "vi-buoi-bieu-dien-nghe-si-quoc-te-tai-viet-nam_VI.xlsx",
           "size": 17820
+        }
+      }
+    },
+    {
+      "id": "vi-giai-thuong-am-nhac-cong-hien-doat-giai",
+      "name": "Danh sách đoạt giải Giải thưởng Âm nhạc Cống hiến (2005–2026)",
+      "category": "music",
+      "record_count": 145,
+      "columns": [
+        "nam_trao_giai",
+        "mua_giai",
+        "hang_muc",
+        "doat_giai",
+        "thong_tin_them"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_đề_cử_và_chiến_thắng_giải_thưởng_Âm_nhạc_Cống_hiến",
+      "updated": "2026-12",
+      "size": 41228,
+      "files": {
+        "csv": {
+          "name": "vi-giai-thuong-am-nhac-cong-hien-doat-giai_VI.csv",
+          "size": 21750
+        },
+        "xlsx": {
+          "name": "vi-giai-thuong-am-nhac-cong-hien-doat-giai_VI.xlsx",
+          "size": 14535
         }
       }
     },
