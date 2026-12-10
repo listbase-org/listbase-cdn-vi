@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-09T02:30:45.330Z",
-  "total_datasets": 668,
-  "total_records": 135925,
+  "generated": "2026-12-10T02:26:20.556Z",
+  "total_datasets": 669,
+  "total_records": 135937,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3165,6 +3165,44 @@
         "xlsx": {
           "name": "vi-mon-an-viet-nam_VI.xlsx",
           "size": 22957
+        }
+      }
+    },
+    {
+      "id": "vi-muc-tieu-dung-luong-thuc-thuc-pham-binh-quan-dau-nguoi",
+      "name": "Mức tiêu dùng lương thực, thực phẩm bình quân đầu người một tháng ở Việt Nam (2002–2024)",
+      "category": "food",
+      "record_count": 12,
+      "columns": [
+        "nam",
+        "gao_kg",
+        "luong_thuc_khac_quy_gao_kg",
+        "thit_cac_loai_kg",
+        "mo_dau_an_kg",
+        "tom_ca_kg",
+        "trung_gia_cam_qua",
+        "dau_phu_kg",
+        "duong_mat_sua_banh_mut_keo_kg",
+        "nuoc_mam_nuoc_cham_lit",
+        "che_ca_phe_kg",
+        "ruou_bia_lit",
+        "do_uong_khac_lit",
+        "do_cac_loai_kg",
+        "lac_vung_kg",
+        "rau_kg",
+        "qua_kg"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/V14.49.px/",
+      "updated": "2026-12",
+      "size": 10214,
+      "files": {
+        "csv": {
+          "name": "vi-muc-tieu-dung-luong-thuc-thuc-pham-binh-quan-dau-nguoi_VI.csv",
+          "size": 1555
+        },
+        "xlsx": {
+          "name": "vi-muc-tieu-dung-luong-thuc-thuc-pham-binh-quan-dau-nguoi_VI.xlsx",
+          "size": 7891
         }
       }
     },

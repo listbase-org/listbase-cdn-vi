@@ -1,0 +1,339 @@
+{
+  "id": "vi-muc-tieu-dung-luong-thuc-thuc-pham-binh-quan-dau-nguoi",
+  "name": "Mức tiêu dùng lương thực, thực phẩm bình quân đầu người một tháng ở Việt Nam (2002–2024)",
+  "title": "Mức tiêu dùng lương thực, thực phẩm bình quân đầu người một tháng ở Việt Nam (2002–2024)",
+  "description": "Mức tiêu dùng một số mặt hàng lương thực, thực phẩm và đồ uống chủ yếu bình quân đầu người một tháng (gạo, thịt, tôm cá, trứng, đậu phụ, nước mắm, rau, quả, rượu bia…) theo kết quả Khảo sát mức sống dân cư Việt Nam, các năm 2002–2024. Đơn vị ghi trong tên cột (kg, lít, quả). Nguồn: Cục Thống kê (NSO).",
+  "category": "food",
+  "source": "https://pxweb.nso.gov.vn/pxweb/vi/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/V14.49.px/",
+  "source_url": "https://pxweb.nso.gov.vn/pxweb/vi/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/V14.49.px/",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "nam",
+      "label": "Nam",
+      "type": "number"
+    },
+    {
+      "key": "gao_kg",
+      "label": "Gao Kg",
+      "type": "number"
+    },
+    {
+      "key": "luong_thuc_khac_quy_gao_kg",
+      "label": "Luong Thuc Khac Quy Gao Kg",
+      "type": "number"
+    },
+    {
+      "key": "thit_cac_loai_kg",
+      "label": "Thit Cac Loai Kg",
+      "type": "number"
+    },
+    {
+      "key": "mo_dau_an_kg",
+      "label": "Mo Dau An Kg",
+      "type": "number"
+    },
+    {
+      "key": "tom_ca_kg",
+      "label": "Tom Ca Kg",
+      "type": "number"
+    },
+    {
+      "key": "trung_gia_cam_qua",
+      "label": "Trung Gia Cam Qua",
+      "type": "number"
+    },
+    {
+      "key": "dau_phu_kg",
+      "label": "Dau Phu Kg",
+      "type": "number"
+    },
+    {
+      "key": "duong_mat_sua_banh_mut_keo_kg",
+      "label": "Duong Mat Sua Banh Mut Keo Kg",
+      "type": "number"
+    },
+    {
+      "key": "nuoc_mam_nuoc_cham_lit",
+      "label": "Nuoc Mam Nuoc Cham Lit",
+      "type": "number"
+    },
+    {
+      "key": "che_ca_phe_kg",
+      "label": "Che Ca Phe Kg",
+      "type": "number"
+    },
+    {
+      "key": "ruou_bia_lit",
+      "label": "Ruou Bia Lit",
+      "type": "number"
+    },
+    {
+      "key": "do_uong_khac_lit",
+      "label": "Do Uong Khac Lit",
+      "type": "number"
+    },
+    {
+      "key": "do_cac_loai_kg",
+      "label": "Do Cac Loai Kg",
+      "type": "number"
+    },
+    {
+      "key": "lac_vung_kg",
+      "label": "Lac Vung Kg",
+      "type": "number"
+    },
+    {
+      "key": "rau_kg",
+      "label": "Rau Kg",
+      "type": "number"
+    },
+    {
+      "key": "qua_kg",
+      "label": "Qua Kg",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "nam": 2002,
+      "gao_kg": 12,
+      "luong_thuc_khac_quy_gao_kg": 1.4,
+      "thit_cac_loai_kg": 1.3,
+      "mo_dau_an_kg": 0.2,
+      "tom_ca_kg": 1.1,
+      "trung_gia_cam_qua": 2.2,
+      "dau_phu_kg": 0.4,
+      "duong_mat_sua_banh_mut_keo_kg": 0.4,
+      "nuoc_mam_nuoc_cham_lit": 0.4,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 0.6,
+      "do_uong_khac_lit": 0.2,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 2.4,
+      "qua_kg": 0.8
+    },
+    {
+      "nam": 2004,
+      "gao_kg": 12,
+      "luong_thuc_khac_quy_gao_kg": 1,
+      "thit_cac_loai_kg": 1.4,
+      "mo_dau_an_kg": 0.3,
+      "tom_ca_kg": 1.4,
+      "trung_gia_cam_qua": 2.4,
+      "dau_phu_kg": 0.4,
+      "duong_mat_sua_banh_mut_keo_kg": 0.5,
+      "nuoc_mam_nuoc_cham_lit": 0.4,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 0.7,
+      "do_uong_khac_lit": 0.2,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 2.5,
+      "qua_kg": 0.9
+    },
+    {
+      "nam": 2006,
+      "gao_kg": 11.4,
+      "luong_thuc_khac_quy_gao_kg": 1,
+      "thit_cac_loai_kg": 1.5,
+      "mo_dau_an_kg": 0.3,
+      "tom_ca_kg": 1.5,
+      "trung_gia_cam_qua": 2.5,
+      "dau_phu_kg": 0.4,
+      "duong_mat_sua_banh_mut_keo_kg": 0.5,
+      "nuoc_mam_nuoc_cham_lit": 0.4,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 0.7,
+      "do_uong_khac_lit": 0.3,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 2.4,
+      "qua_kg": 0.9
+    },
+    {
+      "nam": 2008,
+      "gao_kg": 11,
+      "luong_thuc_khac_quy_gao_kg": 0.9,
+      "thit_cac_loai_kg": 1.4,
+      "mo_dau_an_kg": 0.3,
+      "tom_ca_kg": 1.4,
+      "trung_gia_cam_qua": 2.9,
+      "dau_phu_kg": 0.4,
+      "duong_mat_sua_banh_mut_keo_kg": 0.5,
+      "nuoc_mam_nuoc_cham_lit": 0.3,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 0.7,
+      "do_uong_khac_lit": 0.6,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 2.3,
+      "qua_kg": 0.9
+    },
+    {
+      "nam": 2010,
+      "gao_kg": 9.7,
+      "luong_thuc_khac_quy_gao_kg": 1.1,
+      "thit_cac_loai_kg": 1.8,
+      "mo_dau_an_kg": 0.3,
+      "tom_ca_kg": 1.4,
+      "trung_gia_cam_qua": 3.6,
+      "dau_phu_kg": 0.5,
+      "duong_mat_sua_banh_mut_keo_kg": 0.6,
+      "nuoc_mam_nuoc_cham_lit": 0.3,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 0.9,
+      "do_uong_khac_lit": 0.7,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 2.3,
+      "qua_kg": 1
+    },
+    {
+      "nam": 2012,
+      "gao_kg": 9.6,
+      "luong_thuc_khac_quy_gao_kg": 1,
+      "thit_cac_loai_kg": 1.8,
+      "mo_dau_an_kg": 0.3,
+      "tom_ca_kg": 1.5,
+      "trung_gia_cam_qua": 3.6,
+      "dau_phu_kg": 0.5,
+      "duong_mat_sua_banh_mut_keo_kg": 0.5,
+      "nuoc_mam_nuoc_cham_lit": 0.3,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 0.9,
+      "do_uong_khac_lit": 0.6,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 2.1,
+      "qua_kg": 0.9
+    },
+    {
+      "nam": 2014,
+      "gao_kg": 9,
+      "luong_thuc_khac_quy_gao_kg": 1,
+      "thit_cac_loai_kg": 1.9,
+      "mo_dau_an_kg": 0.3,
+      "tom_ca_kg": 1.4,
+      "trung_gia_cam_qua": 3.7,
+      "dau_phu_kg": 0.5,
+      "duong_mat_sua_banh_mut_keo_kg": 0.6,
+      "nuoc_mam_nuoc_cham_lit": 0.3,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 0.9,
+      "do_uong_khac_lit": 1.2,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 1.9,
+      "qua_kg": 0.9
+    },
+    {
+      "nam": 2016,
+      "gao_kg": 8.8,
+      "luong_thuc_khac_quy_gao_kg": 1.1,
+      "thit_cac_loai_kg": 2.1,
+      "mo_dau_an_kg": 0.4,
+      "tom_ca_kg": 1.5,
+      "trung_gia_cam_qua": 4.2,
+      "dau_phu_kg": 0.5,
+      "duong_mat_sua_banh_mut_keo_kg": 0.6,
+      "nuoc_mam_nuoc_cham_lit": 0.3,
+      "che_ca_phe_kg": 0.1,
+      "ruou_bia_lit": 1,
+      "do_uong_khac_lit": 1.3,
+      "do_cac_loai_kg": 0.1,
+      "lac_vung_kg": 0.1,
+      "rau_kg": 1.8,
+      "qua_kg": 0.9
+    },
+    {
+      "nam": 2018,
+      "gao_kg": 8.1,
+      "luong_thuc_khac_quy_gao_kg": 1.25,
+      "thit_cac_loai_kg": 2.18,
+      "mo_dau_an_kg": 0.34,
+      "tom_ca_kg": 1.25,
+      "trung_gia_cam_qua": 4.01,
+      "dau_phu_kg": 0.44,
+      "duong_mat_sua_banh_mut_keo_kg": 0.63,
+      "nuoc_mam_nuoc_cham_lit": 0.28,
+      "che_ca_phe_kg": 0.09,
+      "ruou_bia_lit": 0.92,
+      "do_uong_khac_lit": 1.77,
+      "do_cac_loai_kg": 0.07,
+      "lac_vung_kg": 0.06,
+      "rau_kg": 1.79,
+      "qua_kg": 1.01
+    },
+    {
+      "nam": 2020,
+      "gao_kg": 7.61,
+      "luong_thuc_khac_quy_gao_kg": 1.3,
+      "thit_cac_loai_kg": 2.32,
+      "mo_dau_an_kg": 0.35,
+      "tom_ca_kg": 1.5,
+      "trung_gia_cam_qua": 4.64,
+      "dau_phu_kg": 0.44,
+      "duong_mat_sua_banh_mut_keo_kg": 0.6,
+      "nuoc_mam_nuoc_cham_lit": 0.28,
+      "che_ca_phe_kg": 0.09,
+      "ruou_bia_lit": 1.31,
+      "do_uong_khac_lit": 2.34,
+      "do_cac_loai_kg": 0.06,
+      "lac_vung_kg": 0.05,
+      "rau_kg": 1.74,
+      "qua_kg": 1.08
+    },
+    {
+      "nam": 2022,
+      "gao_kg": 6.93,
+      "luong_thuc_khac_quy_gao_kg": 1.23,
+      "thit_cac_loai_kg": 2.59,
+      "mo_dau_an_kg": 0.33,
+      "tom_ca_kg": 1.13,
+      "trung_gia_cam_qua": 5.07,
+      "dau_phu_kg": 0.43,
+      "duong_mat_sua_banh_mut_keo_kg": 0.6,
+      "nuoc_mam_nuoc_cham_lit": 0.29,
+      "che_ca_phe_kg": 0.08,
+      "ruou_bia_lit": 1.16,
+      "do_uong_khac_lit": 2.1,
+      "do_cac_loai_kg": 0.06,
+      "lac_vung_kg": 0.05,
+      "rau_kg": 1.9,
+      "qua_kg": 1.18
+    },
+    {
+      "nam": 2024,
+      "gao_kg": 6.45,
+      "luong_thuc_khac_quy_gao_kg": 1.26,
+      "thit_cac_loai_kg": 2.6,
+      "mo_dau_an_kg": 0.33,
+      "tom_ca_kg": 1.16,
+      "trung_gia_cam_qua": 5.1,
+      "dau_phu_kg": 0.43,
+      "duong_mat_sua_banh_mut_keo_kg": 0.55,
+      "nuoc_mam_nuoc_cham_lit": 0.27,
+      "che_ca_phe_kg": 0.08,
+      "ruou_bia_lit": 0.86,
+      "do_uong_khac_lit": 1.9,
+      "do_cac_loai_kg": 0.06,
+      "lac_vung_kg": 0.05,
+      "rau_kg": 1.84,
+      "qua_kg": 1.19
+    }
+  ],
+  "meta": {
+    "title": "Mức tiêu dùng lương thực, thực phẩm bình quân đầu người một tháng ở Việt Nam (2002–2024) - Free Download",
+    "description": "Mức tiêu dùng một số mặt hàng lương thực, thực phẩm và đồ uống chủ yếu bình quân đầu người một tháng (gạo, thịt, tôm cá, trứng, đậu phụ, nước mắm, rau, quả, rượu bia…) theo kết quả Khảo sát mức sống dân cư Việt Nam, các năm 2002–2024. Đơn vị ghi trong tên cột (kg, lít, quả). Nguồn: Cục Thống kê (NSO). Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mức tiêu dùng lương thực, thực phẩm bình quân đầu người một tháng ở Việt Nam (2002–2024) | ListBase",
+    "seo_description": "Download Mức tiêu dùng lương thực, thực phẩm bình quân đầu người một tháng ở Việt Nam (2002–2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 17 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxweb.nso.gov.vn/pxweb/vi/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/V14.49.px/"
+    ]
+  }
+}
