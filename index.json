@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-10T02:26:20.556Z",
-  "total_datasets": 669,
-  "total_records": 135937,
+  "generated": "2026-12-10T02:26:32.853Z",
+  "total_datasets": 670,
+  "total_records": 135952,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "math",
@@ -6007,6 +6007,42 @@
         "xlsx": {
           "name": "vi-chanh-an-toa-an-nhan-dan-toi-cao_VI.xlsx",
           "size": 7555
+        }
+      }
+    },
+    {
+      "id": "vi-hoat-dong-tu-phap-hang-nam",
+      "name": "Hoạt động tư pháp ở Việt Nam qua các năm (2011–2025)",
+      "category": "law",
+      "record_count": 15,
+      "columns": [
+        "nam",
+        "so_bo",
+        "so_vu_an_khoi_to",
+        "so_bi_can_khoi_to",
+        "so_nu_bi_can_khoi_to",
+        "so_vu_an_truy_to",
+        "so_bi_can_truy_to",
+        "so_nu_bi_can_truy_to",
+        "so_vu_an_xet_xu",
+        "so_bi_cao_xet_xu",
+        "so_nu_bi_cao_xet_xu",
+        "luot_nguoi_duoc_tro_giup_phap_ly",
+        "luot_nu_duoc_tro_giup_phap_ly",
+        "thads_ty_le_xong_ve_viec_pct",
+        "thads_ty_le_xong_ve_tien_pct"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/Y%20t%E1%BA%BF%2C%20v%C4%83n%20h%C3%B3a%20v%C3%A0%20MSDC/V14.77.px/",
+      "updated": "2026-12",
+      "size": 12089,
+      "files": {
+        "csv": {
+          "name": "vi-hoat-dong-tu-phap-hang-nam_VI.csv",
+          "size": 2014
+        },
+        "xlsx": {
+          "name": "vi-hoat-dong-tu-phap-hang-nam_VI.xlsx",
+          "size": 8343
         }
       }
     },
