@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-11T02:24:38.501Z",
-  "total_datasets": 672,
-  "total_records": 136424,
+  "generated": "2026-12-11T02:25:30.190Z",
+  "total_datasets": 673,
+  "total_records": 136470,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -16168,6 +16168,34 @@
         "xlsx": {
           "name": "vi-viet-nam-tai-aff-cup_VI.xlsx",
           "size": 7385
+        }
+      }
+    },
+    {
+      "id": "vi-viet-nam-tai-cac-dai-hoi-the-thao-chau-a",
+      "name": "Thành tích Việt Nam tại các Đại hội Thể thao châu Á",
+      "category": "sports",
+      "record_count": 46,
+      "columns": [
+        "dai_hoi_the_thao",
+        "ky_dai_hoi",
+        "xep_hang",
+        "vang",
+        "bac",
+        "dong",
+        "tong"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Việt_Nam_tại_Đại_hội_Thể_thao_châu_Á",
+      "updated": "2026-12",
+      "size": 12688,
+      "files": {
+        "csv": {
+          "name": "vi-viet-nam-tai-cac-dai-hoi-the-thao-chau-a_VI.csv",
+          "size": 4306
+        },
+        "xlsx": {
+          "name": "vi-viet-nam-tai-cac-dai-hoi-the-thao-chau-a_VI.xlsx",
+          "size": 8847
         }
       }
     },
