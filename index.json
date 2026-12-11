@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-10T02:27:32.125Z",
-  "total_datasets": 671,
-  "total_records": 136097,
+  "generated": "2026-12-11T02:24:38.501Z",
+  "total_datasets": 672,
+  "total_records": 136424,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -560,6 +560,34 @@
         "xlsx": {
           "name": "vi-bao-tang_VI.xlsx",
           "size": 13893
+        }
+      }
+    },
+    {
+      "id": "vi-bao-vat-quoc-gia",
+      "name": "Danh sách Bảo vật quốc gia Việt Nam",
+      "category": "culture",
+      "record_count": 327,
+      "columns": [
+        "dot",
+        "ngay_ky_quyet_dinh",
+        "stt",
+        "ten_goi",
+        "nien_dai_van_hoa",
+        "don_vi_quan_ly",
+        "dia_phuong"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Bảo_vật_quốc_gia_(Việt_Nam)",
+      "updated": "2026-12",
+      "size": 107007,
+      "files": {
+        "csv": {
+          "name": "vi-bao-vat-quoc-gia_VI.csv",
+          "size": 53801
+        },
+        "xlsx": {
+          "name": "vi-bao-vat-quoc-gia_VI.xlsx",
+          "size": 27347
         }
       }
     },
