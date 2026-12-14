@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-14T02:44:57.164Z",
-  "total_datasets": 675,
-  "total_records": 136702,
+  "generated": "2026-12-14T02:45:07.494Z",
+  "total_datasets": 676,
+  "total_records": 136847,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -17062,6 +17062,32 @@
         "xlsx": {
           "name": "vi-ngay-le-completos_VI.xlsx",
           "size": 58272
+        }
+      }
+    },
+    {
+      "id": "vi-nien-hieu-viet-nam",
+      "name": "Danh sách niên hiệu các triều đại Việt Nam",
+      "category": "time",
+      "record_count": 145,
+      "columns": [
+        "nien_hieu",
+        "chu_han",
+        "nam_duong_lich",
+        "hoang_de",
+        "trieu_dai"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Niên_hiệu_Việt_Nam",
+      "updated": "2026-12",
+      "size": 29593,
+      "files": {
+        "csv": {
+          "name": "vi-nien-hieu-viet-nam_VI.csv",
+          "size": 11142
+        },
+        "xlsx": {
+          "name": "vi-nien-hieu-viet-nam_VI.xlsx",
+          "size": 13330
         }
       }
     },
