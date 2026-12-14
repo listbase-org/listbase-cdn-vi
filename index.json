@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-14T02:44:47.957Z",
-  "total_datasets": 674,
-  "total_records": 136658,
+  "generated": "2026-12-14T02:44:57.164Z",
+  "total_datasets": 675,
+  "total_records": 136702,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "education",
@@ -1304,6 +1304,45 @@
         "xlsx": {
           "name": "vi-khu-kinh-te_VI.xlsx",
           "size": 7630
+        }
+      }
+    },
+    {
+      "id": "vi-mat-hang-xuat-khau-chu-yeu",
+      "name": "Một số mặt hàng xuất khẩu chủ yếu của Việt Nam (2010–2025)",
+      "category": "economy",
+      "record_count": 44,
+      "columns": [
+        "mat_hang",
+        "don_vi",
+        "nam_2010",
+        "nam_2011",
+        "nam_2012",
+        "nam_2013",
+        "nam_2014",
+        "nam_2015",
+        "nam_2016",
+        "nam_2017",
+        "nam_2018",
+        "nam_2019",
+        "nam_2020",
+        "nam_2021",
+        "nam_2022",
+        "nam_2023",
+        "nam_2024",
+        "nam_2025_so_bo"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/Xu%E1%BA%A5t%20nh%E1%BA%ADp%20kh%E1%BA%A9u/Xu%E1%BA%A5t%20nh%E1%BA%ADp%20kh%E1%BA%A9u/V09.07.px/",
+      "updated": "2026-12",
+      "size": 25999,
+      "files": {
+        "csv": {
+          "name": "vi-mat-hang-xuat-khau-chu-yeu_VI.csv",
+          "size": 8070
+        },
+        "xlsx": {
+          "name": "vi-mat-hang-xuat-khau-chu-yeu_VI.xlsx",
+          "size": 12051
         }
       }
     },
