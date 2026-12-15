@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-15T02:19:06.360Z",
-  "total_datasets": 677,
-  "total_records": 136903,
+  "generated": "2026-12-15T02:25:50.141Z",
+  "total_datasets": 678,
+  "total_records": 136919,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "education",
@@ -1502,6 +1502,45 @@
         "xlsx": {
           "name": "vi-ty-phu-viet-nam_VI.xlsx",
           "size": 21242
+        }
+      }
+    },
+    {
+      "id": "vi-xuat-nhap-khau-dich-vu",
+      "name": "Xuất khẩu, nhập khẩu dịch vụ của Việt Nam theo loại hình (2010–2025)",
+      "category": "economy",
+      "record_count": 16,
+      "columns": [
+        "chieu",
+        "loai_dich_vu",
+        "nam_2010",
+        "nam_2011",
+        "nam_2012",
+        "nam_2013",
+        "nam_2014",
+        "nam_2015",
+        "nam_2016",
+        "nam_2017",
+        "nam_2018",
+        "nam_2019",
+        "nam_2020",
+        "nam_2021",
+        "nam_2022",
+        "nam_2023",
+        "nam_2024",
+        "nam_2025_so_bo"
+      ],
+      "source": "https://pxweb.nso.gov.vn/pxweb/vi/Xu%E1%BA%A5t%20nh%E1%BA%ADp%20kh%E1%BA%A9u/Xu%E1%BA%A5t%20nh%E1%BA%ADp%20kh%E1%BA%A9u/V09.15.px/",
+      "updated": "2026-12",
+      "size": 11263,
+      "files": {
+        "csv": {
+          "name": "vi-xuat-nhap-khau-dich-vu_VI.csv",
+          "size": 2551
+        },
+        "xlsx": {
+          "name": "vi-xuat-nhap-khau-dich-vu_VI.xlsx",
+          "size": 8507
         }
       }
     },
