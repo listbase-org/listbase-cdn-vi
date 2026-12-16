@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-15T02:25:50.141Z",
-  "total_datasets": 678,
-  "total_records": 136919,
+  "generated": "2026-12-16T02:22:54.074Z",
+  "total_datasets": 679,
+  "total_records": 136960,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -2507,6 +2507,36 @@
         "xlsx": {
           "name": "vi-nha-may-nhiet-dien-than_VI.xlsx",
           "size": 12312
+        }
+      }
+    },
+    {
+      "id": "vi-nha-may-thuy-dien-lon",
+      "name": "Danh sách nhà máy thủy điện lớn tại Việt Nam",
+      "category": "environment",
+      "record_count": 41,
+      "columns": [
+        "name",
+        "capacity_mw",
+        "output_million_kwh_year",
+        "construction_start",
+        "operation_start",
+        "river",
+        "location",
+        "lat",
+        "lon"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_thủy_điện_tại_Việt_Nam",
+      "updated": "2026-12",
+      "size": 15676,
+      "files": {
+        "csv": {
+          "name": "vi-nha-may-thuy-dien-lon_VI.csv",
+          "size": 5406
+        },
+        "xlsx": {
+          "name": "vi-nha-may-thuy-dien-lon_VI.xlsx",
+          "size": 10373
         }
       }
     },

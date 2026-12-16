@@ -1,0 +1,522 @@
+{
+  "id": "vi-nha-may-thuy-dien-lon",
+  "name": "Danh sách nhà máy thủy điện lớn tại Việt Nam",
+  "title": "Danh sách nhà máy thủy điện lớn tại Việt Nam",
+  "description": "Các nhà máy thủy điện lớn tại Việt Nam: công suất (MW), sản lượng điện hằng năm, năm khởi công và hoạt động, sông, vị trí hành chính (theo đơn vị hành chính sau sắp xếp 2025) và tọa độ.",
+  "category": "environment",
+  "source": "https://vi.wikipedia.org/wiki/Danh_sách_thủy_điện_tại_Việt_Nam",
+  "source_url": "https://vi.wikipedia.org/wiki/Danh_sách_thủy_điện_tại_Việt_Nam",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "capacity_mw",
+      "label": "Capacity Mw",
+      "type": "number"
+    },
+    {
+      "key": "output_million_kwh_year",
+      "label": "Output Million Kwh Year",
+      "type": "number"
+    },
+    {
+      "key": "construction_start",
+      "label": "Construction Start",
+      "type": "string"
+    },
+    {
+      "key": "operation_start",
+      "label": "Operation Start",
+      "type": "string"
+    },
+    {
+      "key": "river",
+      "label": "River",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "lat",
+      "label": "Lat",
+      "type": "number"
+    },
+    {
+      "key": "lon",
+      "label": "Lon",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Hòa Bình",
+      "capacity_mw": 1920,
+      "output_million_kwh_year": 8160,
+      "construction_start": "11/1979",
+      "operation_start": "12/1994",
+      "river": "Sông Đà",
+      "location": "Phường Hòa Bình, tỉnh Phú Thọ",
+      "lat": 20.808208,
+      "lon": 105.323278
+    },
+    {
+      "name": "Sơn La",
+      "capacity_mw": 2400,
+      "output_million_kwh_year": 9429,
+      "construction_start": "12/2005",
+      "operation_start": "12/2012",
+      "river": "Sông Đà",
+      "location": "Xã Mường La, tỉnh Sơn La",
+      "lat": 21.496389,
+      "lon": 103.995
+    },
+    {
+      "name": "Lai Châu",
+      "capacity_mw": 1200,
+      "output_million_kwh_year": 4670,
+      "construction_start": "1/2011",
+      "operation_start": "12/2016",
+      "river": "Sông Đà",
+      "location": "Xã Nậm Hàng, tỉnh Lai Châu",
+      "lat": 22.137922,
+      "lon": 102.98385
+    },
+    {
+      "name": "Pắc Ma",
+      "capacity_mw": 140,
+      "output_million_kwh_year": 530,
+      "construction_start": "2016",
+      "operation_start": "2019",
+      "river": "Sông Đà",
+      "location": "Xã Mù Cả, Mường Tè và Thu Lũm, tỉnh Lai Châu",
+      "lat": 22.566145,
+      "lon": 102.517806
+    },
+    {
+      "name": "Thác Bà",
+      "capacity_mw": 120,
+      "output_million_kwh_year": 400,
+      "construction_start": "1964",
+      "operation_start": "1971",
+      "river": "Sông Chảy",
+      "location": "Xã Thác Bà, tỉnh Lào Cai",
+      "lat": 21.747064,
+      "lon": 105.023258
+    },
+    {
+      "name": "Tuyên Quang",
+      "capacity_mw": 342,
+      "output_million_kwh_year": 1295,
+      "construction_start": "2002",
+      "operation_start": "2008",
+      "river": "Sông Gâm",
+      "location": "Xã Nà Hang, tỉnh Tuyên Quang",
+      "lat": 22.360036,
+      "lon": 105.398469
+    },
+    {
+      "name": "Nho Quế 3",
+      "capacity_mw": 110,
+      "output_million_kwh_year": 507,
+      "construction_start": "2007",
+      "operation_start": "6/2012",
+      "river": "Nho Quế",
+      "location": "Xã Khâu Vai và Sơn Vĩ, tỉnh Tuyên Quang",
+      "lat": 23.143267,
+      "lon": 105.515419
+    },
+    {
+      "name": "Nậm Chiến 1",
+      "capacity_mw": 200,
+      "output_million_kwh_year": 791,
+      "construction_start": "2007",
+      "operation_start": "2013",
+      "river": "Nậm Chiến",
+      "location": "Xã Ngọc Chiến, tỉnh Sơn La",
+      "lat": 21.593544,
+      "lon": 104.144442
+    },
+    {
+      "name": "Bản Chát",
+      "capacity_mw": 220,
+      "output_million_kwh_year": 770,
+      "construction_start": "2006",
+      "operation_start": "2013",
+      "river": "Nậm Mu",
+      "location": "Xã Mường Kim, tỉnh Lai Châu",
+      "lat": 21.861172,
+      "lon": 103.828589
+    },
+    {
+      "name": "Huội Quảng",
+      "capacity_mw": 520,
+      "output_million_kwh_year": 1904,
+      "construction_start": "1/2006",
+      "operation_start": "5/2016",
+      "river": "Nậm Mu",
+      "location": "Xã Khoen On, tỉnh Lai Châu và xã Chiềng Lao, tỉnh Sơn La",
+      "lat": 21.696464,
+      "lon": 103.877603
+    },
+    {
+      "name": "Hủa Na",
+      "capacity_mw": 180,
+      "output_million_kwh_year": 717,
+      "construction_start": "2010",
+      "operation_start": "2013",
+      "river": "Sông Chu",
+      "location": "Xã Thông Thụ, tỉnh Nghệ An",
+      "lat": 19.838131,
+      "lon": 105.084581
+    },
+    {
+      "name": "Bản Vẽ",
+      "capacity_mw": 320,
+      "output_million_kwh_year": 1084,
+      "construction_start": "2004",
+      "operation_start": "2010",
+      "river": "Sông Lam",
+      "location": "Xã Yên Na, tỉnh Nghệ An",
+      "lat": 19.340428,
+      "lon": 104.487347
+    },
+    {
+      "name": "Khe Bố",
+      "capacity_mw": 100,
+      "output_million_kwh_year": 4428,
+      "construction_start": "2007",
+      "operation_start": "2013",
+      "river": "Sông Lam",
+      "location": "Xã Tam Quang, tỉnh Nghệ An",
+      "lat": 19.191111,
+      "lon": 104.658611
+    },
+    {
+      "name": "Trung Sơn",
+      "capacity_mw": 260,
+      "output_million_kwh_year": 1018,
+      "construction_start": "2012",
+      "operation_start": "2016",
+      "river": "Sông Mã",
+      "location": "Xã Trung Sơn, tỉnh Thanh Hóa",
+      "lat": 20.610103,
+      "lon": 104.837458
+    },
+    {
+      "name": "Hồi Xuân",
+      "capacity_mw": 102,
+      "output_million_kwh_year": 432,
+      "construction_start": "3/2010",
+      "operation_start": "2020",
+      "river": "Sông Mã",
+      "location": "Xã Hồi Xuân và Thanh Quân, tỉnh Thanh Hóa",
+      "lat": 20.446374,
+      "lon": 105.051508
+    },
+    {
+      "name": "A Lưới",
+      "capacity_mw": 170,
+      "output_million_kwh_year": 690,
+      "construction_start": "2007",
+      "operation_start": "2012",
+      "river": "A Sáp",
+      "location": "Xã A Lưới 5, thành phố Huế",
+      "lat": 16.230079,
+      "lon": 107.270151
+    },
+    {
+      "name": "A Vương",
+      "capacity_mw": 210,
+      "output_million_kwh_year": 815,
+      "construction_start": "8/2003",
+      "operation_start": "12/2008",
+      "river": "A Vương",
+      "location": "Xã Bến Hiên, thành phố Đà Nẵng",
+      "lat": 15.799811,
+      "lon": 107.617092
+    },
+    {
+      "name": "Sông Bung 2",
+      "capacity_mw": 100,
+      "output_million_kwh_year": 420,
+      "construction_start": "2012",
+      "operation_start": "2017",
+      "river": "Sông Bung",
+      "location": "Xã Nam Giang và La Dêê, thành phố Đà Nẵng",
+      "lat": 15.700021,
+      "lon": 107.486534
+    },
+    {
+      "name": "Sông Bung 4",
+      "capacity_mw": 156,
+      "output_million_kwh_year": 586,
+      "construction_start": "6/2010",
+      "operation_start": "2015",
+      "river": "Sông Bung",
+      "location": "Xã Nam Giang và Bến Giằng, thành phố Đà Nẵng",
+      "lat": 15.725833,
+      "lon": 107.651175
+    },
+    {
+      "name": "Đăk Mi 4",
+      "capacity_mw": 190,
+      "output_million_kwh_year": 752,
+      "construction_start": "2007",
+      "operation_start": "2012",
+      "river": "Đăk Mi",
+      "location": "Xã Phước Hiệp, thành phố Đà Nẵng",
+      "lat": 15.458986,
+      "lon": 107.912358
+    },
+    {
+      "name": "Sông Tranh 2",
+      "capacity_mw": 190,
+      "output_million_kwh_year": 680,
+      "construction_start": "2006",
+      "operation_start": "2010",
+      "river": "Thu Bồn",
+      "location": "Xã Trà Tân, thành phố Đà Nẵng",
+      "lat": 15.331214,
+      "lon": 108.147781
+    },
+    {
+      "name": "An Khê - Kanak",
+      "capacity_mw": 173,
+      "output_million_kwh_year": 700,
+      "construction_start": "11/2005",
+      "operation_start": "2009",
+      "river": "Sông Ba",
+      "location": "Tỉnh Gia Lai",
+      "lat": 14.014833,
+      "lon": 108.679575
+    },
+    {
+      "name": "Sông Ba Hạ",
+      "capacity_mw": 220,
+      "output_million_kwh_year": 835,
+      "construction_start": "4/2004",
+      "operation_start": "11/2009",
+      "river": "Sông Ba",
+      "location": "Xã Đức Bình và Suối Trai, tỉnh Đắk Lắk",
+      "lat": 13.022625,
+      "lon": 108.903872
+    },
+    {
+      "name": "Plei Krông",
+      "capacity_mw": 100,
+      "output_million_kwh_year": 417,
+      "construction_start": "11/2003",
+      "operation_start": "5/2009",
+      "river": "Pô Kô",
+      "location": "Xã Sa Bình và Ngọk Bay, tỉnh Quảng Ngãi",
+      "lat": 14.408347,
+      "lon": 107.863044
+    },
+    {
+      "name": "Ialy",
+      "capacity_mw": 720,
+      "output_million_kwh_year": 3680,
+      "construction_start": "1993",
+      "operation_start": "2002",
+      "river": "Sê San",
+      "location": "Xã Ia Ly, tỉnh Gia Lai và xã Ya Ly, tỉnh Quảng Ngãi",
+      "lat": 14.227369,
+      "lon": 107.829361
+    },
+    {
+      "name": "Sê San 3",
+      "capacity_mw": 260,
+      "output_million_kwh_year": 221,
+      "construction_start": "2002",
+      "operation_start": "2006",
+      "river": "Sê San",
+      "location": "huyện Chư Păh tỉnh Gia Lai",
+      "lat": 14.215164,
+      "lon": 107.722164
+    },
+    {
+      "name": "Sê San 3A",
+      "capacity_mw": 108,
+      "output_million_kwh_year": 479,
+      "construction_start": "4/2003",
+      "operation_start": "6/2007",
+      "river": "Sê San",
+      "location": "Xã Mô Rai, tỉnh Quảng Ngãi và xã Ia Krái, tỉnh Gia Lai",
+      "lat": 14.106311,
+      "lon": 107.657672
+    },
+    {
+      "name": "Sê San 4",
+      "capacity_mw": 360,
+      "output_million_kwh_year": 1042,
+      "construction_start": "2004",
+      "operation_start": "2009",
+      "river": "Sê San",
+      "location": "Xã Mô Rai, tỉnh Quảng Ngãi và xã Ia O, tỉnh Gia Lai",
+      "lat": 13.967831,
+      "lon": 107.495328
+    },
+    {
+      "name": "Buôn Kuốp",
+      "capacity_mw": 280,
+      "output_million_kwh_year": 1105,
+      "construction_start": "2003",
+      "operation_start": "2011",
+      "river": "Srêpốk",
+      "location": "Xã Nam Đà, tỉnh Lâm Đồng và xã Ea Na, tỉnh Đắk Lắk",
+      "lat": 12.530467,
+      "lon": 107.924325
+    },
+    {
+      "name": "Srêpốk 3",
+      "capacity_mw": 220,
+      "output_million_kwh_year": 1060,
+      "construction_start": "2005",
+      "operation_start": "2009",
+      "river": "Srêpốk",
+      "location": "Xã Ea Nuôl và Ea Wer, tỉnh Đắk Lắk và xã Đắk Wil, tỉnh Lâm Đồng",
+      "lat": 12.752433,
+      "lon": 107.876758
+    },
+    {
+      "name": "Thượng Kon Tum",
+      "capacity_mw": 220,
+      "output_million_kwh_year": 1094,
+      "construction_start": "9/2009",
+      "operation_start": "3/2020",
+      "river": "Đăk Snghé",
+      "location": "Xã Đăk Kôi và Măng Đen, tỉnh Quảng Ngãi",
+      "lat": 14.694139,
+      "lon": 108.229889
+    },
+    {
+      "name": "Đăk Đrinh",
+      "capacity_mw": 125,
+      "output_million_kwh_year": 520,
+      "construction_start": "2/2008",
+      "operation_start": "2014",
+      "river": "Đăk Đrinh",
+      "location": "Xã Sơn Tây và Sơn Tây Thượng, tỉnh Quảng Ngãi",
+      "lat": 14.978447,
+      "lon": 108.301314
+    },
+    {
+      "name": "Thác Mơ (*)",
+      "capacity_mw": 225,
+      "output_million_kwh_year": 662,
+      "construction_start": "1991",
+      "operation_start": "2017",
+      "river": "Sông Bé",
+      "location": "Xã Phú Nghĩa, thành phố Đồng Nai",
+      "lat": 11.857767,
+      "lon": 107.019253
+    },
+    {
+      "name": "Đa Nhim",
+      "capacity_mw": 160,
+      "output_million_kwh_year": 1000,
+      "construction_start": "1962",
+      "operation_start": "1964",
+      "river": "Đa Nhim",
+      "location": "Xã D'Ran, tỉnh Lâm Đồng và xã Lâm Sơn, tỉnh Khánh Hòa",
+      "lat": 11.852897,
+      "lon": 108.605836
+    },
+    {
+      "name": "Đại Ninh",
+      "capacity_mw": 300,
+      "output_million_kwh_year": 1178,
+      "construction_start": "2003",
+      "operation_start": "2008",
+      "river": "Đa Nhim",
+      "location": "Xã Ninh Gia và Phan Sơn, tỉnh Lâm Đồng",
+      "lat": 11.649864,
+      "lon": 108.320239
+    },
+    {
+      "name": "Đồng Nai 3",
+      "capacity_mw": 180,
+      "output_million_kwh_year": 607,
+      "construction_start": "2004",
+      "operation_start": "2011",
+      "river": "Đồng Nai",
+      "location": "Xã Quảng Khê và Bảo Lâm 4, tỉnh Lâm Đồng",
+      "lat": 11.872225,
+      "lon": 107.888656
+    },
+    {
+      "name": "Đồng Nai 4",
+      "capacity_mw": 340,
+      "output_million_kwh_year": 1100,
+      "construction_start": "2004",
+      "operation_start": "2012",
+      "river": "Đồng Nai",
+      "location": "Xã Quảng Khê và Bảo Lâm 5, tỉnh Lâm Đồng",
+      "lat": 11.885128,
+      "lon": 107.728639
+    },
+    {
+      "name": "Đồng Nai 5",
+      "capacity_mw": 150,
+      "output_million_kwh_year": 616,
+      "construction_start": "2012",
+      "operation_start": "2015",
+      "river": "Đồng Nai",
+      "location": "Xã Quảng Tín và Bảo Lâm 5, tỉnh Lâm Đồng",
+      "lat": 11.792692,
+      "lon": 107.553364
+    },
+    {
+      "name": "Trị An",
+      "capacity_mw": 400,
+      "output_million_kwh_year": 1700,
+      "construction_start": "1984",
+      "operation_start": "1991",
+      "river": "Đồng Nai",
+      "location": "Phường Trị An, thành phố Đồng Nai",
+      "lat": 11.104786,
+      "lon": 106.984822
+    },
+    {
+      "name": "Hàm Thuận - Đa Mi",
+      "capacity_mw": 475,
+      "output_million_kwh_year": 1555,
+      "construction_start": "1997",
+      "operation_start": "2001",
+      "river": "La Ngà",
+      "location": "Xã Đồng Kho và La Dạ, tỉnh Lâm Đồng",
+      "lat": 11.335956,
+      "lon": 107.934956
+    },
+    {
+      "name": "Đăk R’Tih",
+      "capacity_mw": 144,
+      "output_million_kwh_year": 637,
+      "construction_start": "2007",
+      "operation_start": "2011",
+      "river": "Đăk R’tih",
+      "location": "Phường Nam Gia Nghĩa và xã Nhân Cơ, tỉnh Lâm Đồng",
+      "lat": 11.96642,
+      "lon": 107.657365
+    }
+  ],
+  "meta": {
+    "title": "Danh sách nhà máy thủy điện lớn tại Việt Nam - Free Download",
+    "description": "Các nhà máy thủy điện lớn tại Việt Nam: công suất (MW), sản lượng điện hằng năm, năm khởi công và hoạt động, sông, vị trí hành chính (theo đơn vị hành chính sau sắp xếp 2025) và tọa độ. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách nhà máy thủy điện lớn tại Việt Nam | ListBase",
+    "seo_description": "Download Danh sách nhà máy thủy điện lớn tại Việt Nam — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Danh_sách_thủy_điện_tại_Việt_Nam"
+    ]
+  }
+}
