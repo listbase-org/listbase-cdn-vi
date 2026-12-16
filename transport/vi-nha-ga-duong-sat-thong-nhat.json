@@ -1,0 +1,1276 @@
+{
+  "id": "vi-nha-ga-duong-sat-thong-nhat",
+  "name": "Danh sách nhà ga tuyến đường sắt Thống Nhất (Bắc – Nam)",
+  "title": "Danh sách nhà ga tuyến đường sắt Thống Nhất (Bắc – Nam)",
+  "description": "175 nhà ga trên tuyến đường sắt Thống Nhất từ Hà Nội đến Sài Gòn: lý trình (km), đoạn tuyến, địa chỉ (theo đơn vị hành chính hiện hành sau sắp xếp 2025) và ghi chú.",
+  "category": "transport",
+  "source": "https://vi.wikipedia.org/wiki/Danh_sách_nhà_ga_thuộc_tuyến_đường_sắt_Thống_Nhất",
+  "source_url": "https://vi.wikipedia.org/wiki/Danh_sách_nhà_ga_thuộc_tuyến_đường_sắt_Thống_Nhất",
+  "updated": "2026-12",
+  "record_count": 175,
+  "columns": [
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "km",
+      "label": "Km",
+      "type": "number"
+    },
+    {
+      "key": "section",
+      "label": "Section",
+      "type": "string"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "station": "Hà Nội",
+      "km": 0,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Ga A: Số 120, đường Lê Duẩn, phường Văn Miếu – Quốc Tử Giám, thành phố Hà Nội Ga B: Số 1, phố Trần Quý Cáp, phường Văn Miếu – Quốc Tử Giám, Hà Nội",
+      "note": "Bắt đầu tuyến đường sắt Bắc – Nam và là điểm đầu của các tuyến đường sắt đi các tỉnh thành phía Bắc. Tên cũ là Ga Hàng Cỏ."
+    },
+    {
+      "station": "Giáp Bát",
+      "km": 5.18,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Số 366, đường Giải Phóng, phường Định Công, Hà Nội",
+      "note": "Ga hàng hóa trọng điểm phía Bắc."
+    },
+    {
+      "station": "Văn Điển",
+      "km": 8.93,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "xã Đại Thanh, Hà Nội",
+      "note": "Ga hàng hóa. Bắt đầu tuyến đường sắt Bắc Hồng – Văn Điển."
+    },
+    {
+      "station": "Thường Tín",
+      "km": 17.4,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "xã Thường Tín, Hà Nội",
+      "note": ""
+    },
+    {
+      "station": "Chợ Tía",
+      "km": 25.5,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "xã Phú Xuyên, Hà Nội",
+      "note": ""
+    },
+    {
+      "station": "Phú Xuyên",
+      "km": 33.34,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Xã Phú Xuyên, Hà Nội",
+      "note": "Có kế hoạch di dời đón khách sang ga này trong tương lai"
+    },
+    {
+      "station": "Đồng Văn",
+      "km": 44.67,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Phường Đồng Văn, tỉnh Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Phủ Lý",
+      "km": 55.86,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Phường Phủ Lý, Ninh Bình",
+      "note": "Bắt đầu tuyến đường sắt Phủ Lý - Thịnh Châu"
+    },
+    {
+      "station": "Bình Lục",
+      "km": 66.54,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Xã Bình Mỹ, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Cầu Họ",
+      "km": 72.91,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Phường Mỹ Lộc, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Đặng Xá",
+      "km": 81,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Phường Mỹ Lộc, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Nam Định",
+      "km": 86.76,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Số 1, đường Trần Đăng Ninh, phường Nam Định, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Trình Xuyên",
+      "km": 93.315,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Phường Trường Thi, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Núi Gôi",
+      "km": 100.8,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Xã Vụ Bản, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Cát Đằng",
+      "km": 107.62,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Xã Vạn Thắng, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Ninh Bình",
+      "km": 115.775,
+      "section": "Từ Hà Nội đến Ninh Bình",
+      "address": "Đường Ngô Gia Tự, phường Hoa Lư, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Cầu Yên",
+      "km": 120.35,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Phường Nam Hoa Lư, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Ghềnh",
+      "km": 125.04,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Phường Yên Thắng, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Đồng Giao",
+      "km": 133.74,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "phường Trung Sơn, Ninh Bình",
+      "note": ""
+    },
+    {
+      "station": "Bỉm Sơn",
+      "km": 141.5,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Đường Bà Triệu, phường Quang Trung, tỉnh Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Đò Lèn",
+      "km": 152.3,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Hà Trung, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Nghĩa Trang",
+      "km": 161,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Quốc lộ 1, xã Hoằng Phú, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Thanh Hóa",
+      "km": 175.23,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Số 08/19, đường Dương Đình Nghệ, phường Hạc Thành, Thanh Hóa",
+      "note": "Tác nghiệp thay ban máy."
+    },
+    {
+      "station": "Yên Thái",
+      "km": 187.47,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Trung Chính, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Minh Khôi",
+      "km": 196.9,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Nông Cống, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Thị Long",
+      "km": 207,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Tượng Lĩnh, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Văn Trai",
+      "km": 219,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "phường Tĩnh Gia, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Khoa Trường",
+      "km": 228.95,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Phường Trúc Lâm, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Trường Lâm",
+      "km": 237.79,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Trường Lâm, Thanh Hóa",
+      "note": ""
+    },
+    {
+      "station": "Hoàng Mai",
+      "km": 245.44,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "phường Hoàng Mai, tỉnh Nghệ An",
+      "note": ""
+    },
+    {
+      "station": "Cầu Giát",
+      "km": 260.96,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Quỳnh Sơn, Nghệ An",
+      "note": "Bắt đầu tuyến đường sắt Cầu Giát – Nghĩa Đàn (nay đã dừng hoạt động)."
+    },
+    {
+      "station": "Yên Lý",
+      "km": 271.6,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Hùng Châu, Nghệ An",
+      "note": ""
+    },
+    {
+      "station": "Chợ Sy",
+      "km": 279,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Đức Châu, Nghệ An",
+      "note": ""
+    },
+    {
+      "station": "Mỹ Lý",
+      "km": 291.61,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã An Châu, Nghệ An",
+      "note": ""
+    },
+    {
+      "station": "Nghi Long",
+      "km": 303.3,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Trung Lộc, Nghệ An",
+      "note": "Đang xây dựng (sắp hoàn thành)."
+    },
+    {
+      "station": "Quán Hành",
+      "km": 308.21,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Xã Nghi Lộc, Nghệ An",
+      "note": ""
+    },
+    {
+      "station": "Vinh",
+      "km": 319.02,
+      "section": "Từ Ninh Bình đến Vinh",
+      "address": "Số 1, đường Lê Ninh, phường Vinh Hưng, Nghệ An",
+      "note": "Có tác nghiệp thay ban máy và có thể thay đầu máy đối với tàu hàng."
+    },
+    {
+      "station": "Yên Xuân",
+      "km": 329.95,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Hưng Nguyên Nam, Nghệ An",
+      "note": ""
+    },
+    {
+      "station": "Yên Trung",
+      "km": 340.13,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "xã Đức Thọ, tỉnh Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "Đức Lạc",
+      "km": 344.75,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Đức Thọ, Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "Yên Duệ",
+      "km": 351.496,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Thượng Đức, Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "Hòa Duyệt",
+      "km": 358,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Liên Hòa, xã Thượng Đức, Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "Thanh Luyện",
+      "km": 369.62,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Hà Linh, Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "Chu Lễ",
+      "km": 380.62,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Thôn 1, xã Hương Phố, Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "Hương Phố",
+      "km": 386.18,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Hương Khê, Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "Phúc Trạch",
+      "km": 396.18,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Phúc Trạch, Hà Tĩnh",
+      "note": ""
+    },
+    {
+      "station": "La Khê",
+      "km": 404.35,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Tuyên Sơn, tỉnh Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Tân Ấp",
+      "km": 408.67,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Tuyên Sơn, Quảng Trị",
+      "note": "Từng có tuyến đường sắt Tân Ấp – Xóm Cục."
+    },
+    {
+      "station": "Đồng Chuối",
+      "km": 414.93,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Tuyên Sơn, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Kim Lũ",
+      "km": 425.95,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Đồng Lê, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Đồng Lê",
+      "km": 436.33,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Đồng Lê, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Ngọc Lâm",
+      "km": 449.57,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Tuyên Phú, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Lạc Sơn",
+      "km": 458.55,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Lạc Sơn, xã Tuyên Hóa, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Lệ Sơn",
+      "km": 467.101,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Tuyên Hóa, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Minh Lệ",
+      "km": 481.81,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Nam Gianh, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Ngân Sơn",
+      "km": 488.82,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Thôn Phú Kinh, xã Bắc Trạch, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Phong Nha",
+      "km": 498.7,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Thôn Dinh Lễ, xã Bố Trạch, Quảng Trị",
+      "note": "Đổi tên từ tháng 11/2026, trước đây là ga Thọ Lộc"
+    },
+    {
+      "station": "Hoàn Lão",
+      "km": 507.6,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Xã Hoàn Lão, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Phúc Tự",
+      "km": 510.7,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Thôn Phúc Tự Đông, xã Hoàn Lão, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Đồng Hới",
+      "km": 521.8,
+      "section": "Từ Vinh đến Đồng Hới",
+      "address": "Tiểu khu 4, phường Đồng Hới, Quảng Trị",
+      "note": "Có tác nghiệp thay ban máy và có thể thay đầu máy đối với tàu hàng."
+    },
+    {
+      "station": "Lệ Kỳ",
+      "km": 529.04,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Xã Quảng Ninh, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Long Đại",
+      "km": 539.15,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Xã Trường Ninh, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Mỹ Đức",
+      "km": 550.89,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Thôn Mỹ Đức, xã Lệ Ninh, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Phú Hòa",
+      "km": 558.466,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Xã Trường Phú, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Mỹ Trạch",
+      "km": 565.07,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Thôn Mỹ Trạch, xã Tân Mỹ, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Thượng Lâm",
+      "km": 572.16,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Xã Tân Mỹ, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Sa Lung",
+      "km": 587.68,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "xã Vĩnh Linh, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Tiên An",
+      "km": 598.87,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Thôn Tiên An, xã Vĩnh Thủy, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Hà Thanh",
+      "km": 609.64,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Xã Gio Linh, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Đông Hà",
+      "km": 622.181,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Số 2, đường Lê Thánh Tôn, phường Nam Đông Hà, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Quảng Trị",
+      "km": 633.9,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Phường Quảng Trị, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Diên Sanh",
+      "km": 642.66,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Xã Diên Sanh, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Mỹ Chánh",
+      "km": 651.67,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Thôn Mỹ Chánh, xã Nam Hải Lăng, Quảng Trị",
+      "note": ""
+    },
+    {
+      "station": "Phò Trạch",
+      "km": 659.76,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Phường Phong Điền, thành phố Huế",
+      "note": ""
+    },
+    {
+      "station": "Hiền Sỹ",
+      "km": 669.76,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Phường Phong Thái, Huế",
+      "note": ""
+    },
+    {
+      "station": "Văn Xá",
+      "km": 678.14,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Phường Hương Trà, Huế",
+      "note": ""
+    },
+    {
+      "station": "Huế",
+      "km": 688.32,
+      "section": "Từ Đồng Hới đến Huế",
+      "address": "Số 2, đường Bùi Thị Xuân, phường Thuận Hóa, Huế",
+      "note": "Tác nghiệp thay ban máy. Nhà ga được người Pháp xây dựng năm 1908, chuyên phục vụ các đoàn tàu di sản đi Đà Nẵng và Phong Nha. Trước đây có tên gọi là ga Trường Súng"
+    },
+    {
+      "station": "Hương Thủy",
+      "km": 698.7,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Khối 1, phường Phú Bài, Huế",
+      "note": ""
+    },
+    {
+      "station": "Truồi",
+      "km": 715.28,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Thôn Đông An, xã Lộc An, Huế",
+      "note": ""
+    },
+    {
+      "station": "Cầu Hai",
+      "km": 729.4,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Xã Phú Lộc, Huế",
+      "note": ""
+    },
+    {
+      "station": "Thừa Lưu",
+      "km": 741.62,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Xã Chân Mây – Lăng Cô, Huế",
+      "note": ""
+    },
+    {
+      "station": "Lăng Cô",
+      "km": 755.41,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Xã Chân Mây – Lăng Cô, Huế",
+      "note": "Tác nghiệp ghép máy đẩy tàu hàng số lẻ và cắt máy đẩy tàu số chẵn."
+    },
+    {
+      "station": "Hải Vân Bắc",
+      "km": 760.68,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Xã Chân Mây – Lăng Cô, Huế",
+      "note": ""
+    },
+    {
+      "station": "Hải Vân",
+      "km": 766.79,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Đèo Hải Vân, Xã Chân Mây – Lăng Cô, Huế",
+      "note": "Nằm trên đỉnh đèo Hải Vân."
+    },
+    {
+      "station": "Hải Vân Nam",
+      "km": 771.55,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Số 370, đường Nguyễn Văn Cừ, phường Hải Vân, thành phố Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Kim Liên",
+      "km": 776.88,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "236/8, đường Nguyễn Văn Cừ, phường Hải Vân, Đà Nẵng",
+      "note": "Tác nghiệp nhận và gửi hàng hóa. Tác nghiệp ghép máy đẩy tàu hàng số chẵn và cắt máy đẩy tàu số lẻ."
+    },
+    {
+      "station": "Đà Nẵng",
+      "km": 791.4,
+      "section": "Từ Huế đến Đà Nẵng",
+      "address": "Số 791, đường Hải Phòng, phường Thanh Khê, Đà Nẵng",
+      "note": "Tác nghiệp thay ban máy và đầu máy. Từng có tuyến đường sắt Đà Nẵng – Hội An, chuẩn bị được di dời"
+    },
+    {
+      "station": "Thanh Khê",
+      "km": 792.7,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Số 783, đường Trần Cao Vân, phường Thanh Khê, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Lệ Trạch",
+      "km": 804.11,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Phường Hòa Xuân, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Nông Sơn",
+      "km": 813.63,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "La Hòa, xã Điện Bàn Tây, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Trà Kiệu",
+      "km": 824.77,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "xã Duy Xuyên, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Phú Cang",
+      "km": 841.74,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Thôn Quý Phước, xã Thăng Bình, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Tam Thành",
+      "km": 854.95,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Xã Tây Hồ, Đà Nẵng",
+      "note": "Chính thức đi vào hoạt động từ tháng 1/2026, thay thế cho ga An Mỹ."
+    },
+    {
+      "station": "An Mỹ",
+      "km": 857.1,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Xã Tây Hồ, Đà Nẵng",
+      "note": "Dừng hoạt động vĩnh viễn sau hơn 40 năm"
+    },
+    {
+      "station": "Tam Kỳ",
+      "km": 864.67,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Số 002, đường Nguyễn Hoàng, phường Tam Kỳ, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Diêm Phổ",
+      "km": 879.45,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Xã Tam Anh, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Núi Thành",
+      "km": 890.42,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "xã Núi Thành, Đà Nẵng",
+      "note": ""
+    },
+    {
+      "station": "Trì Bình",
+      "km": 901.05,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Xã Bình Sơn, tỉnh Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Bình Sơn",
+      "km": 909.05,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Thôn Long Vinh, xã Bình Sơn, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Đại Lộc",
+      "km": 919.52,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Xã Thọ Phong, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Quảng Ngãi",
+      "km": 927.93,
+      "section": "Từ Đà Nẵng đến Quảng Ngãi",
+      "address": "Số 01, đường Nguyễn Chánh, phường Nghĩa Lộ, Quảng Ngãi",
+      "note": "Tác nghiệp thay ban máy."
+    },
+    {
+      "station": "Hòa Vinh Tây",
+      "km": 940.42,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Xã Đình Cương, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Mộ Đức",
+      "km": 948.9,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Xã Mộ Đức, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Thạch Trụ",
+      "km": 958.7,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Hiệp An, xã Nguyễn Nghiêm, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Đức Phổ",
+      "km": 967.68,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Phường Đức Phổ, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Thủy Thạch",
+      "km": 977.1,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Nga Mân, xã Khánh Cường, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Sa Huỳnh",
+      "km": 990.82,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "La Vân, phường Sa Huỳnh, Quảng Ngãi",
+      "note": ""
+    },
+    {
+      "station": "Tam Quan",
+      "km": 1004.27,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Số 321, Quốc lộ 1, phường Tam Quan, tỉnh Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Bồng Sơn",
+      "km": 1017.1,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Quốc lộ 1, khu phố 1, phường Bồng Sơn, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Vạn Phú",
+      "km": 1032.75,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Thôn Vạn Phú, xã Phù Mỹ Bắc, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Phù Mỹ",
+      "km": 1049.36,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Thôn An Lạc Đông, xã Phù Mỹ, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Khánh Phước",
+      "km": 1060.29,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Quốc lộ 1, xã Hòa Hội, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Phù Cát",
+      "km": 1070.86,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Đường Phan Bội Châu, xã Phù Cát, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Bình Định",
+      "km": 1084.61,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Đường Quang Trung, phường Bình Định, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Diêu Trì",
+      "km": 1095.54,
+      "section": "Từ Quảng Ngãi đến Diêu Trì",
+      "address": "Số 108, đường Nguyễn Văn Trỗi, xã Tuy Phước, Gia Lai",
+      "note": "Có tác nghiệp thay ban máy và có thể thay đầu máy đối với tàu hàng. Bắt đầu tuyến đường sắt Diêu Trì – Quy Nhơn."
+    },
+    {
+      "station": "Tân Vinh",
+      "km": 1110.8,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Tân Vinh, xã Canh Vinh, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Vân Canh",
+      "km": 1123.39,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Thịnh Văn 2, xã Vân Canh, Gia Lai",
+      "note": ""
+    },
+    {
+      "station": "Phước Lãnh",
+      "km": 1139.39,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Lãnh Vân, xã Xuân Lãnh, tỉnh Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "La Hai",
+      "km": 1154.37,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "xã Đồng Xuân, Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "Xuân Sơn Nam",
+      "km": 1162.2,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Xã Đồng Xuân, Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "Chí Thạnh",
+      "km": 1170.391,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Chí Thạnh, xã Tuy An Bắc, Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "Hòa Đa",
+      "km": 1183.9,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Hòa Đa, xã Tuy An Nam, Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "Tuy Hòa",
+      "km": 1197.52,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Số 149, đường Lê Trung Kiên, phường Tuy Hòa, Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "Đông Tác",
+      "km": 1202.05,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Đường 3 tháng 2, phường Phú Yên, Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "Phú Hiệp",
+      "km": 1210.83,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Khu phố Phú Hiệp, phường Hòa Hiệp, Đắk Lắk",
+      "note": "Dự kiến mở tuyến đường sắt Tuy Hòa – Buôn Ma Thuột trong tương lai."
+    },
+    {
+      "station": "Hảo Sơn",
+      "km": 1220.14,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Hảo Sơn, xã Hòa Xuân, Đắk Lắk",
+      "note": ""
+    },
+    {
+      "station": "Đại Lãnh",
+      "km": 1232.2,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Xóm 2, thôn Đông Nam, xã Đại Lãnh, tỉnh Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Tu Bông",
+      "km": 1241.9,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Long Hòa, xã Tu Bông, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Giã",
+      "km": 1254.05,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "xã Vạn Ninh, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Hòa Huỳnh",
+      "km": 1269.5,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Xã Bắc Ninh Hòa, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Ninh Hòa",
+      "km": 1280.56,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Tổ dân phố 3, phường Ninh Hòa, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Phong Thạnh",
+      "km": 1287.3,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Thôn Phong Thạnh, xã Nam Ninh Hòa, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Lương Sơn",
+      "km": 1302.98,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "Phường Bắc Nha Trang, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Nha Trang",
+      "km": 1314.93,
+      "section": "Từ Diêu Trì đến Nha Trang",
+      "address": "17 Thái Nguyên, phường Nha Trang, Khánh Hòa",
+      "note": "Có tác nghiệp thay ban máy và có thể thay đầu máy đối với tàu hàng."
+    },
+    {
+      "station": "Cây Cầy",
+      "km": 1329.05,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Suối Hiệp, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Hòa Tân",
+      "km": 1340.54,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Suối Dầu, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Suối Cát",
+      "km": 1351.35,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Cam Hiệp, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Ngã Ba",
+      "km": 1363.78,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Phường Ba Ngòi, Khánh Hòa",
+      "note": "Từng có tuyến đường sắt Ngã Ba - Ba Ngòi nối với cảng Ba Ngòi (nay không còn sử dụng)."
+    },
+    {
+      "station": "Cam Thịnh Đông",
+      "km": 1371.842,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Nam Cam Ranh, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Kà Rôm",
+      "km": 1381.93,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Công Hải, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Phước Nhơn",
+      "km": 1398.06,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Xuân Hải, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Tháp Chàm",
+      "km": 1407.63,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Đường Minh Mạng, phường Đô Vinh, Khánh Hòa",
+      "note": "Từng có tuyến đường sắt Tháp Chàm – Đà Lạt (nay đã dừng hoạt động, có kế hoạch xây dựng lại)."
+    },
+    {
+      "station": "Hòa Trinh",
+      "km": 1419.5,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Ấp Văn Lâm, xã Thuận Nam, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Cà Ná",
+      "km": 1436.31,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Cà Ná, Khánh Hòa",
+      "note": ""
+    },
+    {
+      "station": "Vĩnh Tân",
+      "km": 1446.012,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Vĩnh Hảo, tỉnh Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Vĩnh Hảo",
+      "km": 1454.917,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Vĩnh Hảo, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Sông Lòng Sông",
+      "km": 1465.54,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Tuy Phong, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Phong Phú",
+      "km": 1473.231,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Tuy Phong, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Sông Mao",
+      "km": 1484.49,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Hải Ninh, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Châu Hanh",
+      "km": 1493.69,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Hồng Thái, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Sông Lũy",
+      "km": 1506.1,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Sông Lũy, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Long Thạnh",
+      "km": 1522.615,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Hồng Sơn, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Ma Lâm",
+      "km": 1532.845,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Hàm Thuận, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Hàm Liêm",
+      "km": 1541.55,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Hàm Liêm, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Bình Thuận",
+      "km": 1551.15,
+      "section": "Từ Nha Trang đến Bình Thuận",
+      "address": "Xã Hàm Kiệm, Lâm Đồng",
+      "note": "Bắt đầu tuyến đường sắt Bình Thuận – Phan Thiết. Tác nghiệp thay ban máy và có thể thay đầu máy. Trước đây có tên gọi là Ga Mương Mán."
+    },
+    {
+      "station": "Hàm Cường Tây",
+      "km": 1559.114,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Hàm Kiệm, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Suối Vận",
+      "km": 1567.72,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Hàm Kiệm, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Sông Phan",
+      "km": 1582.86,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Tân Lập, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Sông Dinh",
+      "km": 1595.93,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Suối Kiết, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Suối Kiết",
+      "km": 1603.1,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Suối Kiết, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Gia Huynh",
+      "km": 1613.51,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Suối Kiết, Lâm Đồng",
+      "note": ""
+    },
+    {
+      "station": "Trản Táo",
+      "km": 1619.9,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Xuân Hòa, thành phố Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Gia Ray",
+      "km": 1630.87,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Phường Xuân Lộc, Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Bảo Chánh",
+      "km": 1639.83,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Phường Xuân Lộc, Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Long Khánh",
+      "km": 1649.36,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Số 23, đường Trần Phú, phường Long Khánh, Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Dầu Giây",
+      "km": 1661.32,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Phường Dầu Giây, Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Trung Hòa",
+      "km": 1669.75,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Xã Hưng Thịnh, Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Trảng Bom",
+      "km": 1677.51,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Phường Trảng Bom, Đồng Nai",
+      "note": "Ga tác nghiệp nhận và gửi hàng hóa. Sẽ có tuyến đường sắt Trảng Bom - Vũng Tàu trong tương lai"
+    },
+    {
+      "station": "Hố Nai",
+      "km": 1688.04,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Phường Hố Nai, Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Biên Hòa",
+      "km": 1697.48,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Đường Hưng Đạo Vương, phường Trấn Biên, Đồng Nai",
+      "note": ""
+    },
+    {
+      "station": "Dĩ An",
+      "km": 1706.71,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Đường Nguyễn An Ninh, phường Dĩ An, Thành phố Hồ Chí Minh",
+      "note": "Có đường nhánh nối với Công ty Xe lửa Dĩ An. Là điểm đầu của tuyến đường sắt Sài Gòn – Lộc Ninh (từng tồn tại trước năm 1970, có kế hoạch xây dựng lại)."
+    },
+    {
+      "station": "Sóng Thần",
+      "km": 1710.56,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Đại lộ Độc Lập, phường Dĩ An, Thành phố Hồ Chí Minh",
+      "note": "Ga hàng hóa lớn phía Nam."
+    },
+    {
+      "station": "Bình Triệu",
+      "km": 1718.34,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Kha Vạn Cân, phường Hiệp Bình, Thành phố Hồ Chí Minh",
+      "note": ""
+    },
+    {
+      "station": "Gò Vấp",
+      "km": 1722.13,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Số 1, đường Lê Lai, phường Hạnh Thông, Thành phố Hồ Chí Minh",
+      "note": "Từng là một trong hai điểm đầu của tuyến đường sắt Sài Gòn - Lộc Ninh (cái còn lại là ga Dĩ An)"
+    },
+    {
+      "station": "Sài Gòn",
+      "km": 1726.2,
+      "section": "Từ Bình Thuận đến Sài Gòn",
+      "address": "Số 1 đường Nguyễn Thông, phường Nhiêu Lộc, Thành phố Hồ Chí Minh",
+      "note": "Ga cuối cùng, kết thúc tuyến đường sắt Bắc – Nam, ngày xưa đây là ga Hòa Hưng và ga Sài Gòn gốc nằm ở vị trí công viên 23/9 ngày nay, từ đó tỏa đi các hướng như Đường sắt Sài Gòn - Mỹ Tho và các tỉnh miền trung."
+    }
+  ],
+  "meta": {
+    "title": "Danh sách nhà ga tuyến đường sắt Thống Nhất (Bắc – Nam) - Free Download",
+    "description": "175 nhà ga trên tuyến đường sắt Thống Nhất từ Hà Nội đến Sài Gòn: lý trình (km), đoạn tuyến, địa chỉ (theo đơn vị hành chính hiện hành sau sắp xếp 2025) và ghi chú. Contains 175 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách nhà ga tuyến đường sắt Thống Nhất (Bắc – Nam) | ListBase",
+    "seo_description": "Download Danh sách nhà ga tuyến đường sắt Thống Nhất (Bắc – Nam) — 175 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 175 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Danh_sách_nhà_ga_thuộc_tuyến_đường_sắt_Thống_Nhất"
+    ]
+  }
+}

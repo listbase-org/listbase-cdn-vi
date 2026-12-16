@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-16T02:22:54.074Z",
-  "total_datasets": 679,
-  "total_records": 136960,
+  "generated": "2026-12-16T02:23:33.650Z",
+  "total_datasets": 680,
+  "total_records": 137135,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 31
+      "dataset_count": 32
     },
     {
       "id": "units",
@@ -19903,6 +19903,32 @@
         "xlsx": {
           "name": "vi-nghe-an-san-bay_VI.xlsx",
           "size": 6975
+        }
+      }
+    },
+    {
+      "id": "vi-nha-ga-duong-sat-thong-nhat",
+      "name": "Danh sách nhà ga tuyến đường sắt Thống Nhất (Bắc – Nam)",
+      "category": "transport",
+      "record_count": 175,
+      "columns": [
+        "station",
+        "km",
+        "section",
+        "address",
+        "note"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_nhà_ga_thuộc_tuyến_đường_sắt_Thống_Nhất",
+      "updated": "2026-12",
+      "size": 39727,
+      "files": {
+        "csv": {
+          "name": "vi-nha-ga-duong-sat-thong-nhat_VI.csv",
+          "size": 21517
+        },
+        "xlsx": {
+          "name": "vi-nha-ga-duong-sat-thong-nhat_VI.xlsx",
+          "size": 15830
         }
       }
     },
