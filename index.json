@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-17T02:23:27.698Z",
-  "total_datasets": 681,
-  "total_records": 137156,
+  "generated": "2026-12-17T02:25:22.405Z",
+  "total_datasets": 682,
+  "total_records": 137262,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 66
+      "dataset_count": 67
     },
     {
       "id": "transport",
@@ -19003,6 +19003,33 @@
         "xlsx": {
           "name": "vi-tien-giang-dia-diem-du-lich_VI.xlsx",
           "size": 8255
+        }
+      }
+    },
+    {
+      "id": "vi-toa-nha-cao-nhat-da-nang",
+      "name": "Danh sách tòa nhà cao nhất Đà Nẵng",
+      "category": "tourism",
+      "record_count": 106,
+      "columns": [
+        "rank",
+        "building",
+        "district_pre2025",
+        "height_m",
+        "floors",
+        "completed"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_tòa_nhà_cao_nhất_Đà_Nẵng",
+      "updated": "2026-12",
+      "size": 21619,
+      "files": {
+        "csv": {
+          "name": "vi-toa-nha-cao-nhat-da-nang_VI.csv",
+          "size": 6645
+        },
+        "xlsx": {
+          "name": "vi-toa-nha-cao-nhat-da-nang_VI.xlsx",
+          "size": 11148
         }
       }
     },

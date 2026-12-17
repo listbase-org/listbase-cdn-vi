@@ -1,0 +1,904 @@
+{
+  "id": "vi-toa-nha-cao-nhat-da-nang",
+  "name": "Danh sách tòa nhà cao nhất Đà Nẵng",
+  "title": "Danh sách tòa nhà cao nhất Đà Nẵng",
+  "description": "Danh sách các tòa nhà cao nhất thành phố Đà Nẵng theo chiều cao (m), kèm số tầng, năm hoàn thành và quận/huyện (theo địa giới hành chính trước năm 2025).",
+  "category": "tourism",
+  "source": "https://vi.wikipedia.org/wiki/Danh_sách_tòa_nhà_cao_nhất_Đà_Nẵng",
+  "source_url": "https://vi.wikipedia.org/wiki/Danh_sách_tòa_nhà_cao_nhất_Đà_Nẵng",
+  "updated": "2026-12",
+  "record_count": 106,
+  "columns": [
+    {
+      "key": "rank",
+      "label": "Rank",
+      "type": "number"
+    },
+    {
+      "key": "building",
+      "label": "Building",
+      "type": "string"
+    },
+    {
+      "key": "district_pre2025",
+      "label": "District Pre2025",
+      "type": "string"
+    },
+    {
+      "key": "height_m",
+      "label": "Height M",
+      "type": "number"
+    },
+    {
+      "key": "floors",
+      "label": "Floors",
+      "type": "number"
+    },
+    {
+      "key": "completed",
+      "label": "Completed",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "building": "Times Square CT1",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 190,
+      "floors": 52,
+      "completed": "2021 Trì hoãn"
+    },
+    {
+      "rank": 2,
+      "building": "Times Square CT2",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 190,
+      "floors": 52,
+      "completed": "2021 Trì hoãn"
+    },
+    {
+      "rank": 3,
+      "building": "Ethereal Wyndham Soleil",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 172.8,
+      "floors": 50,
+      "completed": "2019"
+    },
+    {
+      "rank": 4,
+      "building": "Chung cư Mường Thanh Sơn Trà",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 171,
+      "floors": 42,
+      "completed": "2017"
+    },
+    {
+      "rank": 5,
+      "building": "Mường Thanh Luxury Đà Nẵng",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 171,
+      "floors": 42,
+      "completed": "2017"
+    },
+    {
+      "rank": 6,
+      "building": "Trung tâm Hành chính Đà Nẵng",
+      "district_pre2025": "Hải Châu",
+      "height_m": 166.8,
+      "floors": 34,
+      "completed": "2014"
+    },
+    {
+      "rank": 7,
+      "building": "Newtown Diamonds tower (Ruby)",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 165.5,
+      "floors": 36,
+      "completed": "2026"
+    },
+    {
+      "rank": 8,
+      "building": "Newtown Diamonds tower (Diamond)",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 165.5,
+      "floors": 36,
+      "completed": "2026"
+    },
+    {
+      "rank": 9,
+      "building": "Newtown Diamonds tower (Sapphire)",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 165.5,
+      "floors": 36,
+      "completed": "2026"
+    },
+    {
+      "rank": 10,
+      "building": "Meliá Vinpearl Danang Riverfront",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 162,
+      "floors": 36,
+      "completed": "2018"
+    },
+    {
+      "rank": 11,
+      "building": "Novotel Danang Premier Han River",
+      "district_pre2025": "Hải Châu",
+      "height_m": 156,
+      "floors": 37,
+      "completed": "2013"
+    },
+    {
+      "rank": 12,
+      "building": "M Landmark Residences",
+      "district_pre2025": "Hải Châu",
+      "height_m": 150,
+      "floors": 45,
+      "completed": "2021"
+    },
+    {
+      "rank": 13,
+      "building": "The Panoma - Sun Cosmo Residence",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 135,
+      "floors": 34,
+      "completed": "2025"
+    },
+    {
+      "rank": 14,
+      "building": "Nam Ô Discovery A",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 131.7,
+      "floors": 34,
+      "completed": "2025"
+    },
+    {
+      "rank": 15,
+      "building": "Nam Ô Discovery B",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 131.7,
+      "floors": 34,
+      "completed": "2025"
+    },
+    {
+      "rank": 16,
+      "building": "True Friends Park",
+      "district_pre2025": "Hải Châu",
+      "height_m": 131.3,
+      "floors": 37,
+      "completed": "2018"
+    },
+    {
+      "rank": 17,
+      "building": "Masteri Rivera A",
+      "district_pre2025": "Hải Châu",
+      "height_m": 130,
+      "floors": 39,
+      "completed": "2026"
+    },
+    {
+      "rank": 18,
+      "building": "Masteri Rivera B",
+      "district_pre2025": "Hải Châu",
+      "height_m": 130,
+      "floors": 39,
+      "completed": "2026"
+    },
+    {
+      "rank": 19,
+      "building": "The 6Nature",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 128.1,
+      "floors": 38,
+      "completed": "2021"
+    },
+    {
+      "rank": 20,
+      "building": "Golf View Luxury Apartment",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 123.2,
+      "floors": 31,
+      "completed": "2021"
+    },
+    {
+      "rank": 21,
+      "building": "Azura",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 122.5,
+      "floors": 34,
+      "completed": "2012"
+    },
+    {
+      "rank": 22,
+      "building": "Monarchy B",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 119.4,
+      "floors": 33,
+      "completed": "2020"
+    },
+    {
+      "rank": 23,
+      "building": "Bay Capital Danang",
+      "district_pre2025": "Hải Châu",
+      "height_m": 119,
+      "floors": 32,
+      "completed": "2022"
+    },
+    {
+      "rank": 24,
+      "building": "Cocobay Carinae Hotel Cor4",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 118,
+      "floors": 31,
+      "completed": "2019"
+    },
+    {
+      "rank": 25,
+      "building": "Sun Cosmo Panoma B",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 115,
+      "floors": 27,
+      "completed": "2025"
+    },
+    {
+      "rank": 26,
+      "building": "Risemount Apartment",
+      "district_pre2025": "Hải Châu",
+      "height_m": 111.9,
+      "floors": 30,
+      "completed": "2020"
+    },
+    {
+      "rank": 27,
+      "building": "Cocobay Carinae Hotel Cor3",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 110.3,
+      "floors": 29,
+      "completed": "2019"
+    },
+    {
+      "rank": 28,
+      "building": "Hoàng Anh Gia Lai Lake View",
+      "district_pre2025": "Thanh Khê",
+      "height_m": 110,
+      "floors": 32,
+      "completed": "2013"
+    },
+    {
+      "rank": 29,
+      "building": "Four Points by Sheraton Danang",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 110,
+      "floors": 33,
+      "completed": "2018"
+    },
+    {
+      "rank": 30,
+      "building": "Times Square CT7",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 109.4,
+      "floors": 30,
+      "completed": "2021 Trì hoãn"
+    },
+    {
+      "rank": 31,
+      "building": "VietinBank Tower",
+      "district_pre2025": "Hải Châu",
+      "height_m": 107,
+      "floors": 27,
+      "completed": "2012"
+    },
+    {
+      "rank": 32,
+      "building": "Coco Ocean Spa Resort",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 107,
+      "floors": 28,
+      "completed": "2021"
+    },
+    {
+      "rank": 33,
+      "building": "Coco Skyline Resort S2",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 106,
+      "floors": 28,
+      "completed": "2019"
+    },
+    {
+      "rank": 34,
+      "building": "Ariyana Beach Resort & Suites Aqua",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 102,
+      "floors": 30,
+      "completed": "2020"
+    },
+    {
+      "rank": 35,
+      "building": "Ariyana Beach Resort & Suites Eden",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 102,
+      "floors": 30,
+      "completed": "2020"
+    },
+    {
+      "rank": 36,
+      "building": "The Royal Boutique Hotel & Condo",
+      "district_pre2025": "Hải Châu",
+      "height_m": 102,
+      "floors": 29,
+      "completed": "2025"
+    },
+    {
+      "rank": 37,
+      "building": "Hilton Da Nang",
+      "district_pre2025": "Hải Châu",
+      "height_m": 101.3,
+      "floors": 29,
+      "completed": "2018"
+    },
+    {
+      "rank": 38,
+      "building": "Mường Thanh Grand Đà Nẵng",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 99.6,
+      "floors": 28,
+      "completed": "2014"
+    },
+    {
+      "rank": 39,
+      "building": "The Sang Residence",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 99.5,
+      "floors": 30,
+      "completed": "2023"
+    },
+    {
+      "rank": 40,
+      "building": "Hiyori Garden Tower",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 99.2,
+      "floors": 28,
+      "completed": "2021"
+    },
+    {
+      "rank": 41,
+      "building": "Hilton Garden Inn Danang",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 99,
+      "floors": 28,
+      "completed": "2019"
+    },
+    {
+      "rank": 42,
+      "building": "Grand Tourane Hotel",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 98.7,
+      "floors": 22,
+      "completed": "2016"
+    },
+    {
+      "rank": 43,
+      "building": "Wink Hotel Danang Riverside",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 98.4,
+      "floors": 25,
+      "completed": "2023"
+    },
+    {
+      "rank": 44,
+      "building": "Grand Mercure Danang",
+      "district_pre2025": "Hải Châu",
+      "height_m": 97.8,
+      "floors": 22,
+      "completed": "2011"
+    },
+    {
+      "rank": 45,
+      "building": "Danang Golden Bay",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 95,
+      "floors": 28,
+      "completed": "2017"
+    },
+    {
+      "rank": 46,
+      "building": "Monarchy C",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 94,
+      "floors": 26,
+      "completed": "2020"
+    },
+    {
+      "rank": 47,
+      "building": "FPT Plaza 2",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 93.3,
+      "floors": 25,
+      "completed": "2023"
+    },
+    {
+      "rank": 48,
+      "building": "FPT Plaza 3",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 93,
+      "floors": 25,
+      "completed": "2026"
+    },
+    {
+      "rank": 49,
+      "building": "G8 Golden",
+      "district_pre2025": "Hải Châu",
+      "height_m": 93,
+      "floors": 23,
+      "completed": "2017"
+    },
+    {
+      "rank": 50,
+      "building": "Peninsula Hotel Danang",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 92,
+      "floors": 27,
+      "completed": "2022"
+    },
+    {
+      "rank": 51,
+      "building": "M Garden City",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 92,
+      "floors": 25,
+      "completed": "2022"
+    },
+    {
+      "rank": 52,
+      "building": "Mikazuki Spa Hotel & Resort",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 89.5,
+      "floors": 24,
+      "completed": "2021"
+    },
+    {
+      "rank": 53,
+      "building": "ICT Tower",
+      "district_pre2025": "Hải Châu",
+      "height_m": 89.5,
+      "floors": 20,
+      "completed": "2022"
+    },
+    {
+      "rank": 54,
+      "building": "F.Home A",
+      "district_pre2025": "Hải Châu",
+      "height_m": 89,
+      "floors": 26,
+      "completed": "2016"
+    },
+    {
+      "rank": 55,
+      "building": "F.Home B",
+      "district_pre2025": "Hải Châu",
+      "height_m": 89,
+      "floors": 26,
+      "completed": "2016"
+    },
+    {
+      "rank": 56,
+      "building": "Sel de Mer Hotel & Suites",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 89,
+      "floors": 26,
+      "completed": "2019"
+    },
+    {
+      "rank": 57,
+      "building": "voco Ma Belle",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 89,
+      "floors": 26,
+      "completed": "2021"
+    },
+    {
+      "rank": 58,
+      "building": "Awaken Danang Beach Hotel",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 89,
+      "floors": 26,
+      "completed": "2023"
+    },
+    {
+      "rank": 59,
+      "building": "Mường Thanh Luxury Sông Hàn",
+      "district_pre2025": "Hải Châu",
+      "height_m": 88,
+      "floors": 23,
+      "completed": "2007"
+    },
+    {
+      "rank": 60,
+      "building": "Le Sands Oceanfront Danang Hotel",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 88,
+      "floors": 23,
+      "completed": "2022"
+    },
+    {
+      "rank": 61,
+      "building": "Katsutoshi Grand House",
+      "district_pre2025": "Hải Châu",
+      "height_m": 87.4,
+      "floors": 20,
+      "completed": "2020"
+    },
+    {
+      "rank": 62,
+      "building": "Heritage Treasure Da Nang",
+      "district_pre2025": "Hải Châu",
+      "height_m": 87,
+      "floors": 25,
+      "completed": "2018"
+    },
+    {
+      "rank": 63,
+      "building": "Coco Skyline Resort S1",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 87,
+      "floors": 23,
+      "completed": "2019"
+    },
+    {
+      "rank": 64,
+      "building": "Fivitel Danang",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 86.7,
+      "floors": 25,
+      "completed": "2018"
+    },
+    {
+      "rank": 65,
+      "building": "Times Square CT3",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 86.3,
+      "floors": 23,
+      "completed": "2021 Trì hoãn"
+    },
+    {
+      "rank": 66,
+      "building": "Sala Danang Beach",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 85,
+      "floors": 25,
+      "completed": "2019"
+    },
+    {
+      "rank": 67,
+      "building": "Wink Hotel Danang Centre",
+      "district_pre2025": "Hải Châu",
+      "height_m": 85,
+      "floors": 22,
+      "completed": "2022"
+    },
+    {
+      "rank": 68,
+      "building": "Felicia Oceanview Apart",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 85,
+      "floors": 25,
+      "completed": "2023"
+    },
+    {
+      "rank": 69,
+      "building": "Fusion Resort and Villas Da Nang",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 84.9,
+      "floors": 18,
+      "completed": "2023"
+    },
+    {
+      "rank": 70,
+      "building": "Khách sạn Sơn Trà",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 84,
+      "floors": 22,
+      "completed": "2019 Trì hoãn"
+    },
+    {
+      "rank": 70,
+      "building": "The Filmore Da Nang",
+      "district_pre2025": "Hải Châu",
+      "height_m": 84,
+      "floors": 25,
+      "completed": "2023"
+    },
+    {
+      "rank": 71,
+      "building": "Indochina Riverside Tower 1",
+      "district_pre2025": "Hải Châu",
+      "height_m": 82,
+      "floors": 24,
+      "completed": "2008"
+    },
+    {
+      "rank": 71,
+      "building": "Rosamia Danang Hotel",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 82,
+      "floors": 24,
+      "completed": "2018"
+    },
+    {
+      "rank": 73,
+      "building": "The Nalod Da Nang",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 80,
+      "floors": 21,
+      "completed": "2017"
+    },
+    {
+      "rank": 74,
+      "building": "Nhu Minh Plaza Danang Hotel",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 78,
+      "floors": 23,
+      "completed": "2015"
+    },
+    {
+      "rank": 75,
+      "building": "Pavilion Hotel",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 78,
+      "floors": 23,
+      "completed": "2017"
+    },
+    {
+      "rank": 76,
+      "building": "The Ori Garden CT1",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 78,
+      "floors": 21,
+      "completed": "2023"
+    },
+    {
+      "rank": 77,
+      "building": "The Ori Garden CT2",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 78,
+      "floors": 21,
+      "completed": "2023"
+    },
+    {
+      "rank": 78,
+      "building": "The Ori Garden CT3",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 78,
+      "floors": 21,
+      "completed": "2023"
+    },
+    {
+      "rank": 79,
+      "building": "The Ori Garden CT4",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 78,
+      "floors": 21,
+      "completed": "2023"
+    },
+    {
+      "rank": 80,
+      "building": "The Ori Garden CT5",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 78,
+      "floors": 21,
+      "completed": "Q4/2024"
+    },
+    {
+      "rank": 81,
+      "building": "The Ori Garden Seaview Tower",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 78,
+      "floors": 21,
+      "completed": "Q4/2024"
+    },
+    {
+      "rank": 82,
+      "building": "GIC Hotel Luxury & Spa",
+      "district_pre2025": "Hải Châu",
+      "height_m": 76.8,
+      "floors": 20,
+      "completed": "2019"
+    },
+    {
+      "rank": 83,
+      "building": "Maximilan Danang Beach",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 76,
+      "floors": 20,
+      "completed": "2019"
+    },
+    {
+      "rank": 84,
+      "building": "TMS Hotel Đà Nẵng Beach",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 75,
+      "floors": 23,
+      "completed": "2018"
+    },
+    {
+      "rank": 85,
+      "building": "Balcona Hotel & Spa",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 75,
+      "floors": 22,
+      "completed": "2018"
+    },
+    {
+      "rank": 86,
+      "building": "Sơn Trà Ocean View",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 74.3,
+      "floors": 21,
+      "completed": "2018"
+    },
+    {
+      "rank": 87,
+      "building": "The Ori Garden CT6",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 74,
+      "floors": 20,
+      "completed": "Q4/2024"
+    },
+    {
+      "rank": 88,
+      "building": "The Ori Garden CT7",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 74,
+      "floors": 20,
+      "completed": "Q4/2024"
+    },
+    {
+      "rank": 89,
+      "building": "The Ori Garden CT8",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 74,
+      "floors": 20,
+      "completed": "Q4/2024"
+    },
+    {
+      "rank": 90,
+      "building": "The Ori Garden CT9",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 74,
+      "floors": 20,
+      "completed": "Q4/2024"
+    },
+    {
+      "rank": 91,
+      "building": "Softech Tower",
+      "district_pre2025": "Hải Châu",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2007"
+    },
+    {
+      "rank": 91,
+      "building": "À La Carte Danang Beach",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2014"
+    },
+    {
+      "rank": 92,
+      "building": "Avartar Đà Nẵng",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 72,
+      "floors": 18,
+      "completed": "2014"
+    },
+    {
+      "rank": 93,
+      "building": "Fusion Suites Da Nang",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2015"
+    },
+    {
+      "rank": 94,
+      "building": "Vanda Hotel",
+      "district_pre2025": "Hải Châu",
+      "height_m": 72,
+      "floors": 19,
+      "completed": "2015"
+    },
+    {
+      "rank": 95,
+      "building": "Paris Deli Danang Beach",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2017"
+    },
+    {
+      "rank": 96,
+      "building": "Eden Ocean View",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2018"
+    },
+    {
+      "rank": 97,
+      "building": "HAIAN Beach Hotel & Spa",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2018"
+    },
+    {
+      "rank": 98,
+      "building": "Chicland Hotel",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2019"
+    },
+    {
+      "rank": 99,
+      "building": "JW Marriott Danang A",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 72,
+      "floors": 19,
+      "completed": "2020"
+    },
+    {
+      "rank": 100,
+      "building": "JW Marriott Danang B",
+      "district_pre2025": "Ngũ Hành Sơn",
+      "height_m": 72,
+      "floors": 19,
+      "completed": "2020"
+    },
+    {
+      "rank": 101,
+      "building": "Radisson Hotel",
+      "district_pre2025": "Sơn Trà",
+      "height_m": 72,
+      "floors": 21,
+      "completed": "2021"
+    },
+    {
+      "rank": 102,
+      "building": "Đà Nẵng Plaza T1",
+      "district_pre2025": "Hải Châu",
+      "height_m": 71,
+      "floors": 18,
+      "completed": "2011"
+    },
+    {
+      "rank": 103,
+      "building": "Đà Nẵng Plaza T2",
+      "district_pre2025": "Hải Châu",
+      "height_m": 71,
+      "floors": 18,
+      "completed": "2011"
+    },
+    {
+      "rank": 104,
+      "building": "Ditp Tower",
+      "district_pre2025": "Liên Chiểu",
+      "height_m": 70,
+      "floors": 18,
+      "completed": "2019"
+    }
+  ],
+  "meta": {
+    "title": "Danh sách tòa nhà cao nhất Đà Nẵng - Free Download",
+    "description": "Danh sách các tòa nhà cao nhất thành phố Đà Nẵng theo chiều cao (m), kèm số tầng, năm hoàn thành và quận/huyện (theo địa giới hành chính trước năm 2025). Contains 106 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách tòa nhà cao nhất Đà Nẵng | ListBase",
+    "seo_description": "Download Danh sách tòa nhà cao nhất Đà Nẵng — 106 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 106 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Danh_sách_tòa_nhà_cao_nhất_Đà_Nẵng"
+    ]
+  }
+}
