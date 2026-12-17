@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-16T02:23:33.650Z",
-  "total_datasets": 680,
-  "total_records": 137135,
+  "generated": "2026-12-17T02:23:27.698Z",
+  "total_datasets": 681,
+  "total_records": 137156,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 32
+      "dataset_count": 33
     },
     {
       "id": "units",
@@ -19869,6 +19869,41 @@
         "xlsx": {
           "name": "vi-lao-cai-san-bay_VI.xlsx",
           "size": 6982
+        }
+      }
+    },
+    {
+      "id": "vi-luong-khach-san-bay-2012-2019",
+      "name": "Lượng hành khách qua các sân bay Việt Nam (2012–2019)",
+      "category": "transport",
+      "record_count": 21,
+      "columns": [
+        "rank",
+        "airport",
+        "province_pre2025",
+        "city",
+        "iata",
+        "icao",
+        "passengers_2012",
+        "passengers_2013",
+        "passengers_2014",
+        "passengers_2015",
+        "passengers_2016",
+        "passengers_2017",
+        "passengers_2018",
+        "passengers_2019"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_sân_bay_bận_rộn_nhất_Việt_Nam",
+      "updated": "2026-12",
+      "size": 12431,
+      "files": {
+        "csv": {
+          "name": "vi-luong-khach-san-bay-2012-2019_VI.csv",
+          "size": 3145
+        },
+        "xlsx": {
+          "name": "vi-luong-khach-san-bay-2012-2019_VI.xlsx",
+          "size": 9166
         }
       }
     },
