@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-18T02:21:48.458Z",
-  "total_datasets": 684,
-  "total_records": 137359,
+  "generated": "2026-12-18T02:21:59.216Z",
+  "total_datasets": 685,
+  "total_records": 137385,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "entertainment",
@@ -1570,6 +1570,30 @@
         "xlsx": {
           "name": "vi-bo-truong-bo-giao-duc_VI.xlsx",
           "size": 8781
+        }
+      }
+    },
+    {
+      "id": "vi-duong-len-dinh-olympia-vo-dich",
+      "name": "Danh sách nhà vô địch Đường lên đỉnh Olympia",
+      "category": "education",
+      "record_count": 26,
+      "columns": [
+        "season",
+        "broadcast_period",
+        "champion"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5494,
+      "files": {
+        "csv": {
+          "name": "vi-duong-len-dinh-olympia-vo-dich_VI.csv",
+          "size": 2103
+        },
+        "xlsx": {
+          "name": "vi-duong-len-dinh-olympia-vo-dich_VI.xlsx",
+          "size": 7822
         }
       }
     },
