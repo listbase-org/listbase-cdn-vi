@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-18T02:21:36.931Z",
-  "total_datasets": 683,
-  "total_records": 137347,
+  "generated": "2026-12-18T02:21:48.458Z",
+  "total_datasets": 684,
+  "total_records": 137359,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -6777,6 +6777,30 @@
         "xlsx": {
           "name": "vi-lan-dieu-cheo_VI.xlsx",
           "size": 21225
+        }
+      }
+    },
+    {
+      "id": "vi-lan-song-xanh-ca-si-ky-luc",
+      "name": "Các ca sĩ đoạt nhiều giải Làn Sóng Xanh nhất",
+      "category": "music",
+      "record_count": 12,
+      "columns": [
+        "wins",
+        "artist",
+        "years"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2639,
+      "files": {
+        "csv": {
+          "name": "vi-lan-song-xanh-ca-si-ky-luc_VI.csv",
+          "size": 488
+        },
+        "xlsx": {
+          "name": "vi-lan-song-xanh-ca-si-ky-luc_VI.xlsx",
+          "size": 7128
         }
       }
     },
