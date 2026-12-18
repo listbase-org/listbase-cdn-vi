@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-17T02:25:22.405Z",
-  "total_datasets": 682,
-  "total_records": 137262,
+  "generated": "2026-12-18T02:21:36.931Z",
+  "total_datasets": 683,
+  "total_records": 137347,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -1826,6 +1826,31 @@
         "xlsx": {
           "name": "vi-truong-thpt-cong-lap-tp-ho-chi-minh_VI.xlsx",
           "size": 14871
+        }
+      }
+    },
+    {
+      "id": "vi-truong-thpt-da-nang",
+      "name": "Danh sách trường trung học phổ thông tại Đà Nẵng",
+      "category": "education",
+      "record_count": 85,
+      "columns": [
+        "school_name",
+        "type",
+        "founded",
+        "address"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 17425,
+      "files": {
+        "csv": {
+          "name": "vi-truong-thpt-da-nang_VI.csv",
+          "size": 8609
+        },
+        "xlsx": {
+          "name": "vi-truong-thpt-da-nang_VI.xlsx",
+          "size": 10690
         }
       }
     },

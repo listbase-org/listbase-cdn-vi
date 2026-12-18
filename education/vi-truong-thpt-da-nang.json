@@ -1,0 +1,556 @@
+{
+  "id": "vi-truong-thpt-da-nang",
+  "name": "Danh sách trường trung học phổ thông tại Đà Nẵng",
+  "title": "Danh sách trường trung học phổ thông tại Đà Nẵng",
+  "description": "Danh sách các trường trung học phổ thông chuyên, công lập và tư thục tại thành phố Đà Nẵng kèm năm thành lập và địa chỉ.",
+  "category": "education",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 85,
+  "columns": [
+    {
+      "key": "school_name",
+      "label": "School Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "string"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "school_name": "Trường Trung học phổ thông chuyên Lê Quý Đôn",
+      "type": "Trường chuyên",
+      "founded": "15 tháng 10, 1986",
+      "address": "01 Vũ Văn Dũng, phường An Hải"
+    },
+    {
+      "school_name": "Trường Trung học phổ thông chuyên Nguyễn Bỉnh Khiêm",
+      "type": "Trường chuyên",
+      "founded": "2002",
+      "address": "02 Trần Đại Nghĩa, phường Bàn Thạch"
+    },
+    {
+      "school_name": "Trường Trung học phổ thông chuyên Lê Thánh Tông",
+      "type": "Trường chuyên",
+      "founded": "31 tháng 5, 2012",
+      "address": "236 Trường Chinh, phường Hội An Tây"
+    },
+    {
+      "school_name": "Trường THPT Phan Châu Trinh",
+      "type": "Công lập",
+      "founded": "15 tháng 9, 1952",
+      "address": "154 Lê Lợi, phường Hải Châu"
+    },
+    {
+      "school_name": "Trường THPT Trần Phú",
+      "type": "Công lập",
+      "founded": "1978",
+      "address": "11 Lê Thánh Tôn, phường Hải Châu"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Hiền",
+      "type": "Công lập",
+      "founded": "18 tháng 7, 1996",
+      "address": "61 Phan Đăng Lưu, phường Hòa Cường"
+    },
+    {
+      "school_name": "Trường THPT Thanh Khê",
+      "type": "Công lập",
+      "founded": "2007",
+      "address": "232 Kinh Dương Vương, phường Thanh Khê"
+    },
+    {
+      "school_name": "Trường THPT Thái Phiên",
+      "type": "Công lập",
+      "founded": "1963",
+      "address": "735 Trần Cao Vân, phường Thanh Khê"
+    },
+    {
+      "school_name": "Trường THPT Hoàng Hoa Thám",
+      "type": "Công lập",
+      "founded": "15 tháng 9, 1963",
+      "address": "63 Phạm Cự Lượng, phường An Hải"
+    },
+    {
+      "school_name": "Trường THPT Tôn Thất Tùng",
+      "type": "Công lập",
+      "founded": "2004",
+      "address": "200 Trần Nhân Tông, phường An Hải"
+    },
+    {
+      "school_name": "Trường THPT Ngô Quyền",
+      "type": "Công lập",
+      "founded": "1975",
+      "address": "57 Phạm Cự Lượng, phường An Hải"
+    },
+    {
+      "school_name": "Trường THPT Sơn Trà",
+      "type": "Công lập",
+      "founded": "30 tháng 8, 2018",
+      "address": "Đường Lê Văn Quý, phường An Hải"
+    },
+    {
+      "school_name": "Trường THPT Hoà Vang",
+      "type": "Công lập",
+      "founded": "11 tháng 11, 1961",
+      "address": "101 Ông Ích Đường, phường Cẩm Lệ"
+    },
+    {
+      "school_name": "Trường THCS-THPT Nguyễn Khuyến",
+      "type": "Công lập",
+      "founded": "20 tháng 8, 1993",
+      "address": "2A Đặng Xuân Bảng, phường Cẩm Lệ"
+    },
+    {
+      "school_name": "Trường THPT Cẩm Lệ",
+      "type": "Công lập",
+      "founded": "04 tháng 2, 2012",
+      "address": "02 Nguyễn Thế Lịch, phường Cẩm Lệ"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Văn Thoại",
+      "type": "Công lập",
+      "founded": "15 tháng 4, 2020",
+      "address": "132 Đô Đốc Lân, phường Hoà Xuân"
+    },
+    {
+      "school_name": "Trường THPT Liên Chiểu",
+      "type": "Công lập",
+      "founded": "24 tháng 12, 2014",
+      "address": "02 Trần Tấn, phường Hải Vân"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Trãi",
+      "type": "Công lập",
+      "founded": "1980",
+      "address": "01 Phan Văn Định, phường Liên Chiểu"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Thượng Hiền",
+      "type": "Công lập",
+      "founded": "2005",
+      "address": "54 Thích Quảng Đức, phường Hoà Khánh"
+    },
+    {
+      "school_name": "Trường THPT Ngũ Hành Sơn",
+      "type": "Công lập",
+      "founded": "1998",
+      "address": "24 Bà Bang Nhãn, phường Ngũ Hành Sơn"
+    },
+    {
+      "school_name": "Trường THPT Võ Chí Công",
+      "type": "Công lập",
+      "founded": "2016",
+      "address": "93 Cao Hồng Lãnh, phường Ngũ Hành Sơn"
+    },
+    {
+      "school_name": "Trường THPT Phan Thành Tài",
+      "type": "Công lập",
+      "founded": "04 tháng 9, 2002",
+      "address": "Quốc lộ 1A, tổ dân phố Phong Nam, phường Hoà Xuân"
+    },
+    {
+      "school_name": "Trường THPT Ông Ích Khiêm",
+      "type": "Công lập",
+      "founded": "1968",
+      "address": "Thôn Cẩm Toại Trung, xã Hoà Vang"
+    },
+    {
+      "school_name": "Trường THPT Phạm Phú Thứ",
+      "type": "Công lập",
+      "founded": "21 tháng 8, 2001",
+      "address": "Tổ dân phố An Ngãi Đông, phường Hoà Khánh"
+    },
+    {
+      "school_name": "Trường THPT Duy Tân",
+      "type": "Công lập",
+      "founded": "05 tháng 4, 2010",
+      "address": "Khối phố Ngọc Mỹ, phường Quảng Phú"
+    },
+    {
+      "school_name": "Trường THPT Phan Bội Châu",
+      "type": "Công lập",
+      "founded": "1980",
+      "address": "786 Phan Châu Trinh, phường Hương Trà"
+    },
+    {
+      "school_name": "Trường THPT Trần Cao Vân",
+      "type": "Công lập",
+      "founded": "1955",
+      "address": "Đường Lê Duẩn, phường Tam Kỳ"
+    },
+    {
+      "school_name": "Trường THPT Lê Quý Đôn",
+      "type": "Công lập",
+      "founded": "1997",
+      "address": "152 Trần Dư, phường Hương Trà"
+    },
+    {
+      "school_name": "Trường THPT Trần Quý Cáp",
+      "type": "Công lập",
+      "founded": "1952",
+      "address": "07 Trần Hưng Đạo, phường Hội An"
+    },
+    {
+      "school_name": "Trường PTDTNT THPT Quảng Nam",
+      "type": "Công lập",
+      "founded": "1985",
+      "address": "39 Nguyễn Tất Thành, phường Hội An"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Trãi – Hội An",
+      "type": "Công lập",
+      "founded": "27 tháng 7, 1999",
+      "address": "58 Nguyễn Công Trứ, phường Hội An Tây"
+    },
+    {
+      "school_name": "Trường THPT Trần Hưng Đạo",
+      "type": "Công lập",
+      "founded": "2009",
+      "address": "170 Cửa Đại, phường Hội An Đông"
+    },
+    {
+      "school_name": "Trường THPT Sào Nam",
+      "type": "Công lập",
+      "founded": "1959",
+      "address": "611 Hùng Vương, xã Nam Phước"
+    },
+    {
+      "school_name": "Trường THPT Lê Hồng Phong",
+      "type": "Công lập",
+      "founded": "1983",
+      "address": "Thôn 3, xã Thu Bồn"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Hiền – Duy Xuyên",
+      "type": "Công lập",
+      "founded": "27 tháng 7, 1999",
+      "address": "881 Hùng Vương, xã Duy Xuyên"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Duy Hiệu",
+      "type": "Công lập",
+      "founded": "1958",
+      "address": "29 Trần Nhân Tông, phường Điện Bàn"
+    },
+    {
+      "school_name": "Trường THPT Hoàng Diệu",
+      "type": "Công lập",
+      "founded": "1978",
+      "address": "Xã Điện Bàn Tây"
+    },
+    {
+      "school_name": "Trường THPT Phạm Phú Thứ – Gò Nổi",
+      "type": "Công lập",
+      "founded": "06 tháng 11, 1985",
+      "address": "Xã Gò Nổi"
+    },
+    {
+      "school_name": "Trường THPT Lương Thế Vinh",
+      "type": "Công lập",
+      "founded": "1998",
+      "address": "Phường Điện Bàn Đông"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Khuyến",
+      "type": "Công lập",
+      "founded": "1998",
+      "address": "Phường An Thắng"
+    },
+    {
+      "school_name": "Trường THPT Huỳnh Ngọc Huệ",
+      "type": "Công lập",
+      "founded": "1958",
+      "address": "161 Nguyễn Tất Thành, xã Đại Lộc"
+    },
+    {
+      "school_name": "Trường THPT Chu Văn An",
+      "type": "Công lập",
+      "founded": "",
+      "address": "Xã Hà Nha"
+    },
+    {
+      "school_name": "Trường THPT Đỗ Đăng Tuyển",
+      "type": "Công lập",
+      "founded": "09 tháng 5, 1983",
+      "address": "Thôn Phú An, xã Phú Thuận"
+    },
+    {
+      "school_name": "Trường THPT Lương Thúc Kỳ",
+      "type": "Công lập",
+      "founded": "03 tháng 8, 1998",
+      "address": "Xã Đại Lộc"
+    },
+    {
+      "school_name": "Trường THPT Hùng Vương",
+      "type": "Công lập",
+      "founded": "02 tháng 6, 2011",
+      "address": "Thôn An Thành 1, xã Thăng Điền"
+    },
+    {
+      "school_name": "Trường THPT Quế Sơn",
+      "type": "Công lập",
+      "founded": "1958",
+      "address": "33 Hùng Vương, xã Quế Sơn"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Văn Cừ",
+      "type": "Công lập",
+      "founded": "1983",
+      "address": "Xã Xuân Phú"
+    },
+    {
+      "school_name": "Trường THPT Nông Sơn",
+      "type": "Công lập",
+      "founded": "1985",
+      "address": "Xã Nông Sơn"
+    },
+    {
+      "school_name": "Trường THPT Trần Đại Nghĩa",
+      "type": "Công lập",
+      "founded": "19 tháng 6, 2000",
+      "address": "Thôn Phước Thành, xã Quế Sơn Trung"
+    },
+    {
+      "school_name": "Trường THPT Hiệp Đức",
+      "type": "Công lập",
+      "founded": "1986",
+      "address": "01 Chu Huy Mân, xã Hiệp Đức"
+    },
+    {
+      "school_name": "Trường THPT Tiểu La",
+      "type": "Công lập",
+      "founded": "",
+      "address": "88 Tiểu La, xã Thăng Bình"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Thái Bình",
+      "type": "Công lập",
+      "founded": "1999",
+      "address": "Thôn Trà Đoá 2, xã Thăng An"
+    },
+    {
+      "school_name": "Trường THPT Thái Phiên – Thăng Bình",
+      "type": "Công lập",
+      "founded": "1999",
+      "address": "Thôn 8, xã Thăng Bình"
+    },
+    {
+      "school_name": "Trường THPT Lý Tự Trọng",
+      "type": "Công lập",
+      "founded": "2000",
+      "address": "Thôn Châu Lâm, xã Đồng Dương"
+    },
+    {
+      "school_name": "Trường THPT Núi Thành",
+      "type": "Công lập",
+      "founded": "02 tháng 11, 1976",
+      "address": "Xã Núi Thành"
+    },
+    {
+      "school_name": "Trường THPT Cao Bá Quát",
+      "type": "Công lập",
+      "founded": "28 tháng 7, 1998",
+      "address": "Xã Tam Anh"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Huệ",
+      "type": "Công lập",
+      "founded": "19 tháng 6, 2000",
+      "address": "Xã Núi Thành"
+    },
+    {
+      "school_name": "Trường THPT Huỳnh Thúc Kháng",
+      "type": "Công lập",
+      "founded": "10 tháng 3, 1977",
+      "address": "Xã Tiên Phước"
+    },
+    {
+      "school_name": "Trường THPT Phan Châu Trinh – Tiên Phước",
+      "type": "Công lập",
+      "founded": "01 tháng 8, 2002",
+      "address": "Xã Tiên Phước"
+    },
+    {
+      "school_name": "Trường THPT Bắc Trà My",
+      "type": "Công lập",
+      "founded": "2006",
+      "address": "Xã Trà My"
+    },
+    {
+      "school_name": "Trường THPT Quang Trung – Đông Giang",
+      "type": "Công lập",
+      "founded": "20 tháng 8, 2009",
+      "address": "Xã Đông Giang"
+    },
+    {
+      "school_name": "Trường THPT Tố Hữu",
+      "type": "Công lập",
+      "founded": "24 tháng 11, 2020",
+      "address": "Xã Thạnh Mỹ"
+    },
+    {
+      "school_name": "Trường THPT Khâm Đức",
+      "type": "Công lập",
+      "founded": "03 tháng 9, 1997",
+      "address": "14 Phan Châu Trinh, xã Khâm Đức"
+    },
+    {
+      "school_name": "Trường THPT Võ Nguyên Giáp",
+      "type": "Công lập",
+      "founded": "2021",
+      "address": "Phường Chiên Đàn"
+    },
+    {
+      "school_name": "Trường THPT Trần Văn Dư",
+      "type": "Công lập",
+      "founded": "2000",
+      "address": "Xã Tây Hồ"
+    },
+    {
+      "school_name": "Trường THPT Nam Trà My",
+      "type": "Công lập",
+      "founded": "",
+      "address": "Thôn 2, xã Nam Trà My"
+    },
+    {
+      "school_name": "Trường THPT Tây Giang",
+      "type": "Công lập",
+      "founded": "17 tháng 8, 2005",
+      "address": "Xã Tây Giang"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Dục",
+      "type": "Công lập",
+      "founded": "2008",
+      "address": "Xã Phú Ninh"
+    },
+    {
+      "school_name": "Trường PTDTNT THCS và THPT Nước Oa",
+      "type": "Công lập",
+      "founded": "",
+      "address": "78 Chu Huy Mân, xã Trà My"
+    },
+    {
+      "school_name": "Trường THPT Trần Phú – Việt An",
+      "type": "Công lập",
+      "founded": "22 tháng 4, 2009",
+      "address": "Xã Việt An"
+    },
+    {
+      "school_name": "Trường THPT Âu Cơ",
+      "type": "Công lập",
+      "founded": "2009",
+      "address": "Xã Sông Vàng"
+    },
+    {
+      "school_name": "Trường THPT Nguyễn Văn Trỗi",
+      "type": "Công lập",
+      "founded": "02 tháng 6, 2011",
+      "address": "Thôn Đắc Rế, xã La Dêê"
+    },
+    {
+      "school_name": "Trường PTDTNT THCS và THPT Phước Sơn",
+      "type": "Công lập",
+      "founded": "",
+      "address": "39 Phan Châu Trinh, xã Khâm Đức"
+    },
+    {
+      "school_name": "Trường PTDTNT THCS và THPT Nam Trà My",
+      "type": "Công lập",
+      "founded": "",
+      "address": "Xã Nam Trà My"
+    },
+    {
+      "school_name": "Trường THCS - THPT Việt Nhật",
+      "type": "Tư thục",
+      "founded": "",
+      "address": "365 Phan Châu Trinh, phường Bình Thuận , quận Hải Châu"
+    },
+    {
+      "school_name": "Trường TH-THCS-THPT Sky-Line",
+      "type": "Tư thục",
+      "founded": "",
+      "address": "A2.4 Trần Đăng Ninh, quận Hải Châu"
+    },
+    {
+      "school_name": "Trường THPT Quang Trung",
+      "type": "Tư thục",
+      "founded": "",
+      "address": "68 Đỗ Quang, phường Vĩnh Trung , quận Thanh Khê"
+    },
+    {
+      "school_name": "Trường THPT Hermann Gmeiner",
+      "type": "Tư thục",
+      "founded": "",
+      "address": "15 Nguyễn Đình Chiểu, phường Khuê Mỹ, quận Ngũ Hành Sơn"
+    },
+    {
+      "school_name": "Trường Phổ thông Liên cấp Khai Trí",
+      "type": "Tư thục",
+      "founded": "",
+      "address": "116 Nguyễn Huy Tưởng, phường Hòa Minh , quận Liên Chiểu"
+    },
+    {
+      "school_name": "Trường THCS-THPT Hiển Nhân",
+      "type": "Tư thục",
+      "founded": "",
+      "address": "204 Lương Nhữ Hộc, phường Khuê Trung , quận Cẩm Lệ"
+    },
+    {
+      "school_name": "Trường TH-THCS-THPT Việt Nhật",
+      "type": "Tư thục",
+      "founded": "2018",
+      "address": "2 Nguyễn Quý Đức, phường Khuê Trung , quận Cẩm Lệ"
+    },
+    {
+      "school_name": "Trường TH-THCS-THPT St. Nicholas",
+      "type": "Tư thục",
+      "founded": "2018",
+      "address": "458 Nguyễn Hữu Thọ, phường Khuê Trung , quận Cẩm Lệ"
+    },
+    {
+      "school_name": "Trường TH-THCS-THPT Quốc tế Hoa Kỳ APU",
+      "type": "Tư thục",
+      "founded": "2015",
+      "address": "299 Trần Đại Nghĩa, phương Hòa Hải, quận Ngũ Hành Sơn"
+    },
+    {
+      "school_name": "Trường THPT FPT Đà Nẵng",
+      "type": "Tư thục",
+      "founded": "2017",
+      "address": "Khu đô thị FPT City, quận Ngũ Hành Sơn"
+    },
+    {
+      "school_name": "Trường TH-THCS-THPT Anh Quốc",
+      "type": "Tư thục",
+      "founded": "2019",
+      "address": "1/2B Tôn Thất Đạm, phường Thanh Khê, Đà Nẵng"
+    }
+  ],
+  "meta": {
+    "title": "Danh sách trường trung học phổ thông tại Đà Nẵng - Free Download",
+    "description": "Danh sách các trường trung học phổ thông chuyên, công lập và tư thục tại thành phố Đà Nẵng kèm năm thành lập và địa chỉ. Contains 85 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách trường trung học phổ thông tại Đà Nẵng | ListBase",
+    "seo_description": "Download Danh sách trường trung học phổ thông tại Đà Nẵng — 85 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 85 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
