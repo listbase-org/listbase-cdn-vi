@@ -1,0 +1,203 @@
+{
+  "id": "vi-dia-chi",
+  "name": "Địa chi – 12 chi",
+  "title": "Địa chi – 12 chi",
+  "description": "Mười hai địa chi (Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi) dùng trong lịch Can Chi, kèm Hán tự, âm dương, con giáp, hướng, mùa, tháng âm lịch và khung giờ.",
+  "category": "time",
+  "source": "https://vi.wikipedia.org/wiki/Can_Chi",
+  "source_url": "https://vi.wikipedia.org/wiki/Can_Chi",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "thu_tu",
+      "label": "Thu Tu",
+      "type": "number"
+    },
+    {
+      "key": "han_tu",
+      "label": "Han Tu",
+      "type": "string"
+    },
+    {
+      "key": "dia_chi",
+      "label": "Dia Chi",
+      "type": "string"
+    },
+    {
+      "key": "am_duong",
+      "label": "Am Duong",
+      "type": "string"
+    },
+    {
+      "key": "con_giap",
+      "label": "Con Giap",
+      "type": "string"
+    },
+    {
+      "key": "huong",
+      "label": "Huong",
+      "type": "string"
+    },
+    {
+      "key": "mua",
+      "label": "Mua",
+      "type": "string"
+    },
+    {
+      "key": "thang_am_lich",
+      "label": "Thang Am Lich",
+      "type": "string"
+    },
+    {
+      "key": "gio",
+      "label": "Gio",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "thu_tu": 1,
+      "han_tu": "子",
+      "dia_chi": "Tý",
+      "am_duong": "Dương",
+      "con_giap": "chuột",
+      "huong": "0° (Chính Bắc)",
+      "mua": "đông",
+      "thang_am_lich": "11 (đông chí)",
+      "gio": "23 - 01"
+    },
+    {
+      "thu_tu": 2,
+      "han_tu": "丑",
+      "dia_chi": "Sửu",
+      "am_duong": "Âm",
+      "con_giap": "trâu",
+      "huong": "30° (Bắc Đông Bắc)",
+      "mua": "đông",
+      "thang_am_lich": "12",
+      "gio": "01 - 03"
+    },
+    {
+      "thu_tu": 3,
+      "han_tu": "寅",
+      "dia_chi": "Dần",
+      "am_duong": "Dương",
+      "con_giap": "hổ",
+      "huong": "60° (Đông Đông Bắc)",
+      "mua": "xuân",
+      "thang_am_lich": "1",
+      "gio": "03 - 05"
+    },
+    {
+      "thu_tu": 4,
+      "han_tu": "卯",
+      "dia_chi": "Mão",
+      "am_duong": "Âm",
+      "con_giap": "mèo",
+      "huong": "90° (Chính Đông)",
+      "mua": "xuân",
+      "thang_am_lich": "2 (xuân phân)",
+      "gio": "05 - 07"
+    },
+    {
+      "thu_tu": 5,
+      "han_tu": "辰",
+      "dia_chi": "Thìn",
+      "am_duong": "Dương",
+      "con_giap": "rồng",
+      "huong": "120° (Đông Đông Nam)",
+      "mua": "xuân",
+      "thang_am_lich": "3",
+      "gio": "07 - 09"
+    },
+    {
+      "thu_tu": 6,
+      "han_tu": "巳",
+      "dia_chi": "Tỵ",
+      "am_duong": "Âm",
+      "con_giap": "rắn",
+      "huong": "150° (Nam Đông Nam)",
+      "mua": "hè",
+      "thang_am_lich": "4",
+      "gio": "09 - 11"
+    },
+    {
+      "thu_tu": 7,
+      "han_tu": "午",
+      "dia_chi": "Ngọ",
+      "am_duong": "Dương",
+      "con_giap": "ngựa",
+      "huong": "180° (Chính Nam)",
+      "mua": "hè",
+      "thang_am_lich": "5 (hạ chí)",
+      "gio": "11 - 13"
+    },
+    {
+      "thu_tu": 8,
+      "han_tu": "未",
+      "dia_chi": "Mùi",
+      "am_duong": "Âm",
+      "con_giap": "dê",
+      "huong": "210° (Nam Tây Nam)",
+      "mua": "hè",
+      "thang_am_lich": "6",
+      "gio": "13 - 15"
+    },
+    {
+      "thu_tu": 9,
+      "han_tu": "申",
+      "dia_chi": "Thân",
+      "am_duong": "Dương",
+      "con_giap": "khỉ",
+      "huong": "240° (Tây Tây Nam)",
+      "mua": "thu",
+      "thang_am_lich": "7",
+      "gio": "15 - 17"
+    },
+    {
+      "thu_tu": 10,
+      "han_tu": "酉",
+      "dia_chi": "Dậu",
+      "am_duong": "Âm",
+      "con_giap": "gà",
+      "huong": "270° (Chính Tây)",
+      "mua": "thu",
+      "thang_am_lich": "8 (thu phân)",
+      "gio": "17 - 19"
+    },
+    {
+      "thu_tu": 11,
+      "han_tu": "戌",
+      "dia_chi": "Tuất",
+      "am_duong": "Dương",
+      "con_giap": "chó",
+      "huong": "300° (Tây Tây Bắc)",
+      "mua": "thu",
+      "thang_am_lich": "9",
+      "gio": "19 - 21"
+    },
+    {
+      "thu_tu": 12,
+      "han_tu": "亥",
+      "dia_chi": "Hợi",
+      "am_duong": "Âm",
+      "con_giap": "lợn nhà",
+      "huong": "330° (Bắc Tây Bắc)",
+      "mua": "đông",
+      "thang_am_lich": "10",
+      "gio": "21 - 23"
+    }
+  ],
+  "meta": {
+    "title": "Địa chi – 12 chi - Free Download",
+    "description": "Mười hai địa chi (Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi) dùng trong lịch Can Chi, kèm Hán tự, âm dương, con giáp, hướng, mùa, tháng âm lịch và khung giờ. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Địa chi – 12 chi | ListBase",
+    "seo_description": "Download Địa chi – 12 chi — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Can_Chi"
+    ]
+  }
+}

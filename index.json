@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-19T02:17:53.376Z",
-  "total_datasets": 687,
-  "total_records": 137413,
+  "generated": "2026-12-19T02:18:01.496Z",
+  "total_datasets": 688,
+  "total_records": 137425,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -17096,6 +17096,36 @@
         "xlsx": {
           "name": "vi-am-lich-conversions_VI.xlsx",
           "size": 197856
+        }
+      }
+    },
+    {
+      "id": "vi-dia-chi",
+      "name": "Địa chi – 12 chi",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "thu_tu",
+        "han_tu",
+        "dia_chi",
+        "am_duong",
+        "con_giap",
+        "huong",
+        "mua",
+        "thang_am_lich",
+        "gio"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Can_Chi",
+      "updated": "2026-12",
+      "size": 5089,
+      "files": {
+        "csv": {
+          "name": "vi-dia-chi_VI.csv",
+          "size": 1104
+        },
+        "xlsx": {
+          "name": "vi-dia-chi_VI.xlsx",
+          "size": 7755
         }
       }
     },
