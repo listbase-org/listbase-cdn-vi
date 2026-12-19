@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-18T02:21:59.216Z",
-  "total_datasets": 685,
-  "total_records": 137385,
+  "generated": "2026-12-19T02:17:44.937Z",
+  "total_datasets": 686,
+  "total_records": 137403,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "math",
@@ -6404,6 +6404,28 @@
         "xlsx": {
           "name": "vi-trai-giam_VI.xlsx",
           "size": 8984
+        }
+      }
+    },
+    {
+      "id": "vi-van-ban-duoi-luat",
+      "name": "Các loại văn bản dưới luật trong hệ thống văn bản quy phạm pháp luật Việt Nam",
+      "category": "law",
+      "record_count": 18,
+      "columns": [
+        "loai_van_ban"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Hệ_thống_văn_bản_quy_phạm_pháp_luật_của_Nhà_nước_Việt_Nam",
+      "updated": "2026-12",
+      "size": 4149,
+      "files": {
+        "csv": {
+          "name": "vi-van-ban-duoi-luat_VI.csv",
+          "size": 1451
+        },
+        "xlsx": {
+          "name": "vi-van-ban-duoi-luat_VI.xlsx",
+          "size": 7274
         }
       }
     },
