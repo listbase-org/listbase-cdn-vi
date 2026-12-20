@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-19T02:18:01.496Z",
-  "total_datasets": 688,
-  "total_records": 137425,
+  "generated": "2026-12-20T02:23:02.453Z",
+  "total_datasets": 689,
+  "total_records": 137440,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3527,6 +3527,28 @@
         "xlsx": {
           "name": "vi-san-luong-thuc-pham-che-bien-chu-yeu_VI.xlsx",
           "size": 9815
+        }
+      }
+    },
+    {
+      "id": "vi-thuc-uong-viet-nam",
+      "name": "Thức uống Việt Nam",
+      "category": "food",
+      "record_count": 15,
+      "columns": [
+        "drink"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Thể_loại:Thức_uống_Việt_Nam",
+      "updated": "2026-12",
+      "size": 1968,
+      "files": {
+        "csv": {
+          "name": "vi-thuc-uong-viet-nam_VI.csv",
+          "size": 249
+        },
+        "xlsx": {
+          "name": "vi-thuc-uong-viet-nam_VI.xlsx",
+          "size": 6925
         }
       }
     },
