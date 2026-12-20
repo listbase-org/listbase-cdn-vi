@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-20T02:23:02.453Z",
-  "total_datasets": 689,
-  "total_records": 137440,
+  "generated": "2026-12-20T02:23:12.305Z",
+  "total_datasets": 690,
+  "total_records": 137486,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -16516,6 +16516,33 @@
         "xlsx": {
           "name": "vi-viet-nam-tai-sea-games_VI.xlsx",
           "size": 8042
+        }
+      }
+    },
+    {
+      "id": "vi-vo-dich-bong-chuyen-quoc-gia",
+      "name": "Các đội vô địch Giải bóng chuyền vô địch quốc gia Việt Nam",
+      "category": "sports",
+      "record_count": 46,
+      "columns": [
+        "season",
+        "gender",
+        "champion",
+        "runner_up",
+        "third_place",
+        "fourth_place"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Giải_bóng_chuyền_vô_địch_quốc_gia_Việt_Nam",
+      "updated": "2026-12",
+      "size": 12906,
+      "files": {
+        "csv": {
+          "name": "vi-vo-dich-bong-chuyen-quoc-gia_VI.csv",
+          "size": 4814
+        },
+        "xlsx": {
+          "name": "vi-vo-dich-bong-chuyen-quoc-gia_VI.xlsx",
+          "size": 8653
         }
       }
     },
