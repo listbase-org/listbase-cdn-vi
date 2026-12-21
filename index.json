@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-20T02:23:12.305Z",
-  "total_datasets": 690,
-  "total_records": 137486,
+  "generated": "2026-12-21T02:32:16.107Z",
+  "total_datasets": 691,
+  "total_records": 137520,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -6950,6 +6950,35 @@
         "xlsx": {
           "name": "vi-vo-opera-viet-nam_VI.xlsx",
           "size": 7888
+        }
+      }
+    },
+    {
+      "id": "vi-bi-thu-tinh-uy-thanh-uy",
+      "name": "Danh sách Bí thư Tỉnh ủy, Thành ủy các tỉnh, thành phố Việt Nam",
+      "category": "politics",
+      "record_count": 34,
+      "columns": [
+        "province_city",
+        "name_birth_year",
+        "party_position",
+        "state_position",
+        "previous_position",
+        "qualification",
+        "took_office",
+        "hometown"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/B%C3%AD_th%C6%B0_T%E1%BB%89nh_%E1%BB%A7y_%28Vi%E1%BB%87t_Nam%29",
+      "updated": "2026-12",
+      "size": 16923,
+      "files": {
+        "csv": {
+          "name": "vi-bi-thu-tinh-uy-thanh-uy_VI.csv",
+          "size": 7577
+        },
+        "xlsx": {
+          "name": "vi-bi-thu-tinh-uy-thanh-uy_VI.xlsx",
+          "size": 9727
         }
       }
     },

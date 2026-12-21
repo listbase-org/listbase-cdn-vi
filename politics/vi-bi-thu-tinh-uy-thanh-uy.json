@@ -1,0 +1,406 @@
+{
+  "id": "vi-bi-thu-tinh-uy-thanh-uy",
+  "name": "Danh sách Bí thư Tỉnh ủy, Thành ủy các tỉnh, thành phố Việt Nam",
+  "title": "Danh sách Bí thư Tỉnh ủy, Thành ủy các tỉnh, thành phố Việt Nam",
+  "description": "Các Bí thư Tỉnh ủy, Thành ủy đương nhiệm của các tỉnh, thành phố Việt Nam kèm năm sinh, chức vụ, trình độ chuyên môn, ngày nhậm chức và nguyên quán.",
+  "category": "politics",
+  "source": "https://vi.wikipedia.org/wiki/B%C3%AD_th%C6%B0_T%E1%BB%89nh_%E1%BB%A7y_%28Vi%E1%BB%87t_Nam%29",
+  "source_url": "https://vi.wikipedia.org/wiki/B%C3%AD_th%C6%B0_T%E1%BB%89nh_%E1%BB%A7y_%28Vi%E1%BB%87t_Nam%29",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "province_city",
+      "label": "Province City",
+      "type": "string"
+    },
+    {
+      "key": "name_birth_year",
+      "label": "Name Birth Year",
+      "type": "string"
+    },
+    {
+      "key": "party_position",
+      "label": "Party Position",
+      "type": "string"
+    },
+    {
+      "key": "state_position",
+      "label": "State Position",
+      "type": "string"
+    },
+    {
+      "key": "previous_position",
+      "label": "Previous Position",
+      "type": "string"
+    },
+    {
+      "key": "qualification",
+      "label": "Qualification",
+      "type": "string"
+    },
+    {
+      "key": "took_office",
+      "label": "Took Office",
+      "type": "string"
+    },
+    {
+      "key": "hometown",
+      "label": "Hometown",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "province_city": "An Giang",
+      "name_birth_year": "Lê Quang Tùng (1971)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh An Giang",
+      "previous_position": "Bí thư Thành uỷ Cần Thơ",
+      "qualification": "Tiến sĩ Quản lý Kinh tế",
+      "took_office": "25/7/2026",
+      "hometown": "Hà Tĩnh"
+    },
+    {
+      "province_city": "Bắc Ninh",
+      "name_birth_year": "Nguyễn Hồng Thái (1969)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Thứ trưởng Bộ Quốc phòng",
+      "qualification": "Cử nhân quân sự",
+      "took_office": "30/9/2025",
+      "hometown": "Hưng Yên"
+    },
+    {
+      "province_city": "Cà Mau",
+      "name_birth_year": "Nguyễn Hồ Hải (1977)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Cà Mau",
+      "previous_position": "Phó Bí thư Thường trực Thành ủy Thành phố Hồ Chí Minh",
+      "qualification": "Tiến sĩ Quản trị Kinh doanh",
+      "took_office": "18/1/2025",
+      "hometown": "Thành phố Hồ Chí Minh"
+    },
+    {
+      "province_city": "Cần Thơ",
+      "name_birth_year": "Đỗ Thanh Bình (1967)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội thành phố Cần Thơ",
+      "previous_position": "Bộ trưởng Bộ Nội vụ",
+      "qualification": "Thạc sĩ Kinh tế",
+      "took_office": "21/7/2026",
+      "hometown": "Cà Mau"
+    },
+    {
+      "province_city": "Cao Bằng",
+      "name_birth_year": "Phan Thăng An (1974)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Chủ tịch Hội đồng nhân dân tỉnh Cao Bằng",
+      "previous_position": "Phó Trưởng Ban Tổ chức Trung ương",
+      "qualification": "Tiến sĩ Kinh tế",
+      "took_office": "3/12/2025",
+      "hometown": "Đà Nẵng"
+    },
+    {
+      "province_city": "Đà Nẵng",
+      "name_birth_year": "Lê Ngọc Quang (1974)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội thành phố Đà Nẵng",
+      "previous_position": "Bí thư Tỉnh uỷ Quảng Trị",
+      "qualification": "Cử nhân Báo chí",
+      "took_office": "16/10/2025",
+      "hometown": "Thanh Hóa"
+    },
+    {
+      "province_city": "Đắk Lắk",
+      "name_birth_year": "Lương Nguyễn Minh Triết (1976)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Đắk Lắk",
+      "previous_position": "Bí thư Thành uỷ Đà Nẵng",
+      "qualification": "Thạc sĩ Quản trị Kinh doanh",
+      "took_office": "16/10/2025",
+      "hometown": "Đà Nẵng"
+    },
+    {
+      "province_city": "Điện Biên",
+      "name_birth_year": "Trần Tiến Dũng (1975)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Điện Biên",
+      "previous_position": "Phó Bí thư Tỉnh ủy Điện Biên",
+      "qualification": "Thạc sĩ Luật",
+      "took_office": "16/10/2025",
+      "hometown": "Ninh Bình"
+    },
+    {
+      "province_city": "Đồng Nai",
+      "name_birth_year": "Vũ Hồng Văn (1976)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội thành phố Đồng Nai",
+      "previous_position": "Phó Chủ nhiệm Ủy ban Kiểm tra Trung ương",
+      "qualification": "Tiến sĩ Luật",
+      "took_office": "25/1/2025",
+      "hometown": "Hưng Yên"
+    },
+    {
+      "province_city": "Đồng Tháp",
+      "name_birth_year": "Ngô Chí Cường (1967)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Chủ tịch Hội đồng nhân dân tỉnh Đồng Tháp",
+      "previous_position": "Bí thư Tỉnh ủy Vĩnh Long",
+      "qualification": "Cử nhân Kinh tế-chính trị",
+      "took_office": "1/10/2025",
+      "hometown": "Vĩnh Long"
+    },
+    {
+      "province_city": "Gia Lai",
+      "name_birth_year": "Thái Đại Ngọc (1966)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Phó Tổng Tham mưu trưởng Quân đội nhân dân Việt Nam",
+      "qualification": "Cử nhân quân sự",
+      "took_office": "3/10/2025",
+      "hometown": "Đà Nẵng"
+    },
+    {
+      "province_city": "Hà Tĩnh",
+      "name_birth_year": "Nguyễn Duy Lâm (1972)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Hà Tĩnh",
+      "previous_position": "Thứ trưởng Bộ Giao thông Vận tải",
+      "qualification": "Thạc sĩ Kỹ thuật",
+      "took_office": "24/2/2025",
+      "hometown": "Thái Nguyên"
+    },
+    {
+      "province_city": "Hà Nội",
+      "name_birth_year": "Trần Đức Thắng (1973)",
+      "party_position": "Ủy viên Bộ Chính trị",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội thành phố Hà Nội",
+      "previous_position": "Bộ trưởng Bộ Nông nghiệp và Môi trường",
+      "qualification": "Tiến sĩ Kinh tế",
+      "took_office": "8/4/2026",
+      "hometown": "Phú Thọ"
+    },
+    {
+      "province_city": "Thành phố Hồ Chí Minh",
+      "name_birth_year": "Trần Lưu Quang (1967)",
+      "party_position": "Ủy viên Bộ Chính trị",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội Thành phố Hồ Chí Minh",
+      "previous_position": "Trưởng ban Chính sách, chiến lược Trung ương",
+      "qualification": "Thạc sĩ Quản lý công",
+      "took_office": "25/8/2025",
+      "hometown": "Tây Ninh"
+    },
+    {
+      "province_city": "Hải Phòng",
+      "name_birth_year": "Lê Ngọc Châu (1972)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội thành phố Hải Phòng",
+      "previous_position": "Chủ tịch UBND thành phố Hải Phòng",
+      "qualification": "Tiến sĩ Luật",
+      "took_office": "10/4/2026",
+      "hometown": "Hà Nội"
+    },
+    {
+      "province_city": "Huế",
+      "name_birth_year": "Nguyễn Đình Trung (1973)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội thành phố Huế",
+      "previous_position": "Bí thư Tỉnh uỷ Đắk Lắk",
+      "qualification": "Thạc sỹ Hành chính công",
+      "took_office": "17/10/2025",
+      "hometown": "Nghệ An"
+    },
+    {
+      "province_city": "Hưng Yên",
+      "name_birth_year": "Phạm Quang Ngọc (1973)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Chủ tịch UBND tỉnh Hưng Yên",
+      "qualification": "Tiến sĩ Nông nghiệp",
+      "took_office": "9/4/2026",
+      "hometown": "Ninh Bình"
+    },
+    {
+      "province_city": "Khánh Hòa",
+      "name_birth_year": "Trần Phong (1974)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Chủ tịch UBND tỉnh Khánh Hòa",
+      "qualification": "Thạc sĩ Kinh tế",
+      "took_office": "27/3/2026",
+      "hometown": "Quảng Trị"
+    },
+    {
+      "province_city": "Lai Châu",
+      "name_birth_year": "Lê Minh Ngân (1969)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Chủ tịch Hội đồng nhân dân tỉnh Lai Châu",
+      "previous_position": "Phó Bí thư Thường trực Tỉnh ủy Lai Châu",
+      "qualification": "Thạc sĩ Kinh tế",
+      "took_office": "19/9/2025",
+      "hometown": "Quảng Trị"
+    },
+    {
+      "province_city": "Lạng Sơn",
+      "name_birth_year": "Hoàng Quốc Khánh (1969)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Bí thư Tỉnh ủy Sơn La",
+      "qualification": "Tiến sĩ Kinh tế",
+      "took_office": "15/10/2025",
+      "hometown": "Sơn La"
+    },
+    {
+      "province_city": "Lào Cai",
+      "name_birth_year": "Dương Quốc Huy (1974)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Phó Tổng Thanh tra Chính phủ",
+      "qualification": "Thạc sĩ Luật",
+      "took_office": "28/2/2026",
+      "hometown": "Hưng Yên"
+    },
+    {
+      "province_city": "Lâm Đồng",
+      "name_birth_year": "Y Thanh Hà Niê Kđăm (1973)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Lâm Đồng",
+      "previous_position": "Chủ tịch Hội đồng Dân tộc Quốc hội",
+      "qualification": "Thạc sĩ Quản lý công",
+      "took_office": "28/4/2025",
+      "hometown": "Đắk Lắk"
+    },
+    {
+      "province_city": "Nghệ An",
+      "name_birth_year": "Nguyễn Khắc Thận (1974)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Nghệ An",
+      "previous_position": "Chủ tịch UBND tỉnh Hưng Yên",
+      "qualification": "Thạc sỹ Quản lý Kinh tế",
+      "took_office": "11/11/2025",
+      "hometown": "Hưng Yên"
+    },
+    {
+      "province_city": "Ninh Bình",
+      "name_birth_year": "Trần Huy Tuấn (1974)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Chủ tịch UBND tỉnh Ninh Bình",
+      "qualification": "Thạc sĩ Kinh tế",
+      "took_office": "2/3/2026",
+      "hometown": "Lào Cai"
+    },
+    {
+      "province_city": "Phú Thọ",
+      "name_birth_year": "Phạm Đại Dương (1974)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Phú Thọ",
+      "previous_position": "Phó Trưởng Ban Chính sách, Chiến lược Trung ương",
+      "qualification": "Thạc sĩ Quản lý khoa học - công nghệ",
+      "took_office": "9/1/2026",
+      "hometown": "Hà Nội"
+    },
+    {
+      "province_city": "Quảng Ngãi",
+      "name_birth_year": "Hồ Văn Niên (1975)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Thứ trưởng Thường trực Bộ Dân tộc và Tôn giáo",
+      "qualification": "Cử nhân luật",
+      "took_office": "2/10/2025",
+      "hometown": "Gia Lai"
+    },
+    {
+      "province_city": "Quảng Ninh",
+      "name_birth_year": "Quản Minh Cường (1969)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Quảng Ninh",
+      "previous_position": "Bí thư Tỉnh uỷ Cao Bằng",
+      "qualification": "Tiến sĩ Luật",
+      "took_office": "3/12/2025",
+      "hometown": "Hưng Yên"
+    },
+    {
+      "province_city": "Quảng Trị",
+      "name_birth_year": "Vương Quốc Tuấn (1977)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Chủ tịch UBND tỉnh Thái Nguyên",
+      "qualification": "Tiến sĩ Quản trị Kinh doanh",
+      "took_office": "21/9/2026",
+      "hometown": "Bắc Ninh"
+    },
+    {
+      "province_city": "Sơn La",
+      "name_birth_year": "Hoàng Văn Nghiệm (1968)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Sơn La",
+      "previous_position": "Bí thư Tỉnh ủy Lạng Sơn",
+      "qualification": "Tiến sĩ Quản trị Kinh doanh",
+      "took_office": "15/10/2025",
+      "hometown": "Lạng Sơn"
+    },
+    {
+      "province_city": "Tây Ninh",
+      "name_birth_year": "Nguyễn Văn Quyết (1972)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Bí thư Tỉnh ủy Long An",
+      "qualification": "Thạc sĩ Xây dựng Đảng và chính quyền Nhà nước",
+      "took_office": "1/7/2025",
+      "hometown": "Ninh Bình"
+    },
+    {
+      "province_city": "Thái Nguyên",
+      "name_birth_year": "Trịnh Xuân Trường (1977)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Bí thư Tỉnh ủy Lào Cai",
+      "qualification": "Thạc sĩ Quản lý đô thị và công trình",
+      "took_office": "29/9/2025",
+      "hometown": "Ninh Bình"
+    },
+    {
+      "province_city": "Thanh Hóa",
+      "name_birth_year": "Lê Đức Thái (1967)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Thanh Hóa",
+      "previous_position": "Thứ trưởng Bộ Quốc phòng",
+      "qualification": "Cựu Quân nhân",
+      "took_office": "13/4/2026",
+      "hometown": "Quảng Ninh"
+    },
+    {
+      "province_city": "Tuyên Quang",
+      "name_birth_year": "Hầu A Lềnh (1973)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "",
+      "previous_position": "Bí thư Tỉnh ủy Hà Giang",
+      "qualification": "Thạc sĩ khoa học nông nghiệp",
+      "took_office": "1/7/2025",
+      "hometown": "Lào Cai"
+    },
+    {
+      "province_city": "Vĩnh Long",
+      "name_birth_year": "Trần Văn Lâu (1970)",
+      "party_position": "Ủy viên Trung ương Đảng",
+      "state_position": "Trưởng đoàn Đại biểu Quốc hội tỉnh Vĩnh Long",
+      "previous_position": "Chủ tịch UBND Thành phố Cần Thơ",
+      "qualification": "Thạc sĩ Xây dựng Đảng và Chính quyền Nhà nước",
+      "took_office": "3/10/2025",
+      "hometown": "Cần Thơ"
+    }
+  ],
+  "meta": {
+    "title": "Danh sách Bí thư Tỉnh ủy, Thành ủy các tỉnh, thành phố Việt Nam - Free Download",
+    "description": "Các Bí thư Tỉnh ủy, Thành ủy đương nhiệm của các tỉnh, thành phố Việt Nam kèm năm sinh, chức vụ, trình độ chuyên môn, ngày nhậm chức và nguyên quán. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách Bí thư Tỉnh ủy, Thành ủy các tỉnh, thành phố Việt Nam | ListBase",
+    "seo_description": "Download Danh sách Bí thư Tỉnh ủy, Thành ủy các tỉnh, thành phố Việt Nam — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/B%C3%AD_th%C6%B0_T%E1%BB%89nh_%E1%BB%A7y_%28Vi%E1%BB%87t_Nam%29"
+    ]
+  }
+}
