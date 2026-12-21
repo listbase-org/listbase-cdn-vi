@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-21T02:32:16.107Z",
-  "total_datasets": 691,
-  "total_records": 137520,
+  "generated": "2026-12-21T02:32:27.112Z",
+  "total_datasets": 692,
+  "total_records": 137653,
   "categories": [
     {
       "id": "agriculture",
@@ -66,7 +66,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "reference",
@@ -7125,6 +7125,35 @@
         "xlsx": {
           "name": "vi-chu-tich-quoc-hoi_VI.xlsx",
           "size": 8425
+        }
+      }
+    },
+    {
+      "id": "vi-chu-tich-ubnd-cap-tinh-2021-2026",
+      "name": "Chủ tịch Ủy ban nhân dân cấp tỉnh Việt Nam nhiệm kỳ 2021–2026",
+      "category": "politics",
+      "record_count": 133,
+      "columns": [
+        "province_city",
+        "chairperson",
+        "birth_year",
+        "hometown",
+        "took_office",
+        "ended",
+        "concurrent_positions",
+        "previous_position"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_Ch%E1%BB%A7_t%E1%BB%8Bch_%E1%BB%A6y_ban_nh%C3%A2n_d%C3%A2n_c%E1%BA%A5p_t%E1%BB%89nh_Vi%E1%BB%87t_Nam_nhi%E1%BB%87m_k%E1%BB%B3_2021%E2%80%932026",
+      "updated": "2026-12",
+      "size": 57385,
+      "files": {
+        "csv": {
+          "name": "vi-chu-tich-ubnd-cap-tinh-2021-2026_VI.csv",
+          "size": 28778
+        },
+        "xlsx": {
+          "name": "vi-chu-tich-ubnd-cap-tinh-2021-2026_VI.xlsx",
+          "size": 15173
         }
       }
     },
