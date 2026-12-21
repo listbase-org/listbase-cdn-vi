@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-21T02:32:27.112Z",
-  "total_datasets": 692,
-  "total_records": 137653,
+  "generated": "2026-12-21T02:32:38.430Z",
+  "total_datasets": 693,
+  "total_records": 137739,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "environment",
@@ -1927,6 +1927,32 @@
         "xlsx": {
           "name": "vi-truong-trung-cap_VI.xlsx",
           "size": 13714
+        }
+      }
+    },
+    {
+      "id": "vi-cuoc-thi-sac-dep-tai-viet-nam",
+      "name": "Danh sách các cuộc thi sắc đẹp tại Việt Nam",
+      "category": "entertainment",
+      "record_count": 86,
+      "columns": [
+        "contest",
+        "years",
+        "note",
+        "group",
+        "subgroup"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_cu%E1%BB%99c_thi_s%E1%BA%AFc_%C4%91%E1%BA%B9p_t%E1%BA%A1i_Vi%E1%BB%87t_Nam",
+      "updated": "2026-12",
+      "size": 16897,
+      "files": {
+        "csv": {
+          "name": "vi-cuoc-thi-sac-dep-tai-viet-nam_VI.csv",
+          "size": 6648
+        },
+        "xlsx": {
+          "name": "vi-cuoc-thi-sac-dep-tai-viet-nam_VI.xlsx",
+          "size": 9605
         }
       }
     },
