@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-22T02:25:39.961Z",
-  "total_datasets": 695,
-  "total_records": 137816,
+  "generated": "2026-12-22T02:25:44.062Z",
+  "total_datasets": 696,
+  "total_records": 137846,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "politics",
@@ -6945,6 +6945,29 @@
         "xlsx": {
           "name": "vi-lan-song-xanh-ca-si-ky-luc_VI.xlsx",
           "size": 7128
+        }
+      }
+    },
+    {
+      "id": "vi-nhac-cu-viet-nam",
+      "name": "Nhạc cụ truyền thống Việt Nam theo họ",
+      "category": "music",
+      "record_count": 30,
+      "columns": [
+        "family",
+        "instrument"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Nhạc_cụ_Việt_Nam",
+      "updated": "2026-12",
+      "size": 3936,
+      "files": {
+        "csv": {
+          "name": "vi-nhac-cu-viet-nam_VI.csv",
+          "size": 980
+        },
+        "xlsx": {
+          "name": "vi-nhac-cu-viet-nam_VI.xlsx",
+          "size": 7297
         }
       }
     },
