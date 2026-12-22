@@ -1,0 +1,436 @@
+{
+  "id": "vi-khu-du-tru-thien-nhien",
+  "name": "Danh sách khu dự trữ thiên nhiên của Việt Nam",
+  "title": "Danh sách khu dự trữ thiên nhiên của Việt Nam",
+  "description": "Các khu dự trữ thiên nhiên của Việt Nam theo vùng, kèm năm thành lập, diện tích (ha) và địa điểm.",
+  "category": "environment",
+  "source": "https://vi.wikipedia.org/wiki/Danh_sách_khu_bảo_tồn_thiên_nhiên_của_Việt_Nam",
+  "source_url": "https://vi.wikipedia.org/wiki/Danh_sách_khu_bảo_tồn_thiên_nhiên_của_Việt_Nam",
+  "updated": "2026-12",
+  "record_count": 55,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "established",
+      "label": "Established",
+      "type": "number"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Đồng Sơn – Kỳ Thượng",
+      "established": "2002",
+      "area_ha": "15.594",
+      "location": "Quảng Ninh"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Tây Yên Tử",
+      "established": "2002",
+      "area_ha": "16.466",
+      "location": "Bắc Ninh"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Hữu Liên",
+      "established": "",
+      "area_ha": "8.293",
+      "location": "Lạng Sơn"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Kim Hỷ",
+      "established": "2003",
+      "area_ha": "14.772",
+      "location": "Thái Nguyên"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Thần Sa – Phượng Hoàng",
+      "established": "2021",
+      "area_ha": "18.705",
+      "location": "Thái Nguyên"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Chạm Chu",
+      "established": "2001",
+      "area_ha": "15.902",
+      "location": "Tuyên Quang"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Na Hang",
+      "established": "1994",
+      "area_ha": "22.402",
+      "location": "Tuyên Quang"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Bắc Mê",
+      "established": "1994",
+      "area_ha": "27.800",
+      "location": "Tuyên Quang"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Bát Đại Sơn",
+      "established": "2000",
+      "area_ha": "10.684",
+      "location": "Tuyên Quang"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Phong Quang",
+      "established": "1998",
+      "area_ha": "8.356",
+      "location": "Tuyên Quang"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Tây Côn Lĩnh",
+      "established": "2002",
+      "area_ha": "15.012",
+      "location": "Tuyên Quang"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Văn Bàn",
+      "established": "2007",
+      "area_ha": "24.939",
+      "location": "Lào Cai"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Mường Tè",
+      "established": "2026 – 2035",
+      "area_ha": "30.440",
+      "location": "Lai Châu"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Mường Nhé",
+      "established": "1976",
+      "area_ha": "45.581",
+      "location": "Điện Biên"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Copia",
+      "established": "2002",
+      "area_ha": "19.745",
+      "location": "Sơn La"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Sốp Cộp",
+      "established": "2002",
+      "area_ha": "16.928",
+      "location": "Sơn La"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Mường La",
+      "established": "2016",
+      "area_ha": "17.892",
+      "location": "Sơn La"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Tà Xùa",
+      "established": "2003",
+      "area_ha": "17,650",
+      "location": "Sơn La"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Xuân Nha",
+      "established": "2002",
+      "area_ha": "18.268",
+      "location": "Sơn La"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Nà Hẩu",
+      "established": "2006",
+      "area_ha": "16.950",
+      "location": "Lào Cai"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Hang Kia – Pà Cò",
+      "established": "2000",
+      "area_ha": "7.091",
+      "location": "Phú Thọ"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Ngọc Sơn – Ngổ Luông",
+      "established": "2004",
+      "area_ha": "15.106",
+      "location": "Phú Thọ"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Phu Canh",
+      "established": "",
+      "area_ha": "5.647",
+      "location": "Phú Thọ"
+    },
+    {
+      "region": "Trung du và miền núi phía Bắc",
+      "name": "Thượng Tiến",
+      "established": "",
+      "area_ha": "6.272",
+      "location": "Phú Thọ"
+    },
+    {
+      "region": "Đồng bằng Bắc Bộ",
+      "name": "Tiền Hải",
+      "established": "2014",
+      "area_ha": "12.500",
+      "location": "Hưng Yên"
+    },
+    {
+      "region": "Đồng bằng Bắc Bộ",
+      "name": "Vân Long",
+      "established": "2001",
+      "area_ha": "3.500",
+      "location": "Ninh Bình"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Pù Hu",
+      "established": "1999",
+      "area_ha": "28.476",
+      "location": "Thanh Hóa"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Pù Luông",
+      "established": "1999",
+      "area_ha": "17.662",
+      "location": "Thanh Hóa"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Pù Hoạt",
+      "established": "2013",
+      "area_ha": "85.761",
+      "location": "Nghệ An"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Pù Huống",
+      "established": "2001",
+      "area_ha": "49.806",
+      "location": "Nghệ An"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Kẻ Gỗ",
+      "established": "1996",
+      "area_ha": "24.801",
+      "location": "Hà Tĩnh"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Bắc Hướng Hóa",
+      "established": "2010",
+      "area_ha": "23.457",
+      "location": "Quảng Trị"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Đakrông",
+      "established": "2001",
+      "area_ha": "37.841",
+      "location": "Quảng Trị"
+    },
+    {
+      "region": "Bắc Trung Bộ",
+      "name": "Phong Điền",
+      "established": "2002",
+      "area_ha": "41.433",
+      "location": "Huế"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Bà Nà – Núi Chúa",
+      "established": "",
+      "area_ha": "32.959",
+      "location": "Đà Nẵng"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Ngọc Linh",
+      "established": "",
+      "area_ha": "17.576",
+      "location": "Đà Nẵng"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Sơn Trà",
+      "established": "",
+      "area_ha": "3.871",
+      "location": "Đà Nẵng"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Ngọc Linh",
+      "established": "2002",
+      "area_ha": "38.109",
+      "location": "Quảng Ngãi"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Ea Sô",
+      "established": "1999",
+      "area_ha": "26.848",
+      "location": "Đắk Lắk"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Nam Kar",
+      "established": "1991",
+      "area_ha": "21.912",
+      "location": "Đắk Lắk"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Krông Trai",
+      "established": "1986",
+      "area_ha": "22.290",
+      "location": "Đắk Lắk"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "An Toàn",
+      "established": "2013",
+      "area_ha": "22.450",
+      "location": "Gia Lai"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Kon Chư Răng",
+      "established": "1986",
+      "area_ha": "15.900",
+      "location": "Gia Lai"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Hòn Bà",
+      "established": "2005",
+      "area_ha": "19.286",
+      "location": "Khánh Hòa"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Vịnh Nha Trang",
+      "established": "2001",
+      "area_ha": "16.000",
+      "location": "Khánh Hòa"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Rạn Trào",
+      "established": "2002",
+      "area_ha": "89",
+      "location": "Khánh Hòa"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Núi Ông",
+      "established": "1992",
+      "area_ha": "24.355",
+      "location": "Lâm Đồng"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Tà Kóu",
+      "established": "1996",
+      "area_ha": "11.886",
+      "location": "Lâm Đồng"
+    },
+    {
+      "region": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "name": "Nam Nung",
+      "established": "1996",
+      "area_ha": "12.307",
+      "location": "Lâm Đồng"
+    },
+    {
+      "region": "Đông Nam Bộ",
+      "name": "Bình Châu – Phước Bửu",
+      "established": "1986",
+      "area_ha": "10.537",
+      "location": "Thành phố Hồ Chí Minh"
+    },
+    {
+      "region": "Đông Nam Bộ",
+      "name": "Đồng Nai",
+      "established": "2003",
+      "area_ha": "100.535",
+      "location": "Đồng Nai"
+    },
+    {
+      "region": "Đông Nam Bộ",
+      "name": "Láng Sen",
+      "established": "1994",
+      "area_ha": "5.030",
+      "location": "Tây Ninh"
+    },
+    {
+      "region": "Tây Nam Bộ",
+      "name": "Thạnh Phú",
+      "established": "1998",
+      "area_ha": "2.584",
+      "location": "Vĩnh Long"
+    },
+    {
+      "region": "Tây Nam Bộ",
+      "name": "Ấp Canh Điền",
+      "established": "",
+      "area_ha": "363",
+      "location": "Cà Mau"
+    },
+    {
+      "region": "Tây Nam Bộ",
+      "name": "Hòn Chông",
+      "established": "",
+      "area_ha": "965",
+      "location": "An Giang"
+    }
+  ],
+  "meta": {
+    "title": "Danh sách khu dự trữ thiên nhiên của Việt Nam - Free Download",
+    "description": "Các khu dự trữ thiên nhiên của Việt Nam theo vùng, kèm năm thành lập, diện tích (ha) và địa điểm. Contains 55 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách khu dự trữ thiên nhiên của Việt Nam | ListBase",
+    "seo_description": "Download Danh sách khu dự trữ thiên nhiên của Việt Nam — 55 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 55 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Danh_sách_khu_bảo_tồn_thiên_nhiên_của_Việt_Nam"
+    ]
+  }
+}
