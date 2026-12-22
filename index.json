@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-21T02:32:38.430Z",
-  "total_datasets": 693,
-  "total_records": 137739,
+  "generated": "2026-12-22T02:25:36.337Z",
+  "total_datasets": 694,
+  "total_records": 137761,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "law",
@@ -5979,6 +5979,30 @@
         "xlsx": {
           "name": "lang-pinyin-table_VI.xlsx",
           "size": 32137
+        }
+      }
+    },
+    {
+      "id": "vi-dai-tu-theo-phuong-ngu",
+      "name": "Đại từ tiếng Việt theo các vùng phương ngữ",
+      "category": "language",
+      "record_count": 22,
+      "columns": [
+        "northern",
+        "central",
+        "southern"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Phương_ngữ_tiếng_Việt",
+      "updated": "2026-12",
+      "size": 4685,
+      "files": {
+        "csv": {
+          "name": "vi-dai-tu-theo-phuong-ngu_VI.csv",
+          "size": 1547
+        },
+        "xlsx": {
+          "name": "vi-dai-tu-theo-phuong-ngu_VI.xlsx",
+          "size": 7577
         }
       }
     },
