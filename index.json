@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-23T02:34:55.533Z",
-  "total_datasets": 697,
-  "total_records": 138146,
+  "generated": "2026-12-23T02:35:05.057Z",
+  "total_datasets": 698,
+  "total_records": 138277,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "language",
@@ -5804,6 +5804,29 @@
         "xlsx": {
           "name": "vi-tinh-thanh-2019_VI.xlsx",
           "size": 9358
+        }
+      }
+    },
+    {
+      "id": "vi-tran-danh-lich-su",
+      "name": "Danh sách trận đánh trong lịch sử Việt Nam",
+      "category": "history",
+      "record_count": 131,
+      "columns": [
+        "su_kien",
+        "giai_doan"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_trận_đánh_trong_lịch_sử_Việt_Nam",
+      "updated": "2026-12",
+      "size": 16752,
+      "files": {
+        "csv": {
+          "name": "vi-tran-danh-lich-su_VI.csv",
+          "size": 8640
+        },
+        "xlsx": {
+          "name": "vi-tran-danh-lich-su_VI.xlsx",
+          "size": 10113
         }
       }
     },
