@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-23T02:35:05.057Z",
-  "total_datasets": 698,
-  "total_records": 138277,
+  "generated": "2026-12-23T02:35:14.405Z",
+  "total_datasets": 699,
+  "total_records": 138322,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "tech",
@@ -16454,6 +16454,32 @@
         "xlsx": {
           "name": "vi-chung-ket-cup-quoc-gia_VI.xlsx",
           "size": 8659
+        }
+      }
+    },
+    {
+      "id": "vi-co-vua-vo-dich-quoc-gia",
+      "name": "Giải vô địch cờ vua Việt Nam — nhà vô địch qua các năm",
+      "category": "sports",
+      "record_count": 45,
+      "columns": [
+        "nam",
+        "dia_diem",
+        "vo_dich_nam",
+        "vo_dich_nu",
+        "the_thuc"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Giải_vô_địch_cờ_vua_Việt_Nam",
+      "updated": "2026-12",
+      "size": 12133,
+      "files": {
+        "csv": {
+          "name": "vi-co-vua-vo-dich-quoc-gia_VI.csv",
+          "size": 5447
+        },
+        "xlsx": {
+          "name": "vi-co-vua-vo-dich-quoc-gia_VI.xlsx",
+          "size": 8960
         }
       }
     },
