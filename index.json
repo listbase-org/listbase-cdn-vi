@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-22T02:25:44.062Z",
-  "total_datasets": 696,
-  "total_records": 137846,
+  "generated": "2026-12-23T02:34:55.533Z",
+  "total_datasets": 697,
+  "total_records": 138146,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 3
+      "dataset_count": 4
     },
     {
       "id": "music",
@@ -6678,6 +6678,35 @@
         "xlsx": {
           "name": "math-laplace-transform_VI.xlsx",
           "size": 8622
+        }
+      }
+    },
+    {
+      "id": "vi-imo-thi-sinh",
+      "name": "Việt Nam tại Olympic Toán học Quốc tế (IMO) — thí sinh và thành tích",
+      "category": "math",
+      "record_count": 300,
+      "columns": [
+        "ky_imo",
+        "dia_diem",
+        "thi_sinh",
+        "truong",
+        "giai_thuong",
+        "diem_so",
+        "hang",
+        "xep_hang_doan"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Việt_Nam_tại_Olympic_Toán_học_Quốc_tế",
+      "updated": "2026-12",
+      "size": 95608,
+      "files": {
+        "csv": {
+          "name": "vi-imo-thi-sinh_VI.csv",
+          "size": 44368
+        },
+        "xlsx": {
+          "name": "vi-imo-thi-sinh_VI.xlsx",
+          "size": 21930
         }
       }
     },
