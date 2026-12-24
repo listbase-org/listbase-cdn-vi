@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-24T02:18:10.155Z",
-  "total_datasets": 701,
-  "total_records": 140243,
+  "generated": "2026-12-24T02:18:19.563Z",
+  "total_datasets": 702,
+  "total_records": 140336,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "geography",
@@ -3432,6 +3432,31 @@
         "xlsx": {
           "name": "vi-dac-san-am-thuc-hue_VI.xlsx",
           "size": 9654
+        }
+      }
+    },
+    {
+      "id": "vi-dac-san-theo-tinh-thanh",
+      "name": "Đặc sản Việt Nam theo tỉnh, thành phố",
+      "category": "food",
+      "record_count": 93,
+      "columns": [
+        "dac_san",
+        "phan_biet",
+        "tinh_thanh",
+        "bai_wikipedia"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Thể_loại:Đặc_sản_Việt_Nam",
+      "updated": "2026-12",
+      "size": 16052,
+      "files": {
+        "csv": {
+          "name": "vi-dac-san-theo-tinh-thanh_VI.csv",
+          "size": 5422
+        },
+        "xlsx": {
+          "name": "vi-dac-san-theo-tinh-thanh_VI.xlsx",
+          "size": 9676
         }
       }
     },

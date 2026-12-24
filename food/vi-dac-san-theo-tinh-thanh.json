@@ -1,0 +1,604 @@
+{
+  "id": "vi-dac-san-theo-tinh-thanh",
+  "name": "Đặc sản Việt Nam theo tỉnh, thành phố",
+  "title": "Đặc sản Việt Nam theo tỉnh, thành phố",
+  "description": "Các đặc sản của Việt Nam và tỉnh, thành phố gắn với đặc sản đó, tổng hợp từ các thể loại \"Đặc sản\" theo địa phương trên Wikipedia tiếng Việt.",
+  "category": "food",
+  "source": "https://vi.wikipedia.org/wiki/Thể_loại:Đặc_sản_Việt_Nam",
+  "source_url": "https://vi.wikipedia.org/wiki/Thể_loại:Đặc_sản_Việt_Nam",
+  "updated": "2026-12",
+  "record_count": 93,
+  "columns": [
+    {
+      "key": "dac_san",
+      "label": "Dac San",
+      "type": "string"
+    },
+    {
+      "key": "phan_biet",
+      "label": "Phan Biet",
+      "type": "string"
+    },
+    {
+      "key": "tinh_thanh",
+      "label": "Tinh Thanh",
+      "type": "string"
+    },
+    {
+      "key": "bai_wikipedia",
+      "label": "Bai Wikipedia",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dac_san": "Bào ngư Bạch Long Vĩ",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Bào ngư Bạch Long Vĩ"
+    },
+    {
+      "dac_san": "Bánh cống",
+      "phan_biet": "",
+      "tinh_thanh": "Cần Thơ",
+      "bai_wikipedia": "Bánh cống"
+    },
+    {
+      "dac_san": "Bánh nhãn",
+      "phan_biet": "",
+      "tinh_thanh": "Ninh Bình",
+      "bai_wikipedia": "Bánh nhãn"
+    },
+    {
+      "dac_san": "Bánh pía",
+      "phan_biet": "",
+      "tinh_thanh": "Cần Thơ",
+      "bai_wikipedia": "Bánh pía"
+    },
+    {
+      "dac_san": "Bánh tằm bì",
+      "phan_biet": "",
+      "tinh_thanh": "Đồng Tháp",
+      "bai_wikipedia": "Bánh tằm bì"
+    },
+    {
+      "dac_san": "Bún bò Huế",
+      "phan_biet": "",
+      "tinh_thanh": "Huế",
+      "bai_wikipedia": "Bún bò Huế"
+    },
+    {
+      "dac_san": "Bún chả cá",
+      "phan_biet": "",
+      "tinh_thanh": "Khánh Hòa",
+      "bai_wikipedia": "Bún chả cá"
+    },
+    {
+      "dac_san": "Bún Mạch Tràng",
+      "phan_biet": "",
+      "tinh_thanh": "Hà Nội",
+      "bai_wikipedia": "Bún Mạch Tràng"
+    },
+    {
+      "dac_san": "Bún sứa",
+      "phan_biet": "",
+      "tinh_thanh": "Khánh Hòa",
+      "bai_wikipedia": "Bún sứa"
+    },
+    {
+      "dac_san": "Bưởi da xanh",
+      "phan_biet": "",
+      "tinh_thanh": "Vĩnh Long",
+      "bai_wikipedia": "Bưởi da xanh"
+    },
+    {
+      "dac_san": "Bưởi Luận Văn",
+      "phan_biet": "",
+      "tinh_thanh": "Thanh Hóa",
+      "bai_wikipedia": "Bưởi Luận Văn"
+    },
+    {
+      "dac_san": "Bưởi Lâm Động",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Bưởi Lâm Động"
+    },
+    {
+      "dac_san": "Bưởi Năm Roi",
+      "phan_biet": "",
+      "tinh_thanh": "Vĩnh Long",
+      "bai_wikipedia": "Bưởi Năm Roi"
+    },
+    {
+      "dac_san": "Bưởi Phúc Trạch",
+      "phan_biet": "",
+      "tinh_thanh": "Hà Tĩnh",
+      "bai_wikipedia": "Bưởi Phúc Trạch"
+    },
+    {
+      "dac_san": "Bưởi Thanh Hồng",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Bưởi Thanh Hồng"
+    },
+    {
+      "dac_san": "Bưởi Đoan Hùng",
+      "phan_biet": "",
+      "tinh_thanh": "Phú Thọ",
+      "bai_wikipedia": "Bưởi Đoan Hùng"
+    },
+    {
+      "dac_san": "Cam bù",
+      "phan_biet": "",
+      "tinh_thanh": "Hà Tĩnh",
+      "bai_wikipedia": "Cam bù"
+    },
+    {
+      "dac_san": "Cam sành",
+      "phan_biet": "",
+      "tinh_thanh": "Đồng Tháp; Lào Cai; Tuyên Quang; Vĩnh Long",
+      "bai_wikipedia": "Cam sành"
+    },
+    {
+      "dac_san": "Cam xã Đoài",
+      "phan_biet": "",
+      "tinh_thanh": "Nghệ An",
+      "bai_wikipedia": "Cam xã Đoài"
+    },
+    {
+      "dac_san": "Cam Đồng Dụ",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Cam Đồng Dụ"
+    },
+    {
+      "dac_san": "Cao lầu",
+      "phan_biet": "",
+      "tinh_thanh": "Đà Nẵng",
+      "bai_wikipedia": "Cao lầu"
+    },
+    {
+      "dac_san": "Chuối ngự",
+      "phan_biet": "",
+      "tinh_thanh": "Ninh Bình",
+      "bai_wikipedia": "Chuối ngự"
+    },
+    {
+      "dac_san": "Chuối tiêu hồng Khoái Châu",
+      "phan_biet": "",
+      "tinh_thanh": "Hưng Yên",
+      "bai_wikipedia": "Chuối tiêu hồng Khoái Châu"
+    },
+    {
+      "dac_san": "Chuối tá quạ",
+      "phan_biet": "",
+      "tinh_thanh": "Vĩnh Long",
+      "bai_wikipedia": "Chuối tá quạ"
+    },
+    {
+      "dac_san": "Chè tuyết Suối Giàng",
+      "phan_biet": "",
+      "tinh_thanh": "Lào Cai",
+      "bai_wikipedia": "Chè tuyết Suối Giàng"
+    },
+    {
+      "dac_san": "Cá rô Tổng Trường",
+      "phan_biet": "",
+      "tinh_thanh": "Ninh Bình",
+      "bai_wikipedia": "Cá rô Tổng Trường"
+    },
+    {
+      "dac_san": "Cá tràu tiến vua",
+      "phan_biet": "",
+      "tinh_thanh": "Ninh Bình",
+      "bai_wikipedia": "Cá tràu tiến vua"
+    },
+    {
+      "dac_san": "Cơm hến",
+      "phan_biet": "",
+      "tinh_thanh": "Huế",
+      "bai_wikipedia": "Cơm hến"
+    },
+    {
+      "dac_san": "Cốm làng Vòng",
+      "phan_biet": "",
+      "tinh_thanh": "Hà Nội",
+      "bai_wikipedia": "Cốm làng Vòng"
+    },
+    {
+      "dac_san": "Dâu Hạ Châu",
+      "phan_biet": "",
+      "tinh_thanh": "Cần Thơ",
+      "bai_wikipedia": "Dâu Hạ Châu"
+    },
+    {
+      "dac_san": "Dê núi Cát Bà",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Dê núi Cát Bà"
+    },
+    {
+      "dac_san": "Dê núi Ninh Bình",
+      "phan_biet": "",
+      "tinh_thanh": "Ninh Bình",
+      "bai_wikipedia": "Dê núi Ninh Bình"
+    },
+    {
+      "dac_san": "Dưa chuột Kỳ Sơn",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Dưa chuột Kỳ Sơn"
+    },
+    {
+      "dac_san": "Dưa Tân Hưng",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Dưa Tân Hưng"
+    },
+    {
+      "dac_san": "Dừa sáp",
+      "phan_biet": "",
+      "tinh_thanh": "Vĩnh Long",
+      "bai_wikipedia": "Dừa sáp"
+    },
+    {
+      "dac_san": "Gà Liên Minh",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Gà Liên Minh"
+    },
+    {
+      "dac_san": "Gà Mía",
+      "phan_biet": "",
+      "tinh_thanh": "Hà Nội",
+      "bai_wikipedia": "Gà Mía"
+    },
+    {
+      "dac_san": "Gà ri",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Gà ri"
+    },
+    {
+      "dac_san": "Gà Tò",
+      "phan_biet": "",
+      "tinh_thanh": "Hưng Yên",
+      "bai_wikipedia": "Gà Tò"
+    },
+    {
+      "dac_san": "Gà Đông Tảo",
+      "phan_biet": "",
+      "tinh_thanh": "Hưng Yên",
+      "bai_wikipedia": "Gà Đông Tảo"
+    },
+    {
+      "dac_san": "Gạo nàng thơm Chợ Đào",
+      "phan_biet": "",
+      "tinh_thanh": "Tây Ninh",
+      "bai_wikipedia": "Gạo nàng thơm Chợ Đào"
+    },
+    {
+      "dac_san": "Hồng xiêm Thanh Hà",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Hồng xiêm Thanh Hà"
+    },
+    {
+      "dac_san": "Khoai sọ Mùn Ốc",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Khoai sọ Mùn Ốc"
+    },
+    {
+      "dac_san": "Khóm Cầu Đúc",
+      "phan_biet": "",
+      "tinh_thanh": "Hậu Giang",
+      "bai_wikipedia": "Khóm Cầu Đúc"
+    },
+    {
+      "dac_san": "Khẩu Phái",
+      "phan_biet": "",
+      "tinh_thanh": "Tuyên Quang",
+      "bai_wikipedia": "Khẩu Phái"
+    },
+    {
+      "dac_san": "Kẹo Cu Đơ",
+      "phan_biet": "",
+      "tinh_thanh": "Hà Tĩnh",
+      "bai_wikipedia": "Kẹo Cu Đơ"
+    },
+    {
+      "dac_san": "Kẹo gương",
+      "phan_biet": "",
+      "tinh_thanh": "Quảng Ngãi",
+      "bai_wikipedia": "Kẹo gương"
+    },
+    {
+      "dac_san": "Làng cau Cao Nhân",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Làng cau Cao Nhân"
+    },
+    {
+      "dac_san": "Lạp sườn Cao Bằng",
+      "phan_biet": "",
+      "tinh_thanh": "Cao Bằng",
+      "bai_wikipedia": "Lạp sườn Cao Bằng"
+    },
+    {
+      "dac_san": "Lợn Bản",
+      "phan_biet": "",
+      "tinh_thanh": "Phú Thọ",
+      "bai_wikipedia": "Lợn Bản"
+    },
+    {
+      "dac_san": "Lợn Bảo Lạc",
+      "phan_biet": "",
+      "tinh_thanh": "Cao Bằng",
+      "bai_wikipedia": "Lợn Bảo Lạc"
+    },
+    {
+      "dac_san": "Lợn Hương",
+      "phan_biet": "",
+      "tinh_thanh": "Cao Bằng",
+      "bai_wikipedia": "Lợn Hương"
+    },
+    {
+      "dac_san": "Lợn Hạ Lang",
+      "phan_biet": "",
+      "tinh_thanh": "Cao Bằng",
+      "bai_wikipedia": "Lợn Hạ Lang"
+    },
+    {
+      "dac_san": "Lợn Khùa",
+      "phan_biet": "",
+      "tinh_thanh": "Quảng Trị",
+      "bai_wikipedia": "Lợn Khùa"
+    },
+    {
+      "dac_san": "Lợn đen Lũng Pù",
+      "phan_biet": "",
+      "tinh_thanh": "Tuyên Quang",
+      "bai_wikipedia": "Lợn đen Lũng Pù"
+    },
+    {
+      "dac_san": "Muối tôm",
+      "phan_biet": "",
+      "tinh_thanh": "Tây Ninh",
+      "bai_wikipedia": "Muối tôm"
+    },
+    {
+      "dac_san": "Mì Quảng",
+      "phan_biet": "",
+      "tinh_thanh": "Đà Nẵng",
+      "bai_wikipedia": "Mì Quảng"
+    },
+    {
+      "dac_san": "Mật hoa dừa",
+      "phan_biet": "",
+      "tinh_thanh": "Vĩnh Long",
+      "bai_wikipedia": "Mật hoa dừa"
+    },
+    {
+      "dac_san": "Mật ong hoa nhãn Hưng Yên",
+      "phan_biet": "",
+      "tinh_thanh": "Hưng Yên",
+      "bai_wikipedia": "Mật ong hoa nhãn Hưng Yên"
+    },
+    {
+      "dac_san": "Mật ong hoa rừng Cát Bà",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Mật ong hoa rừng Cát Bà"
+    },
+    {
+      "dac_san": "Nem chua Lai Vung",
+      "phan_biet": "",
+      "tinh_thanh": "Đồng Tháp",
+      "bai_wikipedia": "Nem chua Lai Vung"
+    },
+    {
+      "dac_san": "Nem nướng",
+      "phan_biet": "",
+      "tinh_thanh": "Khánh Hòa",
+      "bai_wikipedia": "Nem nướng"
+    },
+    {
+      "dac_san": "Nước mắm Cát Hải",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Nước mắm Cát Hải"
+    },
+    {
+      "dac_san": "Nước mắm Cửa Khe",
+      "phan_biet": "",
+      "tinh_thanh": "Đà Nẵng",
+      "bai_wikipedia": "Nước mắm Cửa Khe"
+    },
+    {
+      "dac_san": "Nước mắm Phan Thiết",
+      "phan_biet": "",
+      "tinh_thanh": "Lâm Đồng",
+      "bai_wikipedia": "Nước mắm Phan Thiết"
+    },
+    {
+      "dac_san": "Nước mắm Phú Quốc",
+      "phan_biet": "",
+      "tinh_thanh": "An Giang",
+      "bai_wikipedia": "Nước mắm Phú Quốc"
+    },
+    {
+      "dac_san": "Nếp cái hoa vàng Đại Thắng",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Nếp cái hoa vàng Đại Thắng"
+    },
+    {
+      "dac_san": "Nếp xoắn",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Nếp xoắn"
+    },
+    {
+      "dac_san": "Quýt Hương Cần",
+      "phan_biet": "",
+      "tinh_thanh": "Huế",
+      "bai_wikipedia": "Quýt Hương Cần"
+    },
+    {
+      "dac_san": "Quýt hồng",
+      "phan_biet": "",
+      "tinh_thanh": "Đồng Tháp",
+      "bai_wikipedia": "Quýt hồng"
+    },
+    {
+      "dac_san": "Quýt ngọt Gia Luận",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Quýt ngọt Gia Luận"
+    },
+    {
+      "dac_san": "Quế vỏ Văn Yên",
+      "phan_biet": "",
+      "tinh_thanh": "Lào Cai",
+      "bai_wikipedia": "Quế vỏ Văn Yên"
+    },
+    {
+      "dac_san": "Rươi biển",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng; Hưng Yên; Ninh Bình; Quảng Ninh",
+      "bai_wikipedia": "Rươi biển"
+    },
+    {
+      "dac_san": "Rượu Bàu Đá",
+      "phan_biet": "",
+      "tinh_thanh": "Gia Lai",
+      "bai_wikipedia": "Rượu Bàu Đá"
+    },
+    {
+      "dac_san": "Rượu Hồng Đào",
+      "phan_biet": "",
+      "tinh_thanh": "Đà Nẵng",
+      "bai_wikipedia": "Rượu Hồng Đào"
+    },
+    {
+      "dac_san": "Rượu đế Gò Đen",
+      "phan_biet": "",
+      "tinh_thanh": "Tây Ninh",
+      "bai_wikipedia": "Rượu đế Gò Đen"
+    },
+    {
+      "dac_san": "ST25",
+      "phan_biet": "",
+      "tinh_thanh": "Cần Thơ",
+      "bai_wikipedia": "ST25"
+    },
+    {
+      "dac_san": "Sá sùng",
+      "phan_biet": "",
+      "tinh_thanh": "Quảng Ninh",
+      "bai_wikipedia": "Sá sùng"
+    },
+    {
+      "dac_san": "Sữa hạt sen",
+      "phan_biet": "",
+      "tinh_thanh": "Đồng Tháp",
+      "bai_wikipedia": "Sữa hạt sen"
+    },
+    {
+      "dac_san": "Thuốc lào Hải Phòng",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Thuốc lào Hải Phòng"
+    },
+    {
+      "dac_san": "Trà Tân Cương",
+      "phan_biet": "",
+      "tinh_thanh": "Thái Nguyên",
+      "bai_wikipedia": "Trà Tân Cương"
+    },
+    {
+      "dac_san": "Tám đen Hải Phòng",
+      "phan_biet": "lúa",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Tám đen Hải Phòng (lúa)"
+    },
+    {
+      "dac_san": "Táo Bàng La",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Táo Bàng La"
+    },
+    {
+      "dac_san": "Tép lai Hải Phòng",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Tép lai Hải Phòng"
+    },
+    {
+      "dac_san": "Tương Bần",
+      "phan_biet": "",
+      "tinh_thanh": "Hưng Yên",
+      "bai_wikipedia": "Tương Bần"
+    },
+    {
+      "dac_san": "Tương Nam Đàn",
+      "phan_biet": "",
+      "tinh_thanh": "Nghệ An",
+      "bai_wikipedia": "Tương Nam Đàn"
+    },
+    {
+      "dac_san": "Tỏi Lý Sơn",
+      "phan_biet": "",
+      "tinh_thanh": "Quảng Ngãi",
+      "bai_wikipedia": "Tỏi Lý Sơn"
+    },
+    {
+      "dac_san": "Vú sữa Lò Rèn Vĩnh Kim",
+      "phan_biet": "",
+      "tinh_thanh": "Đồng Tháp",
+      "bai_wikipedia": "Vú sữa Lò Rèn Vĩnh Kim"
+    },
+    {
+      "dac_san": "Vải thiều",
+      "phan_biet": "",
+      "tinh_thanh": "Bắc Ninh; Hải Phòng",
+      "bai_wikipedia": "Vải thiều"
+    },
+    {
+      "dac_san": "Vịt bầu Minh Hương",
+      "phan_biet": "",
+      "tinh_thanh": "Tuyên Quang",
+      "bai_wikipedia": "Vịt bầu Minh Hương"
+    },
+    {
+      "dac_san": "Vịt Sín Chéng",
+      "phan_biet": "",
+      "tinh_thanh": "Lào Cai",
+      "bai_wikipedia": "Vịt Sín Chéng"
+    },
+    {
+      "dac_san": "Xoài cát Hòa Lộc",
+      "phan_biet": "",
+      "tinh_thanh": "Đồng Tháp",
+      "bai_wikipedia": "Xoài cát Hòa Lộc"
+    },
+    {
+      "dac_san": "Ổi Thanh Hà",
+      "phan_biet": "",
+      "tinh_thanh": "Hải Phòng",
+      "bai_wikipedia": "Ổi Thanh Hà"
+    }
+  ],
+  "meta": {
+    "title": "Đặc sản Việt Nam theo tỉnh, thành phố - Free Download",
+    "description": "Các đặc sản của Việt Nam và tỉnh, thành phố gắn với đặc sản đó, tổng hợp từ các thể loại \"Đặc sản\" theo địa phương trên Wikipedia tiếng Việt. Contains 93 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Đặc sản Việt Nam theo tỉnh, thành phố | ListBase",
+    "seo_description": "Download Đặc sản Việt Nam theo tỉnh, thành phố — 93 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 93 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Thể_loại:Đặc_sản_Việt_Nam"
+    ]
+  }
+}
