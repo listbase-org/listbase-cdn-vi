@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-23T02:35:14.405Z",
-  "total_datasets": 699,
-  "total_records": 138322,
+  "generated": "2026-12-24T02:18:00.265Z",
+  "total_datasets": 700,
+  "total_records": 138393,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "math",
-      "dataset_count": 4
+      "dataset_count": 5
     },
     {
       "id": "music",
@@ -6730,6 +6730,30 @@
         "xlsx": {
           "name": "vi-imo-thi-sinh_VI.xlsx",
           "size": 21930
+        }
+      }
+    },
+    {
+      "id": "vi-nha-toan-hoc-viet-nam",
+      "name": "Nhà toán học Việt Nam",
+      "category": "math",
+      "record_count": 71,
+      "columns": [
+        "ho_ten",
+        "phan_biet",
+        "bai_wikipedia"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Thể_loại:Nhà_toán_học_Việt_Nam",
+      "updated": "2026-12",
+      "size": 9882,
+      "files": {
+        "csv": {
+          "name": "vi-nha-toan-hoc-viet-nam_VI.csv",
+          "size": 3180
+        },
+        "xlsx": {
+          "name": "vi-nha-toan-hoc-viet-nam_VI.xlsx",
+          "size": 8444
         }
       }
     },
