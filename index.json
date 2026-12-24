@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-24T02:18:00.265Z",
-  "total_datasets": 700,
-  "total_records": 138393,
+  "generated": "2026-12-24T02:18:10.155Z",
+  "total_datasets": 701,
+  "total_records": 140243,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "economy",
@@ -918,6 +918,33 @@
         "xlsx": {
           "name": "vi-di-san-van-hoa-phi-vat-the-quoc-gia_VI.xlsx",
           "size": 29720
+        }
+      }
+    },
+    {
+      "id": "vi-di-tich-quoc-gia",
+      "name": "Danh sách Di tích quốc gia Việt Nam",
+      "category": "culture",
+      "record_count": 1850,
+      "columns": [
+        "tinh_thanh",
+        "di_tich",
+        "dia_ban",
+        "phan_loai",
+        "nam_cong_nhan",
+        "ghi_chu"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_Di_tích_quốc_gia_Việt_Nam",
+      "updated": "2026-12",
+      "size": 462983,
+      "files": {
+        "csv": {
+          "name": "vi-di-tich-quoc-gia_VI.csv",
+          "size": 218815
+        },
+        "xlsx": {
+          "name": "vi-di-tich-quoc-gia_VI.xlsx",
+          "size": 94278
         }
       }
     },
