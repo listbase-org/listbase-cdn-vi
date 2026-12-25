@@ -1,0 +1,862 @@
+{
+  "id": "vi-to-chuc-thanh-vien-mat-tran-to-quoc",
+  "name": "Các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam",
+  "title": "Các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam",
+  "description": "Danh sách các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam theo nhóm (đảng chính trị, tổ chức thanh thiếu nhi, tổ chức chính trị - xã hội, tổ chức tôn giáo, tổ chức nghề nghiệp - xã hội...), kèm ngày thành lập, lãnh đạo hiện nay và số lượng thành viên.",
+  "category": "society",
+  "source": "https://vi.wikipedia.org/wiki/Mặt_trận_Tổ_quốc_Việt_Nam",
+  "source_url": "https://vi.wikipedia.org/wiki/Mặt_trận_Tổ_quốc_Việt_Nam",
+  "updated": "2026-12",
+  "record_count": 89,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "official_member",
+      "label": "Official Member",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "string"
+    },
+    {
+      "key": "current_leader",
+      "label": "Current Leader",
+      "type": "string"
+    },
+    {
+      "key": "members",
+      "label": "Members",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "no": "1",
+      "name": "Đảng Cộng sản Việt Nam",
+      "group": "Đảng chính trị",
+      "official_member": "có",
+      "founded": "3/2/1930",
+      "current_leader": "Tổng Bí thư Tô Lâm",
+      "members": "Khoảng 5,6 triệu"
+    },
+    {
+      "no": "2",
+      "name": "Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+      "group": "Các tổ chức thanh thiếu nhi",
+      "official_member": "có",
+      "founded": "26/3/1931",
+      "current_leader": "Bí thư thứ nhất Bùi Quang Huy",
+      "members": "Khoảng 6,4 triệu"
+    },
+    {
+      "no": "3",
+      "name": "Đội Thiếu niên Tiền phong Hồ Chí Minh (do Đoàn Thanh niên phụ trách)",
+      "group": "Các tổ chức thanh thiếu nhi",
+      "official_member": "không",
+      "founded": "15/5/1941",
+      "current_leader": "Chủ tịch Hồ Hồng Nguyên",
+      "members": "Khoảng 12 triệu"
+    },
+    {
+      "no": "4",
+      "name": "Hội Liên hiệp Thanh niên Việt Nam",
+      "group": "Các tổ chức thanh thiếu nhi",
+      "official_member": "có",
+      "founded": "15/10/1956",
+      "current_leader": "Chủ tịch Nguyễn Kim Quy",
+      "members": "Khoảng 9.2 triệu"
+    },
+    {
+      "no": "5",
+      "name": "Hội Sinh viên Việt Nam (thành viên của Hội Liên hiệp Thanh niên Việt Nam)",
+      "group": "Các tổ chức thanh thiếu nhi",
+      "official_member": "không",
+      "founded": "9/1/1950",
+      "current_leader": "Chủ tịch Nguyễn Minh Triết",
+      "members": "Khoảng 2 triệu"
+    },
+    {
+      "no": "6",
+      "name": "Hội Liên hiệp Phụ nữ Việt Nam",
+      "group": "Các tổ chức chính trị - xã hội",
+      "official_member": "có",
+      "founded": "20/10/1930",
+      "current_leader": "Chủ tịch Lê Thị Thủy",
+      "members": "Khoảng 19 triệu"
+    },
+    {
+      "no": "7",
+      "name": "Tổng Liên đoàn Lao động Việt Nam",
+      "group": "Các tổ chức chính trị - xã hội",
+      "official_member": "có",
+      "founded": "28/7/1929",
+      "current_leader": "Chủ tịch Nguyễn Anh Tuấn",
+      "members": "Khoảng 10,3 triệu"
+    },
+    {
+      "no": "8",
+      "name": "Hội Nông dân Việt Nam",
+      "group": "Các tổ chức chính trị - xã hội",
+      "official_member": "có",
+      "founded": "14/10/1930",
+      "current_leader": "Chủ tịch Lương Quốc Đoàn",
+      "members": "Khoảng 10 triệu"
+    },
+    {
+      "no": "9",
+      "name": "Hội Cựu chiến binh Việt Nam",
+      "group": "Các tổ chức chính trị - xã hội",
+      "official_member": "có",
+      "founded": "6/12/1989",
+      "current_leader": "Chủ tịch Bế Xuân Trường",
+      "members": "Khoảng 2.6 triệu"
+    },
+    {
+      "no": "10",
+      "name": "Giáo hội Phật giáo Việt Nam",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "có",
+      "founded": "7/11/1981",
+      "current_leader": "Pháp chủ Thích Trí Quảng",
+      "members": "Khoảng 55 nghìn tăng ni và 26,5 triệu tín đồ"
+    },
+    {
+      "no": "11",
+      "name": "Ủy ban Đoàn kết Công giáo Việt Nam",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "có",
+      "founded": "20/1/1955",
+      "current_leader": "Chủ tịch Trần Xuân Mạnh",
+      "members": "147 Ủy viên"
+    },
+    {
+      "no": "12",
+      "name": "Tịnh độ Cư sĩ Phật hội Việt Nam",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1934",
+      "current_leader": "Phó chánh Hội trưởng Nguyễn Ngọc Ánh",
+      "members": "Khoảng 1,5 triệu tín đồ"
+    },
+    {
+      "no": "13",
+      "name": "Hội thánh Cao Đài Ban Chỉnh đạo",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1934",
+      "current_leader": "Trưởng Hiệp Thiên đài Lữ Văn Châu",
+      "members": ""
+    },
+    {
+      "no": "14",
+      "name": "Hội thánh Cao Đài Bạch Y",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1955",
+      "current_leader": "Trưởng ban Thường trực Trần Văn Huynh",
+      "members": ""
+    },
+    {
+      "no": "15",
+      "name": "Hội Thánh Cao Đài Chơn lý",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1931",
+      "current_leader": "Trưởng ban Thường trực Lê Văn Long",
+      "members": ""
+    },
+    {
+      "no": "16",
+      "name": "Hội Thánh Cao Đài Tiên Thiên",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1930",
+      "current_leader": "Phó Ban Thường trực Thượng Thanh Phong",
+      "members": ""
+    },
+    {
+      "no": "17",
+      "name": "Hội thánh Cao Đài Minh Chơn đạo",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1935",
+      "current_leader": "Trưởng Ban Thường trực Trần Đức Tăng",
+      "members": ""
+    },
+    {
+      "no": "18",
+      "name": "Hội thánh Cao Đài Tây Ninh",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1926",
+      "current_leader": "Chưởng quản Thượng Tám Thanh",
+      "members": ""
+    },
+    {
+      "no": "19",
+      "name": "Hội thánh Truyền giáo Cao Đài",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1956",
+      "current_leader": "Chưởng quản Thượng Thứ Thanh",
+      "members": ""
+    },
+    {
+      "no": "20",
+      "name": "Hội thánh Cao Đài Cầu kho Tam Quan",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1930",
+      "current_leader": "Phó Chưởng quản Thường trực Ngọc Soi Thanh",
+      "members": ""
+    },
+    {
+      "no": "21",
+      "name": "Giáo hội Phật giáo Hoà Hảo",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1939",
+      "current_leader": "Trưởng Ban Trị sự Trung ương Nguyễn Tấn Đạt",
+      "members": ""
+    },
+    {
+      "no": "22",
+      "name": "Giáo hội Phật đường Nam Tông Minh Sư đạo",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1920",
+      "current_leader": "Trưởng Ban Trị sự Nguyễn Văn Dần",
+      "members": "Hơn 11 nghìn tín đồ"
+    },
+    {
+      "no": "23",
+      "name": "Hội thánh Minh Lý Đạo - Tam Tông Miếu",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1924",
+      "current_leader": "Trưởng ban Quản trị Phùng Kỳ Hiệp",
+      "members": ""
+    },
+    {
+      "no": "24",
+      "name": "Đạo Bửu Sơn Kỳ Hương",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1849",
+      "current_leader": "Trưởng Ban Trị sự Lê Lơn",
+      "members": "Khoảng 15 nghìn tín đồ"
+    },
+    {
+      "no": "25",
+      "name": "Phật giáo Hiếu Nghĩa Tà Lơn",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1915",
+      "current_leader": "Trưởng Hội đồng Trung ương Nguyễn Hiền Lương",
+      "members": ""
+    },
+    {
+      "no": "26",
+      "name": "Ban Đại diện Cộng đồng Hồi giáo tại Thành phố Hồ Chí Minh (Hồi giáo Islam)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1992",
+      "current_leader": "Quyền Trưởng Ban Thường trực Mach Dares Samael",
+      "members": ""
+    },
+    {
+      "no": "27",
+      "name": "Ban Đại diện Cộng đồng Hồi giáo tại Tỉnh An Giang (Hồi giáo Islam)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "2004",
+      "current_leader": "Trưởng ban Haji Jacky",
+      "members": "Hơn 15 nghìn tín đồ"
+    },
+    {
+      "no": "28",
+      "name": "Ban Đại diện Cộng đồng Hồi giáo tại Tỉnh Tây Ninh (Hồi giáo Islam)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "không rõ",
+      "current_leader": "Trưởng ban Haji Chàm Sá",
+      "members": "không rõ"
+    },
+    {
+      "no": "29",
+      "name": "Ban Đại diện Cộng đồng Hồi giáo tại Tỉnh Ninh Thuận (Hồi giáo Islam)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "không rõ",
+      "current_leader": "Trưởng ban Thành Thanh Tâm",
+      "members": "Khoảng 3000 tín đồ"
+    },
+    {
+      "no": "30",
+      "name": "Hội đồng Sư cả Hồi giáo Bàni tại Tỉnh Ninh Thuận (Đạo Bàni)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "2007",
+      "current_leader": "Chủ tịch Châu Minh Hương",
+      "members": "không rõ"
+    },
+    {
+      "no": "31",
+      "name": "Hội đồng Sư cả Hồi giáo Bàni tại Tỉnh Bình Thuận (Đạo Bàni)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "2012",
+      "current_leader": "Chủ tịch Xích Dự",
+      "members": "không rõ"
+    },
+    {
+      "no": "32",
+      "name": "Hội đồng chức sắc Chăm Bàlamôn tại Ninh Thuận (Ấn Độ giáo)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "2011",
+      "current_leader": "Chủ tịch Hán Đô",
+      "members": "Gần 65 nghìn tín đồ"
+    },
+    {
+      "no": "33",
+      "name": "Hội Thánh Tin Lành Việt Nam (miền Bắc)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "có",
+      "founded": "12/4/1955",
+      "current_leader": "Hội trưởng Nguyễn Hữu Mạc",
+      "members": ""
+    },
+    {
+      "no": "34",
+      "name": "Hội Thánh Tin Lành Việt Nam (miền Nam)",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "có",
+      "founded": "13/7/1927",
+      "current_leader": "Hội trưởng Thái Phước Trường",
+      "members": ""
+    },
+    {
+      "no": "35",
+      "name": "Hội Truyền giáo Cơ đốc Việt Nam",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1/9/1956",
+      "current_leader": "Hội trưởng Nguyễn Quang Đức",
+      "members": ""
+    },
+    {
+      "no": "36",
+      "name": "Giáo hội Cơ đốc Phục lâm Việt Nam",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "1929",
+      "current_leader": "Giáo hội Trưởng Trần Thanh Truyện",
+      "members": ""
+    },
+    {
+      "no": "37",
+      "name": "Hội đồng Tinh thần tôn giáo Baha'i Việt Nam",
+      "group": "Các tổ chức tôn giáo",
+      "official_member": "không",
+      "founded": "14/7/2008",
+      "current_leader": "Tổng Thư ký Nguyễn Đình Thỏa",
+      "members": "Khoảng 3000 tín đồ"
+    },
+    {
+      "no": "30",
+      "name": "Liên minh Hợp tác xã Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "11/4/1946",
+      "current_leader": "Chủ tịch Cao Xuân Thu Vân",
+      "members": ""
+    },
+    {
+      "no": "31",
+      "name": "Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "29/7/1983",
+      "current_leader": "Chủ tịch Châu Văn Minh",
+      "members": "Khoảng 3.7 triệu"
+    },
+    {
+      "no": "32",
+      "name": "Liên hiệp các Hội Văn học nghệ thuật Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "25/7/1948",
+      "current_leader": "Chủ tịch Đỗ Hồng Quân",
+      "members": "Khoảng 40.000"
+    },
+    {
+      "no": "33",
+      "name": "Liên hiệp các tổ chức hữu nghị Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "17/11/1950",
+      "current_leader": "Chủ tịch Phan Anh Sơn",
+      "members": ""
+    },
+    {
+      "no": "34",
+      "name": "Liên đoàn Thương mại và Công nghiệp Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "27/4/1963",
+      "current_leader": "Chủ tịch Phạm Quang Dũng",
+      "members": ""
+    },
+    {
+      "no": "35",
+      "name": "Hội Chữ thập đỏ Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "23/11/1946",
+      "current_leader": "Chủ tịch Đỗ Thị Thu Thảo",
+      "members": ""
+    },
+    {
+      "no": "36",
+      "name": "Hội Luật gia Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "4/4/1955",
+      "current_leader": "Chủ tịch Nguyễn Khánh Ngọc",
+      "members": ""
+    },
+    {
+      "no": "37",
+      "name": "Hội Nhà báo Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "21/4/1950",
+      "current_leader": "Chủ tịch Lê Quốc Minh",
+      "members": ""
+    },
+    {
+      "no": "38",
+      "name": "Hội Làm vườn Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "5/4/1986",
+      "current_leader": "Chủ tịch Lê Quốc Doanh",
+      "members": ""
+    },
+    {
+      "no": "39",
+      "name": "Hội Người mù Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "17/4/1969",
+      "current_leader": "Chủ tịch Đinh Việt Anh",
+      "members": ""
+    },
+    {
+      "no": "40",
+      "name": "Hội Sinh vật cảnh Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "13/5/1989",
+      "current_leader": "Chủ tịch Nguyễn Mạnh Quỳnh",
+      "members": ""
+    },
+    {
+      "no": "41",
+      "name": "Tổng hội Y học Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "3/3/1955",
+      "current_leader": "Chủ tịch Nguyễn Viết Tiến",
+      "members": ""
+    },
+    {
+      "no": "42",
+      "name": "Hội Người cao tuổi Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "10/5/1995",
+      "current_leader": "Chủ tịch Nguyễn Thanh Bình",
+      "members": ""
+    },
+    {
+      "no": "43",
+      "name": "Hội Kế hoạch hóa Gia đình Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "11/1/1993",
+      "current_leader": "Chủ tịch Đỗ Xuân Tuyên",
+      "members": ""
+    },
+    {
+      "no": "44",
+      "name": "Hội Khuyến học Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "2/10/1996",
+      "current_leader": "Chủ tịch Nguyễn Thị Doan",
+      "members": ""
+    },
+    {
+      "no": "45",
+      "name": "Hội Liên lạc với người Việt Nam ở nước ngoài",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "4/2/2002",
+      "current_leader": "Chủ tịch Nguyễn Phú Bình",
+      "members": ""
+    },
+    {
+      "no": "46",
+      "name": "Hội Khoa học Lịch sử Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "26/2/1966",
+      "current_leader": "Chủ tịch Nguyễn Văn Kim",
+      "members": ""
+    },
+    {
+      "no": "47",
+      "name": "Hội Nạn nhân chất độc da cam / dioxin Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "10/1/2004",
+      "current_leader": "Chủ tịch Nguyễn Hữu Chính",
+      "members": ""
+    },
+    {
+      "no": "48",
+      "name": "Hội Mỹ nghệ Kim hoàn Đá quý Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "20/12/1989",
+      "current_leader": "Chủ tịch Lê Ngọc Dũng",
+      "members": ""
+    },
+    {
+      "no": "49",
+      "name": "Hội Cựu Giáo chức Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "3/7/2007",
+      "current_leader": "Chủ tịch Trần Quang Quý",
+      "members": ""
+    },
+    {
+      "no": "50",
+      "name": "Hội Xuất bản Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "24/8/2001",
+      "current_leader": "Chủ tịch Phạm Minh Tuấn",
+      "members": ""
+    },
+    {
+      "no": "51",
+      "name": "Hội Thủy sản Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "5/5/2000",
+      "current_leader": "Chủ tịch Phùng Đức Tiến",
+      "members": ""
+    },
+    {
+      "no": "52",
+      "name": "Hội Bảo trợ Người khuyết tật Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "5/3/2026",
+      "current_leader": "Chủ tịch Ngô Sách Thực",
+      "members": ""
+    },
+    {
+      "no": "53",
+      "name": "Hội Y tế Công cộng Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "6/6/2002",
+      "current_leader": "Chủ tịch Lê Vũ Anh",
+      "members": ""
+    },
+    {
+      "no": "54",
+      "name": "Hiệp hội Bệnh viện tư nhân Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "11/6/2014",
+      "current_leader": "Chủ tịch Nguyễn Văn Đệ",
+      "members": ""
+    },
+    {
+      "no": "55",
+      "name": "Hội Cựu Thanh niên xung phong Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "15/7/1950",
+      "current_leader": "Chủ tịch Thân Đức Nam",
+      "members": "Khoảng 500.000"
+    },
+    {
+      "no": "56",
+      "name": "Hiệp hội Doanh nghiệp của Thương binh và người khuyết tật Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "14/4/2003",
+      "current_leader": "Chủ tịch Trần Hồng Quảng",
+      "members": ""
+    },
+    {
+      "no": "57",
+      "name": "Hiệp hội các trường đại học, cao đẳng Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "6/11/2014",
+      "current_leader": "Phó Chủ tịch phụ trách Nguyễn Tiến Bình",
+      "members": ""
+    },
+    {
+      "no": "58",
+      "name": "Hiệp hội Doanh nghiệp nhỏ và vừa Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "19/7/2005",
+      "current_leader": "Chủ tịch Nguyễn Văn Thân",
+      "members": ""
+    },
+    {
+      "no": "59",
+      "name": "Hội Truyền thống Trường Sơn - Đường Hồ Chí Minh Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "5/7/2011",
+      "current_leader": "Chủ tịch Võ Sở",
+      "members": ""
+    },
+    {
+      "no": "60",
+      "name": "Hiệp hội Làng nghề Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "3/2/2005",
+      "current_leader": "Chủ tịch Trịnh Quốc Đạt",
+      "members": "Hơn 13 nghìn hội viên"
+    },
+    {
+      "no": "61",
+      "name": "Hội Đông y Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "22/8/1946",
+      "current_leader": "Chủ tịch Đậu Xuân Cảnh",
+      "members": ""
+    },
+    {
+      "no": "62",
+      "name": "Liên đoàn Luật sư Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "12/5/2009",
+      "current_leader": "Chủ tịch Nguyễn Trí Tuệ",
+      "members": ""
+    },
+    {
+      "no": "63",
+      "name": "Hội Nước và Môi trường Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "4/10/2002",
+      "current_leader": "Chủ tịch Chu Phạm Ngọc Hiển",
+      "members": ""
+    },
+    {
+      "no": "64",
+      "name": "Hội Bảo vệ quyền trẻ em Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "8/4/2008",
+      "current_leader": "Chủ tịch Nguyễn Thị Thanh Hòa",
+      "members": "Khoảng 110.000"
+    },
+    {
+      "no": "65",
+      "name": "Hội Cựu Công an nhân dân Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "1/8/2023",
+      "current_leader": "Chủ tịch Lê Quý Vương",
+      "members": ""
+    },
+    {
+      "no": "66",
+      "name": "Hiệp hội Công chứng viên Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "14/01/2019",
+      "current_leader": "Chủ tịch Nguyễn Thị Thơ",
+      "members": "Khoảng 3.500"
+    },
+    {
+      "no": "67",
+      "name": "Hội Châm cứu Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "30/12/1968",
+      "current_leader": "Chủ tịch Nguyễn Bá Quang",
+      "members": ""
+    },
+    {
+      "no": "68",
+      "name": "Hội Bảo vệ người tiêu dùng Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "29/11/2018",
+      "current_leader": "Chủ tịch Dương Đình Giám",
+      "members": ""
+    },
+    {
+      "no": "69",
+      "name": "Hội Văn nghệ Dân gian Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Lê Hồng Lý",
+      "members": ""
+    },
+    {
+      "no": "70",
+      "name": "Liên hiệp Hội về Người khuyết tật Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Đặng Huỳnh Mai",
+      "members": ""
+    },
+    {
+      "no": "71",
+      "name": "Hội Nghệ sĩ Sân khấu Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Trịnh Thúy Mùi",
+      "members": ""
+    },
+    {
+      "no": "72",
+      "name": "Hội Nghệ sĩ Múa Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Phạm Anh Phương",
+      "members": ""
+    },
+    {
+      "no": "73",
+      "name": "Hội Kiến trúc sư Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Phan Đăng Sơn",
+      "members": ""
+    },
+    {
+      "no": "74",
+      "name": "Hội Nhà văn Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Nguyễn Thế Kỷ",
+      "members": ""
+    },
+    {
+      "no": "75",
+      "name": "Hội Nhạc sĩ Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Nguyễn Đức Trịnh",
+      "members": ""
+    },
+    {
+      "no": "76",
+      "name": "Hội Điện ảnh Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Đỗ Lệnh Hùng Tú",
+      "members": ""
+    },
+    {
+      "no": "77",
+      "name": "Hiệp hội Khoa học hành chính Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Trần Anh Tuấn",
+      "members": ""
+    },
+    {
+      "no": "78",
+      "name": "Hội Nghệ sĩ Nhiếp ảnh Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Trần Thị Thu Đông",
+      "members": ""
+    },
+    {
+      "no": "79",
+      "name": "Hội Mỹ thuật Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Đào Quốc Huy",
+      "members": ""
+    },
+    {
+      "no": "80",
+      "name": "Hội Văn học nghệ thuật các dân tộc thiểu số Việt Nam",
+      "group": "Các tổ chức nghề nghiệp - xã hội",
+      "official_member": "có",
+      "founded": "",
+      "current_leader": "Chủ tịch Mã Thế Anh",
+      "members": ""
+    },
+    {
+      "no": "81",
+      "name": "Quân đội Nhân dân Việt Nam",
+      "group": "Lực lượng quân sự",
+      "official_member": "có",
+      "founded": "22/12/1944",
+      "current_leader": "Bí thư Quân ủy Trung ương: Tổng Bí thư Tô Lâm Thống lĩnh: Chủ tịch nước Tô Lâm Bộ trưởng Bộ Quốc phòng: Phan Văn Giang Chủ nhiệm Tổng cục Chính trị: Nguyễn Trọng Nghĩa Tổng Tham mưu trưởng: Nguyễn Tân Cương",
+      "members": "~5 triệu quân nhân"
+    }
+  ],
+  "meta": {
+    "title": "Các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam - Free Download",
+    "description": "Danh sách các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam theo nhóm (đảng chính trị, tổ chức thanh thiếu nhi, tổ chức chính trị - xã hội, tổ chức tôn giáo, tổ chức nghề nghiệp - xã hội...), kèm ngày thành lập, lãnh đạo hiện nay và số lượng thành viên. Contains 89 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam | ListBase",
+    "seo_description": "Download Các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam — 89 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 89 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Mặt_trận_Tổ_quốc_Việt_Nam"
+    ]
+  }
+}

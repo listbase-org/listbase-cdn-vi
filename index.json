@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-25T02:15:25.020Z",
-  "total_datasets": 704,
-  "total_records": 140484,
+  "generated": "2026-12-25T02:15:33.919Z",
+  "total_datasets": 705,
+  "total_records": 140573,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "sports",
@@ -16438,6 +16438,34 @@
         "xlsx": {
           "name": "vi-to-chuc-phi-chinh-phu_VI.xlsx",
           "size": 11392
+        }
+      }
+    },
+    {
+      "id": "vi-to-chuc-thanh-vien-mat-tran-to-quoc",
+      "name": "Các tổ chức thành viên của Mặt trận Tổ quốc Việt Nam",
+      "category": "society",
+      "record_count": 89,
+      "columns": [
+        "no",
+        "name",
+        "group",
+        "official_member",
+        "founded",
+        "current_leader",
+        "members"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Mặt_trận_Tổ_quốc_Việt_Nam",
+      "updated": "2026-12",
+      "size": 29507,
+      "files": {
+        "csv": {
+          "name": "vi-to-chuc-thanh-vien-mat-tran-to-quoc_VI.csv",
+          "size": 14363
+        },
+        "xlsx": {
+          "name": "vi-to-chuc-thanh-vien-mat-tran-to-quoc_VI.xlsx",
+          "size": 12922
         }
       }
     },
