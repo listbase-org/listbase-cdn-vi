@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-25T02:15:15.628Z",
-  "total_datasets": 703,
-  "total_records": 140409,
+  "generated": "2026-12-25T02:15:25.020Z",
+  "total_datasets": 704,
+  "total_records": 140484,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "math",
@@ -6495,6 +6495,30 @@
         "xlsx": {
           "name": "vi-ket-qua-thi-hanh-an-dan-su-34-tinh-thanh-2025_VI.xlsx",
           "size": 8436
+        }
+      }
+    },
+    {
+      "id": "vi-kiem-sat-vien-vksndtc",
+      "name": "Danh sách Kiểm sát viên Viện kiểm sát nhân dân tối cao Việt Nam",
+      "category": "law",
+      "record_count": 75,
+      "columns": [
+        "name",
+        "details",
+        "appointed_year"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_Kiểm_sát_viên_Viện_kiểm_sát_nhân_dân_tối_cao_Việt_Nam",
+      "updated": "2026-12",
+      "size": 12686,
+      "files": {
+        "csv": {
+          "name": "vi-kiem-sat-vien-vksndtc_VI.csv",
+          "size": 5588
+        },
+        "xlsx": {
+          "name": "vi-kiem-sat-vien-vksndtc_VI.xlsx",
+          "size": 9203
         }
       }
     },
