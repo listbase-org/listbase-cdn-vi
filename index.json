@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-24T02:18:19.563Z",
-  "total_datasets": 702,
-  "total_records": 140336,
+  "generated": "2026-12-25T02:15:15.628Z",
+  "total_datasets": 703,
+  "total_records": 140409,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "society",
@@ -16128,6 +16128,30 @@
         "xlsx": {
           "name": "vi-nui-lua_VI.xlsx",
           "size": 8023
+        }
+      }
+    },
+    {
+      "id": "vi-phat-minh-kham-pha",
+      "name": "Danh sách phát minh và khám phá của người Việt Nam",
+      "category": "science",
+      "record_count": 73,
+      "columns": [
+        "name",
+        "field",
+        "entry"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_phát_minh_và_khám_phá_của_người_Việt_Nam",
+      "updated": "2026-12",
+      "size": 14013,
+      "files": {
+        "csv": {
+          "name": "vi-phat-minh-kham-pha_VI.csv",
+          "size": 7826
+        },
+        "xlsx": {
+          "name": "vi-phat-minh-kham-pha_VI.xlsx",
+          "size": 10008
         }
       }
     },
