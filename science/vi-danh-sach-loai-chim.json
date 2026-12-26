@@ -1,0 +1,5134 @@
+{
+  "id": "vi-danh-sach-loai-chim",
+  "name": "Danh sách loài chim tại Việt Nam",
+  "title": "Danh sách loài chim tại Việt Nam",
+  "description": "Danh lục các loài chim ghi nhận tại Việt Nam theo họ, gồm tên tiếng Việt, tên khoa học và ghi chú về tình trạng (hiếm gặp, đặc hữu, du nhập).",
+  "category": "science",
+  "source": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_lo%C3%A0i_chim_t%E1%BA%A1i_Vi%E1%BB%87t_Nam",
+  "source_url": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_lo%C3%A0i_chim_t%E1%BA%A1i_Vi%E1%BB%87t_Nam",
+  "updated": "2026-12",
+  "record_count": 848,
+  "columns": [
+    {
+      "key": "ho",
+      "label": "Ho",
+      "type": "string"
+    },
+    {
+      "key": "ten_tieng_viet",
+      "label": "Ten Tieng Viet",
+      "type": "string"
+    },
+    {
+      "key": "ten_khoa_hoc",
+      "label": "Ten Khoa Hoc",
+      "type": "string"
+    },
+    {
+      "key": "ghi_chu",
+      "label": "Ghi Chu",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ho": "Họ Chim lặn",
+      "ten_tieng_viet": "Le hôi",
+      "ten_khoa_hoc": "Tachybaptus ruficollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim lặn",
+      "ten_tieng_viet": "Le hôi cổ đen",
+      "ten_khoa_hoc": "Podiceps nigricollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim lặn",
+      "ten_tieng_viet": "Hải yến đuôi chẻ đen",
+      "ten_khoa_hoc": "Oceanodroma monorhis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim nhiệt đới",
+      "ten_tieng_viet": "Chim nhiệt đới",
+      "ten_khoa_hoc": "Phaethon aethereus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ nông",
+      "ten_tieng_viet": "Bồ nông",
+      "ten_khoa_hoc": "Pelecanus onocrotalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ nông",
+      "ten_tieng_viet": "Bồ nông chân xám",
+      "ten_khoa_hoc": "Pelecanus philippensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim điên",
+      "ten_tieng_viet": "Chim điên mặt xanh",
+      "ten_khoa_hoc": "Sula dactylatra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim điên",
+      "ten_tieng_viet": "Chim điên chân đỏ",
+      "ten_khoa_hoc": "Sula sula",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim điên",
+      "ten_tieng_viet": "Chim điên bụng trắng",
+      "ten_khoa_hoc": "Sula leucogaster",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cốc",
+      "ten_tieng_viet": "Cốc đế nhỏ",
+      "ten_khoa_hoc": "Phalacrocorax fuscicollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cốc",
+      "ten_tieng_viet": "Cốc đế",
+      "ten_khoa_hoc": "Phalacrocorax carbo",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cốc",
+      "ten_tieng_viet": "Cốc đen",
+      "ten_khoa_hoc": "Phalacrocorax niger",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim cổ rắn",
+      "ten_tieng_viet": "Chim cổ rắn phương đông, điên điển",
+      "ten_khoa_hoc": "Anhinga melanogaster",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cốc biển",
+      "ten_tieng_viet": "Cốc biển bụng trắng",
+      "ten_khoa_hoc": "Fregata andrewsi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cốc biển",
+      "ten_tieng_viet": "Cốc biển đen",
+      "ten_khoa_hoc": "Fregata minor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Diệc xám",
+      "ten_khoa_hoc": "Ardea cinerea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Diệc Sumatra",
+      "ten_khoa_hoc": "Ardea sumatrana",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Diệc lửa",
+      "ten_khoa_hoc": "Ardea purpurea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò ngàng lớn",
+      "ten_khoa_hoc": "Ardea modesta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò ngàng nhỏ",
+      "ten_khoa_hoc": "Egretta intermedia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò trắng",
+      "ten_khoa_hoc": "Egretta garzetta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò Trung Quốc",
+      "ten_khoa_hoc": "Egretta eulophotes",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò bạch hay diệc đen",
+      "ten_khoa_hoc": "Egretta sacra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò bợ",
+      "ten_khoa_hoc": "Ardeola bacchus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò bợ Mã Lai",
+      "ten_khoa_hoc": "Ardeola speciosa",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò ruồi",
+      "ten_khoa_hoc": "Bubulcus ibis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò xanh",
+      "ten_khoa_hoc": "Butorides striata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Vạc",
+      "ten_khoa_hoc": "Nycticorax nycticorax",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Vạc hoa",
+      "ten_khoa_hoc": "Gorsachius magnificus",
+      "ghi_chu": "(EN)"
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Vạc rừng hay Cò tôm",
+      "ten_khoa_hoc": "Gorsachius melanolophus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò lửa",
+      "ten_khoa_hoc": "Ixobrychus sinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò nâu",
+      "ten_khoa_hoc": "Ixobrychus eurhythmus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò lửa hay Cò lùn hung",
+      "ten_khoa_hoc": "Ixobrychus cinnamomeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Cò hương",
+      "ten_khoa_hoc": "Ixobrychus flavicollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Diệc",
+      "ten_tieng_viet": "Vạc rạ",
+      "ten_khoa_hoc": "Botaurus stellaris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cò quăm",
+      "ten_tieng_viet": "Cò quăm đầu đen hay quắm đầu đen",
+      "ten_khoa_hoc": "Threskiornis melanocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cò quăm",
+      "ten_tieng_viet": "Cò quăm cánh xanh hay cò quăm vai trắng",
+      "ten_khoa_hoc": "Pseudibis davisoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cò quăm",
+      "ten_tieng_viet": "Cò quăm lớn",
+      "ten_khoa_hoc": "Pseudibis gigantea",
+      "ghi_chu": "(Ex). Tái phát hiện gần đây tại Vườn quốc gia Yok Đôn ."
+    },
+    {
+      "ho": "Họ Cò quăm",
+      "ten_tieng_viet": "Quắm đen",
+      "ten_khoa_hoc": "Plegadis falcinellus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cò quăm",
+      "ten_tieng_viet": "Cò thìa hay cò thìa mặt đen",
+      "ten_khoa_hoc": "Platalea minor",
+      "ghi_chu": "(EN)"
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Cò lạo xám",
+      "ten_khoa_hoc": "Mycteria cinerea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Giang sen",
+      "ten_khoa_hoc": "Mycteria leucocephala",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Cò nhạn hay cò ốc",
+      "ten_khoa_hoc": "Anastomus oscitans",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Hạc đen",
+      "ten_khoa_hoc": "Ciconia nigra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Hạc cổ trắng",
+      "ten_khoa_hoc": "Ciconia episcopus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Hạc cổ đen hay già đẫy cổ đen",
+      "ten_khoa_hoc": "Ephippiorhynchus asiaticus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Già đẫy Ja-va",
+      "ten_khoa_hoc": "Leptoptilos javanicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hạc",
+      "ten_tieng_viet": "Già đẫy lớn",
+      "ten_khoa_hoc": "Leptoptilos dubius",
+      "ghi_chu": "(EN)"
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Le nâu",
+      "ten_khoa_hoc": "Dendrocygna javanica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Ngỗng trời hay ngỗng xám",
+      "ten_khoa_hoc": "Anser anser",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Ngỗng đầu sọc",
+      "ten_khoa_hoc": "Anser indicus",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt vàng",
+      "ten_khoa_hoc": "Tadorna ferruginea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt khoang",
+      "ten_khoa_hoc": "Tadorna tadorna",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Ngan cánh trắng",
+      "ten_khoa_hoc": "Cairina scutulata",
+      "ghi_chu": "(EN)"
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt mồng",
+      "ten_khoa_hoc": "Sarkidiornis melanotos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Le khoang cổ",
+      "ten_khoa_hoc": "Nettapus coromandelianus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Uyên ương",
+      "ten_khoa_hoc": "Aix galericulata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt đầu vàng",
+      "ten_khoa_hoc": "Anas penelope",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt lưỡi liềm",
+      "ten_khoa_hoc": "Anas falcata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt cánh trắng",
+      "ten_khoa_hoc": "Anas strepera",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Mòng két",
+      "ten_khoa_hoc": "Anas crecca",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt cổ xanh",
+      "ten_khoa_hoc": "Anas platyrhynchos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt trời",
+      "ten_khoa_hoc": "Anas poecilorhyncha",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt mốc",
+      "ten_khoa_hoc": "Anas acuta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Mòng két mày trắng",
+      "ten_khoa_hoc": "Anas querquedula",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt mỏ thìa",
+      "ten_khoa_hoc": "Anas clypeata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt đầu đỏ hay vịt lặn đầu đỏ",
+      "ten_khoa_hoc": "Aythya ferina",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt mắt trắng hay vịt mặt trắng, vịt nâu đỏ",
+      "ten_khoa_hoc": "Aythya nyroca",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt đầu đen hay vịt đầu đen Baer",
+      "ten_khoa_hoc": "Aythya baeri",
+      "ghi_chu": "(EN)"
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt mào hay vịt búi lông",
+      "ten_khoa_hoc": "Aythya fuligula",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt biển hay vịt bãi lớn",
+      "ten_khoa_hoc": "Aythya marila",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vịt",
+      "ten_tieng_viet": "Vịt mỏ nhọn hay vịt cát Trung Hoa",
+      "ten_khoa_hoc": "Mergus squamatus",
+      "ghi_chu": "(EN)"
+    },
+    {
+      "ho": "Họ Ưng biển (Ó cá)",
+      "ten_tieng_viet": "Chim ó cá, Chim ưng biển, Ó cá",
+      "ten_khoa_hoc": "Pandion haliaetus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều hoa Jerdon",
+      "ten_khoa_hoc": "Aviceda jerdoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều mào",
+      "ten_khoa_hoc": "Aviceda leuphotes",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều ăn ong",
+      "ten_khoa_hoc": "Pernis ptilorhynchus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều trắng",
+      "ten_khoa_hoc": "Elanus caeruleus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều hâu",
+      "ten_khoa_hoc": "Milvus migrans",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều lửa",
+      "ten_khoa_hoc": "Haliastur indus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng bụng trắng",
+      "ten_khoa_hoc": "Haliaeetus leucogaster",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng biển đuôi trắng",
+      "ten_khoa_hoc": "Haliaeetus leucoryphus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều cá bé",
+      "ten_khoa_hoc": "Ichthyophaga humilis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều cá đầu xám",
+      "ten_khoa_hoc": "Ichthyophaga ichthyaetus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Kền kền Bengan",
+      "ten_khoa_hoc": "Gyps bengalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Kền kền Ấn Độ",
+      "ten_khoa_hoc": "Gyps indicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng đầu trọc",
+      "ten_khoa_hoc": "Aegypius monachus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ó tai hay kền kền đầu đỏ",
+      "ten_khoa_hoc": "Sarcogyps calvus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ó tai",
+      "ten_khoa_hoc": "Circaetus gallicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều hoa Miến Điện",
+      "ten_khoa_hoc": "Spilornis cheela",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều đầu trắng",
+      "ten_khoa_hoc": "Circus aeruginosus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều đầu trắng",
+      "ten_khoa_hoc": "Circus spilonotus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều mướp",
+      "ten_khoa_hoc": "Circus cyaneus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều mướp",
+      "ten_khoa_hoc": "Circus melanoleucos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ưng Ấn Độ",
+      "ten_khoa_hoc": "Accipiter trivirgatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ưng xám",
+      "ten_khoa_hoc": "Accipiter badius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ưng lưng đen",
+      "ten_khoa_hoc": "Accipiter soloensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ưng Nhật Bản",
+      "ten_khoa_hoc": "Accipiter gularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ưng lớn",
+      "ten_khoa_hoc": "Accipiter virgatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Bồ cắt",
+      "ten_khoa_hoc": "Accipiter nisus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Ưng lớn hay ó ngỗng",
+      "ten_khoa_hoc": "Accipiter gentilis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều xám",
+      "ten_khoa_hoc": "Butastur liventer",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều Ấn Độ",
+      "ten_khoa_hoc": "Butastur indicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều Nhật Bản hay Ó buteo",
+      "ten_khoa_hoc": "Buteo buteo",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng Mã Lai",
+      "ten_khoa_hoc": "Ictinaetus malayensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng đen",
+      "ten_khoa_hoc": "Aquila clanga",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng đầu nâu",
+      "ten_khoa_hoc": "Aquila heliaca",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng má trắng",
+      "ten_khoa_hoc": "Aquila fasciatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Đại bàng bụng hung",
+      "ten_khoa_hoc": "Aquila kienerii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều đầu nâu",
+      "ten_khoa_hoc": "Spizaetus cirrhatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Spizaetus floris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ưng",
+      "ten_tieng_viet": "Diều núi hay đại bàng núi",
+      "ten_khoa_hoc": "Nisaetus nipalensis nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt nhỏ họng trắng",
+      "ten_khoa_hoc": "Polihierax insignis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt nhỏ bụng hung",
+      "ten_khoa_hoc": "Microhierax caerulescens",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt nhỏ bụng trắng",
+      "ten_khoa_hoc": "Microhierax melanoleucus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt lưng hung",
+      "ten_khoa_hoc": "Falco tinnunculus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt Amur",
+      "ten_khoa_hoc": "Falco amurensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt lưng xám",
+      "ten_khoa_hoc": "Falco columbarius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt Trung Quốc",
+      "ten_khoa_hoc": "Falco subbuteo",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt bụng hung",
+      "ten_khoa_hoc": "Falco severus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt Ấn Độ",
+      "ten_khoa_hoc": "Falco jugger",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cắt",
+      "ten_tieng_viet": "Cắt lớn",
+      "ten_khoa_hoc": "Falco peregrinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Chim đa đa",
+      "ten_khoa_hoc": "Francolinus pintadeanus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Chim cút Nhật Bản hay chim đỗ quyên",
+      "ten_khoa_hoc": "Coturnix japonica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Chim cút Ấn Độ",
+      "ten_khoa_hoc": "Coturnix coromandelica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Chim cút ngực lam hay quế hoa tước, chim cút Trung Quốc",
+      "ten_khoa_hoc": "Coturnix chinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so họng đen",
+      "ten_khoa_hoc": "Arborophila torqueola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so họng hung",
+      "ten_khoa_hoc": "Arborophila rufogularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so họng trắng",
+      "ten_khoa_hoc": "Arborophila brunneopectus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so cổ hung",
+      "ten_khoa_hoc": "Arborophila davidi",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so ngực gụ",
+      "ten_khoa_hoc": "Arborophila chloropus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so Trung Bộ",
+      "ten_khoa_hoc": "Arborophila merlini",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so ngực gụ",
+      "ten_khoa_hoc": "Arborophila charltonii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà so hay gà so núi",
+      "ten_khoa_hoc": "Bambusicola fytchii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà lôi tía",
+      "ten_khoa_hoc": "Tragopan temminckii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà rừng",
+      "ten_khoa_hoc": "Gallus gallus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà lôi lam mào đen",
+      "ten_khoa_hoc": "Lophura imperialis",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà lôi lam mào trắng",
+      "ten_khoa_hoc": "Lophura edwardsi",
+      "ghi_chu": "(E) (EN)"
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà lôi lam đuôi trắng",
+      "ten_khoa_hoc": "Lophura hatinhensis",
+      "ghi_chu": "(E) (EN)"
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà lôi trắng",
+      "ten_khoa_hoc": "Lophura nycthemera",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà lôi hông tía",
+      "ten_khoa_hoc": "Lophura diardi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Trĩ đỏ",
+      "ten_khoa_hoc": "Phasianus colchicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà tiền mặt đỏ",
+      "ten_khoa_hoc": "Polyplectron germaini",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Gà tiền mặt vàng",
+      "ten_khoa_hoc": "Polyplectron bicalcaratum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Trĩ sao",
+      "ten_khoa_hoc": "Rheinardia ocellata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trĩ",
+      "ten_tieng_viet": "Công, công lục hay công Java",
+      "ten_khoa_hoc": "Pavo muticus",
+      "ghi_chu": "(EN) Công lục Đông Dương"
+    },
+    {
+      "ho": "Họ Sếu",
+      "ten_tieng_viet": "Sếu đầu đỏ hay sếu cổ trụi",
+      "ten_khoa_hoc": "Grus antigone",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sếu",
+      "ten_tieng_viet": "Sếu cổ trắng",
+      "ten_khoa_hoc": "Grus grus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sếu",
+      "ten_tieng_viet": "Sếu xám",
+      "ten_khoa_hoc": "Grus nigricollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Gà nước họng nâu",
+      "ten_khoa_hoc": "Rallina fasciata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Gà nước họng trắng",
+      "ten_khoa_hoc": "Rallina eurizonoides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Gà nước vằn",
+      "ten_khoa_hoc": "Gallirallus striatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Gà nước Ấn Độ",
+      "ten_khoa_hoc": "Rallus aquaticus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Crex crex",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Cuốc chân đỏ",
+      "ten_khoa_hoc": "Amaurornis akool",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Cuốc ngực trắng",
+      "ten_khoa_hoc": "Amaurornis phoenicurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Cuốc ngực xám",
+      "ten_khoa_hoc": "Amaurornis bicolor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Cuốc lùn",
+      "ten_khoa_hoc": "Porzana pusilla",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Cuốc ngực nâu",
+      "ten_khoa_hoc": "Porzana fusca",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Cuốc nâu",
+      "ten_khoa_hoc": "Porzana paykullii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Cúm núm hay Gà đồng",
+      "ten_khoa_hoc": "Gallicrex cinerea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Trích hay Xít",
+      "ten_khoa_hoc": "Porphyrio porphyrio",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Kịch",
+      "ten_khoa_hoc": "Gallinula chloropus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà nước",
+      "ten_tieng_viet": "Sâm cầm",
+      "ten_khoa_hoc": "Fulica atra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chân bơi",
+      "ten_tieng_viet": "Chân bơi",
+      "ten_khoa_hoc": "Heliopais personata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Ô tác",
+      "ten_tieng_viet": "Ô tác Bengal hay ô tác Nam Á",
+      "ten_khoa_hoc": "Houbaropsis bengalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cun cút",
+      "ten_tieng_viet": "Cun cút nhỏ",
+      "ten_khoa_hoc": "Turnix sylvatica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cun cút",
+      "ten_tieng_viet": "Cun cút chân vàng hay cun cút lưng hung",
+      "ten_khoa_hoc": "Turnix tanki",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cun cút",
+      "ten_tieng_viet": "Cun cút sọc hay cun cút lưng nâu",
+      "ten_khoa_hoc": "Turnix suscitator",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà lôi nước",
+      "ten_tieng_viet": "Gà lôi nước",
+      "ten_khoa_hoc": "Hydrophasianus chirurgus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gà lôi nước",
+      "ten_tieng_viet": "Gà lôi nước Ấn Độ",
+      "ten_khoa_hoc": "Metopidius indicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Nhát hoa",
+      "ten_tieng_viet": "Nhát hoa",
+      "ten_khoa_hoc": "Rostratula benghalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cà kheo",
+      "ten_tieng_viet": "Cà kheo cổ đen",
+      "ten_khoa_hoc": "Himantopus himantopus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cà kheo",
+      "ten_tieng_viet": "Cà kheo đen",
+      "ten_khoa_hoc": "Recurvirostra avosetta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Burin",
+      "ten_tieng_viet": "Burin",
+      "ten_khoa_hoc": "Burhinus oedicnemus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Burin",
+      "ten_tieng_viet": "Rẽ mỏ to lớn",
+      "ten_khoa_hoc": "Burhinus recurvirostris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dô nách",
+      "ten_tieng_viet": "Dô nách nâu",
+      "ten_khoa_hoc": "Glareola maldivarum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Te mào",
+      "ten_khoa_hoc": "Vanellus vanellus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Te cựa",
+      "ten_khoa_hoc": "Vanellus duvaucelii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Te vàng",
+      "ten_khoa_hoc": "Vanellus cinereus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Te vặt",
+      "ten_khoa_hoc": "Vanellus indicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi vàng",
+      "ten_khoa_hoc": "Pluvialis fulva",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi xám",
+      "ten_khoa_hoc": "Pluvialis squatarola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi mỏ dài",
+      "ten_khoa_hoc": "Charadrius placidus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi nhỏ",
+      "ten_khoa_hoc": "Charadrius dubius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi khoang cổ",
+      "ten_khoa_hoc": "Charadrius alexandrinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi lưng đen",
+      "ten_khoa_hoc": "Charadrius peronii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi Mông Cổ",
+      "ten_khoa_hoc": "Charadrius mongolus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi lớn",
+      "ten_khoa_hoc": "Charadrius leschenaultii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Choi choi",
+      "ten_tieng_viet": "Choi choi châu Á",
+      "ten_khoa_hoc": "Charadrius veredus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ gà",
+      "ten_khoa_hoc": "Scolopax rusticola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ giun",
+      "ten_khoa_hoc": "Lymnocryptes minimus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ giun lớn hay dẽ giun gỗ",
+      "ten_khoa_hoc": "Gallinago nemoricola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ giun châu Á hay dẽ giun nhọn đuôi",
+      "ten_khoa_hoc": "Gallinago stenura",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ giun Swinhoe",
+      "ten_khoa_hoc": "Gallinago megala",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ giun thường",
+      "ten_khoa_hoc": "Gallinago gallinago",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt chân màng lớn",
+      "ten_khoa_hoc": "Limnodromus semipalmatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt mỏ thẳng đuôi đen hay mỏ nhác",
+      "ten_khoa_hoc": "Limosa limosa",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt mỏ thẳng đuôi vằn",
+      "ten_khoa_hoc": "Limosa lapponica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt mỏ cong bé",
+      "ten_khoa_hoc": "Numenius phaeopus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt mỏ cong lớn",
+      "ten_khoa_hoc": "Numenius arquata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt chân đỏ",
+      "ten_khoa_hoc": "Tringa erythropus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt nâu",
+      "ten_khoa_hoc": "Tringa totanus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt đốm đen",
+      "ten_khoa_hoc": "Tringa stagnatilis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt lớn",
+      "ten_khoa_hoc": "Tringa nebularia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt lớn mỏ vàng",
+      "ten_khoa_hoc": "Tringa guttifer",
+      "ghi_chu": "(EN)"
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt bụng trắng",
+      "ten_khoa_hoc": "Tringa ochropus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt bụng xám",
+      "ten_khoa_hoc": "Tringa glareola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt chân màng bé",
+      "ten_khoa_hoc": "Xenus cinereus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt nhỏ",
+      "ten_khoa_hoc": "Actitis hypoleucos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Choắt lùn đuôi xám",
+      "ten_khoa_hoc": "Heterosceles brevipes",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ khoang",
+      "ten_khoa_hoc": "Arenaria interpres",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ lớn ngực đốm",
+      "ten_khoa_hoc": "Calidris tenuirostris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ lưng nâu",
+      "ten_khoa_hoc": "Calidris canutus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ cổ xám",
+      "ten_khoa_hoc": "Calidris alba",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ cổ hung",
+      "ten_khoa_hoc": "Calidris ruficollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ lưng đen",
+      "ten_khoa_hoc": "Calidris temminckii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ ngón dài",
+      "ten_khoa_hoc": "Calidris subminuta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ đuôi nhọn",
+      "ten_khoa_hoc": "Calidris acuminata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ bụng nâu",
+      "ten_khoa_hoc": "Calidris ferruginea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ trán trắng",
+      "ten_khoa_hoc": "Calidris alpina",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ mỏ thìa",
+      "ten_khoa_hoc": "Eurynorhynchus pygmeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ mỏ rộng",
+      "ten_khoa_hoc": "Limicola falcinellus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ lớn",
+      "ten_khoa_hoc": "Philomachus pugnax",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Dẽ",
+      "ten_tieng_viet": "Dẽ cổ đỏ",
+      "ten_khoa_hoc": "Phalaropus lobatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển đầu trắng",
+      "ten_khoa_hoc": "Larus canus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển chân vàng",
+      "ten_khoa_hoc": "Larus argentatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển chân vàng",
+      "ten_khoa_hoc": "Larus heuglini",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển chân vàng",
+      "ten_khoa_hoc": "Larus cachinnans",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển đầu nâu",
+      "ten_khoa_hoc": "Larus brunnicephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển",
+      "ten_khoa_hoc": "Larus ridibundus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển mỏ ngắn",
+      "ten_khoa_hoc": "Larus saundersi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Mòng biển mỏ đen",
+      "ten_khoa_hoc": "Larus relictus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn chân đen",
+      "ten_khoa_hoc": "Sterna nilotica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn Caxpia",
+      "ten_khoa_hoc": "Sterna caspia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn mào",
+      "ten_khoa_hoc": "Sterna bergii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn hồng",
+      "ten_khoa_hoc": "Sterna dougallii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn Sumatra",
+      "ten_khoa_hoc": "Sterna sumatrana",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn",
+      "ten_khoa_hoc": "Sterna hirundo",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn nhỏ",
+      "ten_khoa_hoc": "Sterna albifrons",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn bụng đen",
+      "ten_khoa_hoc": "Sterna acuticauda",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn lưng nâu",
+      "ten_khoa_hoc": "Sterna anaethetus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn nâu",
+      "ten_khoa_hoc": "Sterna fuscata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn đen",
+      "ten_khoa_hoc": "Chlidonias hybridus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn xám",
+      "ten_khoa_hoc": "Chlidonias leucopterus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn đầu xám",
+      "ten_khoa_hoc": "Anous stolidus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mòng biển",
+      "ten_tieng_viet": "Nhàn trắng",
+      "ten_khoa_hoc": "Gygis alba",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Gầm ghì đá",
+      "ten_khoa_hoc": "Columba livia",
+      "ghi_chu": "(I)"
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Columba pulchricollis",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Bồ câu nâu",
+      "ten_khoa_hoc": "Columba punicea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu sen",
+      "ten_khoa_hoc": "Streptopelia orientalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu ngói",
+      "ten_khoa_hoc": "Streptopelia tranquebarica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu gáy",
+      "ten_khoa_hoc": "Streptopelia chinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Gầm ghì vằn",
+      "ten_khoa_hoc": "Macropygia unchall",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Gầm ghì đầu hung",
+      "ten_khoa_hoc": "Macropygia ruficeps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu luồng",
+      "ten_khoa_hoc": "Chalcophaps indica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Bồ câu nicoba",
+      "ten_khoa_hoc": "Caloenas nicobarica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh đầu xám",
+      "ten_khoa_hoc": "Treron vernans",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh khoang cổ",
+      "ten_khoa_hoc": "Treron bicincta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh đuôi đen",
+      "ten_khoa_hoc": "Treron pompadora",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh mỏ quặp",
+      "ten_khoa_hoc": "Treron curvirostra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh chân vàng",
+      "ten_khoa_hoc": "Treron phoenicoptera",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh seimun",
+      "ten_khoa_hoc": "Treron seimundi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh đuôi nhọn",
+      "ten_khoa_hoc": "Treron apicauda",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh sáo",
+      "ten_khoa_hoc": "Treron sphenura",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Cu xanh bụng trắng",
+      "ten_khoa_hoc": "Treron sieboldii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Gầm ghì lưng xanh",
+      "ten_khoa_hoc": "Ducula aenea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Gầm ghì lưng xanh",
+      "ten_khoa_hoc": "Ducula badia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồ câu",
+      "ten_tieng_viet": "Gầm ghì trắng",
+      "ten_khoa_hoc": "Ducula bicolor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt đuôi ngắn",
+      "ten_khoa_hoc": "Psittinus cyanurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt đuôi ngắn",
+      "ten_khoa_hoc": "Psittacula eupatria",
+      "ghi_chu": "Vẹt má vàng hay còn gọi là xích Psittacula eupatria siamensis : Là phân loài phân bố ở Việt Nam"
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt cổ hồng",
+      "ten_khoa_hoc": "Psittacula krameri",
+      "ghi_chu": "(I)"
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt đầu xám",
+      "ten_khoa_hoc": "Psittacula finschii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt đầu hồng",
+      "ten_khoa_hoc": "Psittacula roseata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt ngực đỏ",
+      "ten_khoa_hoc": "Psittacula alexandri",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt đuôi dài",
+      "ten_khoa_hoc": "Psittacula longicauda",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vẹt",
+      "ten_tieng_viet": "Vẹt lùn",
+      "ten_khoa_hoc": "Loriculus vernalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Khát nước",
+      "ten_khoa_hoc": "Clamator coromandus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Chèo chẹo lớn",
+      "ten_khoa_hoc": "Cuculus sparverioides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Cuculus hyperythrus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Bắt cô trói cột",
+      "ten_khoa_hoc": "Cuculus micropterus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Cu cu",
+      "ten_khoa_hoc": "Cuculus canorus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Cu cu phương đông",
+      "ten_khoa_hoc": "Cuculus saturatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Cuculus horsfieldi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Cu cu nhỏ",
+      "ten_khoa_hoc": "Cuculus poliocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Tìm vịt vằn",
+      "ten_khoa_hoc": "Cacomantis sonneratii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Tìm vịt",
+      "ten_khoa_hoc": "Cacomantis merulinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Tìm vịt nhỏ, tìm vịt trán trắng",
+      "ten_khoa_hoc": "Chrysococcyx minutillus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Tìm vịt lục bảo châu Á, tìm vịt xanh",
+      "ten_khoa_hoc": "Chrysococcyx maculatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Tìm vịt tím",
+      "ten_khoa_hoc": "Chrysococcyx xanthorhynchus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Cu cu đen châu Á",
+      "ten_khoa_hoc": "Surniculus lugubris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Tu hú châu Á",
+      "ten_khoa_hoc": "Eudynamys scolopacea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Phướn nhỏ",
+      "ten_khoa_hoc": "Phaenicophaeus diardi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Phướn",
+      "ten_khoa_hoc": "Phaenicophaeus tristis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Phướn đất mỏ đỏ san hô hay phướn đất",
+      "ten_khoa_hoc": "Carpococcyx renauldi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Bìm bịp lớn",
+      "ten_khoa_hoc": "Centropus sinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu cu",
+      "ten_tieng_viet": "Bìm bịp nhỏ",
+      "ten_khoa_hoc": "Centropus bengalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú lợn",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Tyto longimembris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú lợn",
+      "ten_tieng_viet": "Cú lợn lưng xám",
+      "ten_khoa_hoc": "Tyto alba",
+      "ghi_chu": "nay tách riêng ra thành Tyto javanica (Cú lợn phương Đông)"
+    },
+    {
+      "ho": "Họ Cú lợn",
+      "ten_tieng_viet": "Cú lợn rừng",
+      "ten_khoa_hoc": "Phodilus badius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú mèo latusơ",
+      "ten_khoa_hoc": "Otus spilocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú mèo khoang cổ",
+      "ten_khoa_hoc": "Otus lettia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú mèo khoang cổ",
+      "ten_khoa_hoc": "Otus lempiji",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú mèo nhỏ",
+      "ten_khoa_hoc": "Otus sunia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Dù dì Nêpan",
+      "ten_khoa_hoc": "Bubo nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Dù dì phương đông",
+      "ten_khoa_hoc": "Ketupa zeylonensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Dù dì hung",
+      "ten_khoa_hoc": "Ketupa flavipes",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Dù dì kếtupu",
+      "ten_khoa_hoc": "Ketupa ketupu",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Hù phương đông",
+      "ten_khoa_hoc": "Strix seloputo",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Hù Lào",
+      "ten_khoa_hoc": "Strix leptogrammica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Hù nivicon",
+      "ten_khoa_hoc": "Strix aluco",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú vọ mặt trắng",
+      "ten_khoa_hoc": "Glaucidium brodiei",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú vọ dơlacua",
+      "ten_khoa_hoc": "Glaucidium cuculoides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Hù trán trắng",
+      "ten_khoa_hoc": "Athene brama",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú vọ lưng nâu",
+      "ten_khoa_hoc": "Ninox scutulata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú mèo",
+      "ten_tieng_viet": "Cú lửa",
+      "ten_khoa_hoc": "Asio flammeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú muỗi mỏ quặp",
+      "ten_tieng_viet": "Cú muỗi mỏ quặp",
+      "ten_khoa_hoc": "Batrachostomus hodgsoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú muỗi mỏ quặp",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Batrachostomus javensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú muỗi",
+      "ten_tieng_viet": "Cú muỗi mào",
+      "ten_khoa_hoc": "Eurostopodus macrotis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú muỗi",
+      "ten_tieng_viet": "Cú muỗi Ấn Độ",
+      "ten_khoa_hoc": "Caprimulgus indicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú muỗi",
+      "ten_tieng_viet": "Cú muỗi đuôi dài",
+      "ten_khoa_hoc": "Caprimulgus macrurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú muỗi",
+      "ten_tieng_viet": "Cú muỗi châu Á",
+      "ten_khoa_hoc": "Caprimulgus asiaticus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cú muỗi",
+      "ten_tieng_viet": "Cú muỗi lưng xám",
+      "ten_khoa_hoc": "Caprimulgus affinis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến núi",
+      "ten_khoa_hoc": "Aerodramus brevirostris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Aerodramus rogersi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Aerodramus maximus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến hàng",
+      "ten_khoa_hoc": "Aerodramus fuciphagus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến hông xám",
+      "ten_khoa_hoc": "Aerodramus germani",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến đuôi nhọn họng trắng hay yến đuôi cứng hông trắng",
+      "ten_khoa_hoc": "Hirundapus caudacutus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến đuôi nhọn lưng bạc hay yến đuôi cứng bụng trắng",
+      "ten_khoa_hoc": "Hirundapus cochinchinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến đuôi nhọn lưng nâu hay yến đuôi cứng lớn",
+      "ten_khoa_hoc": "Hirundapus giganteus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến cọ châu Á hay yến cọ",
+      "ten_khoa_hoc": "Cypsiurus balasiensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến hông trắng",
+      "ten_khoa_hoc": "Apus pacificus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến",
+      "ten_tieng_viet": "Yến cằm trắng",
+      "ten_khoa_hoc": "Apus nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Yến mào",
+      "ten_tieng_viet": "Yến mào",
+      "ten_khoa_hoc": "Hemiprocne coronata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Nuốc",
+      "ten_tieng_viet": "Nuốc bụng đỏ",
+      "ten_khoa_hoc": "Harpactes erythrocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Nuốc",
+      "ten_tieng_viet": "Nuốc bụng vàng",
+      "ten_khoa_hoc": "Harpactes oreskios",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Nuốc",
+      "ten_tieng_viet": "Nuốc đuôi hồng",
+      "ten_khoa_hoc": "Harpactes wardi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Bồng chanh rừng",
+      "ten_khoa_hoc": "Alcedo hercules",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Bồng chanh , bói cá châu Âu, bói cá sông",
+      "ten_khoa_hoc": "Alcedo atthis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Bồng chanh tai xanh",
+      "ten_khoa_hoc": "Alcedo meninting",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Bồng chanh đỏ, bồng chanh lưng đen",
+      "ten_khoa_hoc": "Ceyx erithacus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Sả vằn",
+      "ten_khoa_hoc": "Lacedo pulchella",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Sả mỏ rộng",
+      "ten_khoa_hoc": "Pelargopsis capensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Sả hung",
+      "ten_khoa_hoc": "Halcyon coromanda",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Sả đầu nâu",
+      "ten_khoa_hoc": "Halcyon smyrnensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Sả đầu đen",
+      "ten_khoa_hoc": "Halcyon pileata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Sả khoang cổ",
+      "ten_khoa_hoc": "Todirhamphus chloris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Bói cá lớn",
+      "ten_khoa_hoc": "Megaceryle lugubris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bồng chanh (Sả, Bói cá)",
+      "ten_tieng_viet": "Bói cá nhỏ",
+      "ten_khoa_hoc": "Ceryle rudis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trảu",
+      "ten_tieng_viet": "Trảu lớn",
+      "ten_khoa_hoc": "Nyctyornis athertoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trảu",
+      "ten_tieng_viet": "Trảu đầu hung",
+      "ten_khoa_hoc": "Merops orientalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trảu",
+      "ten_tieng_viet": "Trảu đầu nâu",
+      "ten_khoa_hoc": "Merops viridis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trảu",
+      "ten_tieng_viet": "Trảu ngực nâu",
+      "ten_khoa_hoc": "Merops philippinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trảu",
+      "ten_tieng_viet": "Trảu họng vàng",
+      "ten_khoa_hoc": "Merops leschenaulti",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sả rừng (họ Trả)",
+      "ten_tieng_viet": "Sả rừng",
+      "ten_khoa_hoc": "Coracias benghalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sả rừng (họ Trả)",
+      "ten_tieng_viet": "Yểng quạ",
+      "ten_khoa_hoc": "Eurystomus orientalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đầu rìu",
+      "ten_tieng_viet": "Đầu rìu",
+      "ten_khoa_hoc": "Upupa epops",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hồng hoàng",
+      "ten_tieng_viet": "Cao cát bụng trắng",
+      "ten_khoa_hoc": "Anthracoceros albirostris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hồng hoàng",
+      "ten_tieng_viet": "Cao cát đen",
+      "ten_khoa_hoc": "Anthracoceros malayanus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hồng hoàng",
+      "ten_tieng_viet": "Hồng hoàng",
+      "ten_khoa_hoc": "Buceros bicornis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hồng hoàng",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Anorrhinus austeni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hồng hoàng",
+      "ten_tieng_viet": "Niệc đầu trắng",
+      "ten_khoa_hoc": "Aceros comatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hồng hoàng",
+      "ten_tieng_viet": "Niệc cổ hung",
+      "ten_khoa_hoc": "Aceros nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hồng hoàng",
+      "ten_tieng_viet": "Niệc mỏ vằn",
+      "ten_khoa_hoc": "Aceros undulatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc lớn hay Thầy chùa lớn",
+      "ten_khoa_hoc": "Megalaima virens",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc đít đỏ hay Thầy chùa đít đỏ",
+      "ten_khoa_hoc": "Megalaima lagrandieri",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc bụng nâu hay Thầy chùa bụng nâu",
+      "ten_khoa_hoc": "Megalaima lineata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc đầu xám hay Thầy chùa đầu xám",
+      "ten_khoa_hoc": "Megalaima faiostricta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc đầu vàng",
+      "ten_khoa_hoc": "Megalaima franklinii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc trán vàng",
+      "ten_khoa_hoc": "Megalaima oorti",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc họng xanh hay Cu rốc đầu đỏ",
+      "ten_khoa_hoc": "Megalaima asiatica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc tai đen",
+      "ten_khoa_hoc": "Megalaima incognita",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc đầu đen",
+      "ten_khoa_hoc": "Megalaima australis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Cu rốc",
+      "ten_tieng_viet": "Cu rốc cổ đỏ",
+      "ten_khoa_hoc": "Megalaima haemacephala",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Vẹo cổ",
+      "ten_khoa_hoc": "Jynx torquilla",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến lùn đầu vàng",
+      "ten_khoa_hoc": "Picumnus innominatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến lùn mày trắng",
+      "ten_khoa_hoc": "Sasia ochracea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nhỏ nâu xám",
+      "ten_khoa_hoc": "Dendrocopos canicapillus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nhỏ mày trắng",
+      "ten_khoa_hoc": "Dendrocopos macei",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nhỏ ngực đốm",
+      "ten_khoa_hoc": "Dendrocopos atratus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nhỏ bụng hung",
+      "ten_khoa_hoc": "Dendrocopos hyperythrus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nhỏ trán vàng",
+      "ten_khoa_hoc": "Dendrocopos darjellensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nhỏ ngực đỏ",
+      "ten_khoa_hoc": "Dendrocopos cathpharius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nhỏ sườn đỏ",
+      "ten_khoa_hoc": "Dendrocopos major",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nâu",
+      "ten_khoa_hoc": "Celeus brachyurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến đen bụng trắng",
+      "ten_khoa_hoc": "Dryocopus javensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến xanh cánh đỏ",
+      "ten_khoa_hoc": "Picus chlorolophus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến xanh gáy vàng",
+      "ten_khoa_hoc": "Picus flavinucha",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến xanh bụng vàng",
+      "ten_khoa_hoc": "Picus vittatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến xanh bụng vằn",
+      "ten_khoa_hoc": "Picus xanthopygaeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến đầu đỏ hay Gõ kiến xanh cổ đỏ",
+      "ten_khoa_hoc": "Picus rabieri",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến xanh hông đỏ",
+      "ten_khoa_hoc": "Picus erythropygius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến xanh gáy đen",
+      "ten_khoa_hoc": "Picus canus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến vàng nhỏ",
+      "ten_khoa_hoc": "Dinopium javanense",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến vàng lớn",
+      "ten_khoa_hoc": "Chrysocolaptes lucidus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nâu đỏ",
+      "ten_khoa_hoc": "Gecinulus grantia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến nâu cổ đỏ",
+      "ten_khoa_hoc": "Blythipicus pyrrhotis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến đầu rằn",
+      "ten_khoa_hoc": "Meiglyptes jugularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến đen họng trắng",
+      "ten_khoa_hoc": "Hemicircus canente",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Gõ kiến",
+      "ten_tieng_viet": "Gõ kiến xám",
+      "ten_khoa_hoc": "Mulleripicus pulverulentus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mỏ rộng",
+      "ten_tieng_viet": "Mỏ rộng đen hay mỏ rộng tối màu",
+      "ten_khoa_hoc": "Corydon sumatranus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mỏ rộng",
+      "ten_tieng_viet": "Mỏ rộng đỏ hay mỏ rộng đen đỏ",
+      "ten_khoa_hoc": "Cymbirhynchus macrorhynchos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mỏ rộng",
+      "ten_tieng_viet": "Mỏ rộng hồng hay mỏ rộng sọc dọc",
+      "ten_khoa_hoc": "Eurylaimus javanicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mỏ rộng",
+      "ten_tieng_viet": "Mỏ rộng xanh hay mỏ rộng đuôi dài",
+      "ten_khoa_hoc": "Psarisomus dalhousiae",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Mỏ rộng",
+      "ten_tieng_viet": "Mỏ rộng hung hay mỏ rộng ngực bạc",
+      "ten_khoa_hoc": "Serilophus lunatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt nâu hay đuôi cụt có tai",
+      "ten_khoa_hoc": "Pitta phayrei",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt gáy xanh",
+      "ten_khoa_hoc": "Pitta nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt đầu xám",
+      "ten_khoa_hoc": "Pitta soror",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt đầu hung hay đuôi cụt gáy bạc",
+      "ten_khoa_hoc": "Pitta oatesi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt đầu đỏ hay đuôi cụt lam",
+      "ten_khoa_hoc": "Pitta cyanea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt bụng sọc ngang",
+      "ten_khoa_hoc": "Pitta elliotii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt đầu đen hay đuôi cụt mào",
+      "ten_khoa_hoc": "Pitta sordida",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt bụng đỏ hay đuôi cụt tiên",
+      "ten_khoa_hoc": "Pitta nympha",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cụt",
+      "ten_tieng_viet": "Đuôi cụt cánh xanh",
+      "ten_khoa_hoc": "Pitta moluccensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sơn ca",
+      "ten_tieng_viet": "Sơn ca Java",
+      "ten_khoa_hoc": "Mirafra javanica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sơn ca",
+      "ten_tieng_viet": "Sơn ca Đông Dương",
+      "ten_khoa_hoc": "Mirafra erythrocephala",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sơn ca",
+      "ten_tieng_viet": "Sơn ca phương Đông",
+      "ten_khoa_hoc": "Alauda gulgula",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Én cát hay nhạn nâu xám",
+      "ten_khoa_hoc": "Riparia riparia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Én cát họng nâu hay nhạn nâu đỏ",
+      "ten_khoa_hoc": "Riparia paludicola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Én núi đá tối màu hay nhạn nâu hung",
+      "ten_khoa_hoc": "Ptyonoprogne concolor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Nhạn bụng trắng",
+      "ten_khoa_hoc": "Hirundo rustica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Nhạn Thái Bình Dương hay nhạn đuôi đen",
+      "ten_khoa_hoc": "Hirundo tahitica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Nhạn đuôi cứng hay nhạn đầu hung",
+      "ten_khoa_hoc": "Hirundo smithii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Nhạn phao câu đỏ hay nhạn bụng xám",
+      "ten_khoa_hoc": "Cecropis daurica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Nhạn bụng hung",
+      "ten_khoa_hoc": "Cecropis badia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Én nhà hay nhạn hông trắng Siberi",
+      "ten_khoa_hoc": "Delichon urbica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Én nhà châu Á hay nhạn hông trắng châu Á",
+      "ten_khoa_hoc": "Delichon dasypus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Én",
+      "ten_tieng_viet": "Én nhà Nepal hay nhạn hông trắng Nepal",
+      "ten_khoa_hoc": "Delichon nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Chìa vôi rừng",
+      "ten_khoa_hoc": "Dendronanthus indicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Chìa vôi trắng",
+      "ten_khoa_hoc": "Motacilla alba",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Chìa vôi lưng đen",
+      "ten_khoa_hoc": "Motacilla lugens",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Chìa vôi đầu vàng",
+      "ten_khoa_hoc": "Motacilla citreola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Chìa vôi vàng hay chìa vôi đầu lam",
+      "ten_khoa_hoc": "Motacilla flava",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Chìa vôi xám hay chìa vôi núi",
+      "ten_khoa_hoc": "Motacilla cinerea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Manh lớn",
+      "ten_khoa_hoc": "Anthus rufulus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Manh Vân Nam",
+      "ten_khoa_hoc": "Anthus hodgsoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Manh họng đỏ",
+      "ten_khoa_hoc": "Anthus cervinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Manh hồng",
+      "ten_khoa_hoc": "Anthus roseatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Manh Nhật Bản",
+      "ten_khoa_hoc": "Anthus spinoletta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chìa vôi",
+      "ten_tieng_viet": "Manh lưng đỏ",
+      "ten_khoa_hoc": "Anthus rubescens",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo xám lớn",
+      "ten_khoa_hoc": "Coracina macei",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo xám nhỏ",
+      "ten_khoa_hoc": "Coracina polioptera",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo xám",
+      "ten_khoa_hoc": "Coracina melaschistos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo hồng",
+      "ten_khoa_hoc": "Pericrocotus roseus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo cánh trắng",
+      "ten_khoa_hoc": "Pericrocotus cantonensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo trắng lớn",
+      "ten_khoa_hoc": "Pericrocotus divaricatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo nhỏ",
+      "ten_khoa_hoc": "Pericrocotus cinnamomeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo đỏ đuôi dài",
+      "ten_khoa_hoc": "Pericrocotus ethologus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo đỏ mỏ ngắn",
+      "ten_khoa_hoc": "Pericrocotus brevirostris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo đỏ lớn",
+      "ten_khoa_hoc": "Pericrocotus flammeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo má xám",
+      "ten_khoa_hoc": "Pericrocotus solaris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo",
+      "ten_tieng_viet": "Phường chèo đen",
+      "ten_khoa_hoc": "Hemipus picatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Chào mào mỏ lớn",
+      "ten_khoa_hoc": "Spizixos canifrons",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Chào mào khoang cổ",
+      "ten_khoa_hoc": "Spizixos semitorques",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Chào mào vạch",
+      "ten_khoa_hoc": "Pycnonotus striatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Chào mào vàng đầu đen",
+      "ten_khoa_hoc": "Pycnonotus atriceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Chào mào vàng mào đen",
+      "ten_khoa_hoc": "Rubigula flaviventris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Chào mào",
+      "ten_khoa_hoc": "Pycnonotus jocosus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Bông lau ngực nâu",
+      "ten_khoa_hoc": "Pycnonotus xanthorrhous",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Bông lau Trung Quốc",
+      "ten_khoa_hoc": "Pycnonotus sinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Bông lau tai trắng hay Bông lau đít đỏ",
+      "ten_khoa_hoc": "Pycnonotus aurigaster",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Bông lau họng vạch",
+      "ten_khoa_hoc": "Pycnonotus finlaysoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Bông lau vàng",
+      "ten_khoa_hoc": "Pycnonotus flavescens",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Bông lau mày trắng",
+      "ten_khoa_hoc": "Pycnonotus goiavier",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Bông lau tai vằn",
+      "ten_khoa_hoc": "Pycnonotus blanfordi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Cành cạch lớn",
+      "ten_khoa_hoc": "Alophoixus pallidus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Cành cạch bụng hung",
+      "ten_khoa_hoc": "Alophoixus ochraceus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Cành cạch nhỏ",
+      "ten_khoa_hoc": "Iole propinqua",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Cành cạch xám",
+      "ten_khoa_hoc": "Hemixos flavala",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Cành cạch hung",
+      "ten_khoa_hoc": "Hemixos castanonotus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Cành cạch núi",
+      "ten_khoa_hoc": "Ixos mcclellandii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chào mào",
+      "ten_tieng_viet": "Cành cạch đen",
+      "ten_khoa_hoc": "Hypsipetes leucocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim xanh",
+      "ten_tieng_viet": "Chim xanh Nam Bộ hay chim xanh cánh lam",
+      "ten_khoa_hoc": "Chloropsis cochinchinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim xanh",
+      "ten_tieng_viet": "Chim xanh trán vàng hay chim xanh ngực vàng",
+      "ten_khoa_hoc": "Chloropsis aurifrons",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim xanh",
+      "ten_tieng_viet": "Chim xanh hông vàng hay chim xanh bụng cam",
+      "ten_khoa_hoc": "Chloropsis hardwickii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim nghệ",
+      "ten_tieng_viet": "Chim nghệ ngực vàng hay chim nghệ thường",
+      "ten_khoa_hoc": "Aegithina tiphia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim nghệ",
+      "ten_tieng_viet": "Chim nghệ lớn",
+      "ten_khoa_hoc": "Aegithina lafresnayei",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lội suối",
+      "ten_tieng_viet": "Lội suối hay hét nước nâu",
+      "ten_khoa_hoc": "Cinclus pallasii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đá họng trắng",
+      "ten_khoa_hoc": "Monticola gularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đá bụng hung",
+      "ten_khoa_hoc": "Monticola rufiventris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đá",
+      "ten_khoa_hoc": "Monticola solitarius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét xanh",
+      "ten_khoa_hoc": "Myophonus caeruleus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét vàng",
+      "ten_khoa_hoc": "Zoothera citrina",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét Sibêri",
+      "ten_khoa_hoc": "Zoothera sibirica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Sáo đất nâu hung",
+      "ten_khoa_hoc": "Zoothera mollissima",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Sáo đất Dixon",
+      "ten_khoa_hoc": "Zoothera dixoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Sáo đất",
+      "ten_khoa_hoc": "Zoothera dauma",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Sáo dài mỏ to",
+      "ten_khoa_hoc": "Zoothera monticola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Sáo đất nâu",
+      "ten_khoa_hoc": "Zoothera marginata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét lưng đen",
+      "ten_khoa_hoc": "Turdus hortulorum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét ngực đen",
+      "ten_khoa_hoc": "Turdus dissimilis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét bụng trắng",
+      "ten_khoa_hoc": "Turdus cardis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đen cánh trắng",
+      "ten_khoa_hoc": "Turdus boulboul",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đen",
+      "ten_khoa_hoc": "Turdus merula",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét hung",
+      "ten_khoa_hoc": "Turdus rubrocanus",
+      "ghi_chu": "(Turdus rybrocanus ???)"
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét mày trắng",
+      "ten_khoa_hoc": "Turdus obscurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét lưng hung",
+      "ten_khoa_hoc": "Turdus naumanni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét Trung Quốc",
+      "ten_khoa_hoc": "Turdus mupinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đuôi cụt bụng vằn",
+      "ten_khoa_hoc": "Brachypteryx stellata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đuôi cụt mày trắng",
+      "ten_khoa_hoc": "Brachypteryx leucophrys",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hoét",
+      "ten_tieng_viet": "Hoét đuôi cụt xanh",
+      "ten_khoa_hoc": "Brachypteryx montana",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiền chiện đồng hung",
+      "ten_khoa_hoc": "Cisticola juncidis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiền chiện đồng vàng",
+      "ten_khoa_hoc": "Cisticola exilis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiền chiện núi",
+      "ten_khoa_hoc": "Prinia polychroa",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiền chiện họng đen",
+      "ten_khoa_hoc": "Prinia atrogularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiền chiện đầu nâu",
+      "ten_khoa_hoc": "Prinia rufescens",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiện chiện lưng xám",
+      "ten_khoa_hoc": "Prinia hodgsonii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiền chiện bụng vàng",
+      "ten_khoa_hoc": "Prinia flaviventris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chiền chiện",
+      "ten_tieng_viet": "Chiền chiện bụng hung",
+      "ten_khoa_hoc": "Prinia inornata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đuôi cụt bụng vàng",
+      "ten_khoa_hoc": "Tesia castaneocoronata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đuôi cụt",
+      "ten_khoa_hoc": "Tesia olivea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đuôi cụt bụng xanh",
+      "ten_khoa_hoc": "Tesia cyaniventer",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích châu Á",
+      "ten_khoa_hoc": "Urosphena squameiceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích bụi rậm",
+      "ten_khoa_hoc": "Cettia canturians",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích Vân Nam",
+      "ten_khoa_hoc": "Cettia pallidipes",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích chân khỏe",
+      "ten_khoa_hoc": "Cettia fortipes",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích mày vàng",
+      "ten_khoa_hoc": "Cettia flavolivacea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích ngực hung",
+      "ten_khoa_hoc": "Bradypterus tacsanowskius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích nâu đỏ",
+      "ten_khoa_hoc": "Bradypterus seebohmi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích ngực vàng",
+      "ten_khoa_hoc": "Bradypterus luteoventris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đầm lầy nhỏ",
+      "ten_khoa_hoc": "Locustella lanceolata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đầm lầy lớn",
+      "ten_khoa_hoc": "Locustella certhiola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đầu nhọn mày đen",
+      "ten_khoa_hoc": "Acrocephalus bistrigiceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích sậy lớn",
+      "ten_khoa_hoc": "Acrocephalus arundinaceus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đầu nhọn Phương đông",
+      "ten_khoa_hoc": "Acrocephalus orientalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đầu nhọn",
+      "ten_khoa_hoc": "Acrocephalus stentoreus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích mỏ rộng",
+      "ten_khoa_hoc": "Acrocephalus aedon",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích bông đầu vàng",
+      "ten_khoa_hoc": "Orthotomus cuculatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích bông đuôi dài",
+      "ten_khoa_hoc": "Orthotomus sutorius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích bông cánh vàng",
+      "ten_khoa_hoc": "Orthotomus atrogularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích bông xám tro",
+      "ten_khoa_hoc": "Orthotomus reficeps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích nâu",
+      "ten_khoa_hoc": "Phylloscopus fuscatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích bụng hung",
+      "ten_khoa_hoc": "Phylloscopus subaffinis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích bụng trắng",
+      "ten_khoa_hoc": "Phylloscopus schwarzi",
+      "ghi_chu": "(Phylloscopus aschwarzi ???)"
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích dải hung",
+      "ten_khoa_hoc": "Phylloscopus pulcher",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích mày xám",
+      "ten_khoa_hoc": "Phylloscopus maculipennis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích hông vàng",
+      "ten_khoa_hoc": "Phylloscopus proregulus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích mày lớn",
+      "ten_khoa_hoc": "Phylloscopus inornatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích Phương bắc",
+      "ten_khoa_hoc": "Phylloscopus borealis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích xanh lục",
+      "ten_khoa_hoc": "Phylloscopus trochiloides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích chân xám",
+      "ten_khoa_hoc": "Phylloscopus tenellipes",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích lá Sakhalin",
+      "ten_khoa_hoc": "Phylloscopus borealoides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích mày vàng",
+      "ten_khoa_hoc": "Phylloscopus coronatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đuôi xám",
+      "ten_khoa_hoc": "Phylloscopus reguloides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đuôi trắng",
+      "ten_khoa_hoc": "Phylloscopus davisoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích ngực vàng",
+      "ten_khoa_hoc": "Phylloscopus ricketti",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi mày đen",
+      "ten_khoa_hoc": "Seicercus affinis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi má xám",
+      "ten_khoa_hoc": "Seicercus poliogenys",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi đầu hung",
+      "ten_khoa_hoc": "Seicercus castaniceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi mặt hung",
+      "ten_khoa_hoc": "Abroscopus albogularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi mỏ vàng",
+      "ten_khoa_hoc": "Abroscopus superciliaris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi mặt đen",
+      "ten_khoa_hoc": "Abroscopus schisticeps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi mỏ rộng",
+      "ten_khoa_hoc": "Tickellia hodgsoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chiền chiện lớn hay chiền chiện sọc",
+      "ten_khoa_hoc": "Megalurus palustris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đuôi dài phao câu hung hay chích đuôi dài",
+      "ten_khoa_hoc": "Graminicola bengalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi mào xám",
+      "ten_khoa_hoc": "Seicercus tephrocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi Bianchi",
+      "ten_khoa_hoc": "Seicercus valentini",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Lâm oanh (Chim chích)",
+      "ten_tieng_viet": "Chích đớp ruồi đuôi phẳng",
+      "ten_khoa_hoc": "Seicercus soror",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi xám",
+      "ten_khoa_hoc": "Muscicapa griseisticta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi Sibêri",
+      "ten_khoa_hoc": "Muscicapa sibirica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi nâu",
+      "ten_khoa_hoc": "Muscicapa dauurica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Muscicapa williamsoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi ngực nâu",
+      "ten_khoa_hoc": "Muscicapa muttui",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi đuôi hung",
+      "ten_khoa_hoc": "Muscicapa ferruginea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi vàng",
+      "ten_khoa_hoc": "Ficedula zanthopygia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi lưng vàng",
+      "ten_khoa_hoc": "Ficedula narcissina",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi Mugi",
+      "ten_khoa_hoc": "Ficedula mugimaki",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi họng hung",
+      "ten_khoa_hoc": "Ficedula strophiata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi taiga (???)",
+      "ten_khoa_hoc": "Ficedula albicilla",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi mày trắng",
+      "ten_khoa_hoc": "Ficedula hyperythra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi họng trắng",
+      "ten_khoa_hoc": "Ficedula monileger",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi mày hung",
+      "ten_khoa_hoc": "Ficedula solitaris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi đen mày trắng",
+      "ten_khoa_hoc": "Ficedula westermanni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi mắt đen",
+      "ten_khoa_hoc": "Ficedula tricolor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi đầu xanh",
+      "ten_khoa_hoc": "Ficedula sapphira",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi Nhật Bản",
+      "ten_khoa_hoc": "Cyanoptila cyanomelana",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi xanh xám",
+      "ten_khoa_hoc": "Eumyias thalassina",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi lớn",
+      "ten_khoa_hoc": "Niltava grandis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi trán đen",
+      "ten_khoa_hoc": "Niltava macgrigoriae",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi cằm đen",
+      "ten_khoa_hoc": "Niltava davidi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi họng hung",
+      "ten_khoa_hoc": "Niltava vivida",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi trắng",
+      "ten_khoa_hoc": "Cyornis concretus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi Hải Nam",
+      "ten_khoa_hoc": "Cyornis hainanus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi cằm xanh",
+      "ten_khoa_hoc": "Cyornis rubeculoides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi họng hung",
+      "ten_khoa_hoc": "Cyornis banyumas",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi họng vàng",
+      "ten_khoa_hoc": "Cyornis tickelliae",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi xanh",
+      "ten_khoa_hoc": "Muscicapella hodgsoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đớp ruồi đầu xám",
+      "ten_khoa_hoc": "Culicicapa ceylonensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh Nhật Bản (???) hay Oanh robin",
+      "ten_khoa_hoc": "Erithacus akahige",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh đuôi đỏ",
+      "ten_khoa_hoc": "Luscinia sibilans",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh cổ đỏ",
+      "ten_khoa_hoc": "Luscinia calliope",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh cổ xanh",
+      "ten_khoa_hoc": "Luscinia svecica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh lưng xanh",
+      "ten_khoa_hoc": "Luscinia cyane",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh đuôi cụt lưng xanh",
+      "ten_khoa_hoc": "Tarsiger cyanurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh đuôi nhọn lưng vàng",
+      "ten_khoa_hoc": "Tarsiger chrysaeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh đuôi nhọn mày trắng",
+      "ten_khoa_hoc": "Tarsiger indicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Chích chòe lửa",
+      "ten_khoa_hoc": "Copsychus malabaricus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Chích chòe than hay Chìa vôi",
+      "ten_khoa_hoc": "Cpsychus saularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Chích chòe đất",
+      "ten_khoa_hoc": "Copsychus Sechllarum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Chích chòe nước nhỏ",
+      "ten_khoa_hoc": "Enicurus scouleri",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Chích chòe nước trán trắng",
+      "ten_khoa_hoc": "Enicurus schistaceus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Chích chòe nước đầu trắng",
+      "ten_khoa_hoc": "Enicurus leschenaulti",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Chích chòe nước đốm trắng",
+      "ten_khoa_hoc": "Enicurus maculatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đuôi đỏ núi đá trán đen",
+      "ten_khoa_hoc": "Phoenicurus ochruros",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đuôi đỏ núi đá trán xám",
+      "ten_khoa_hoc": "Phoenicurus auroreus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đuôi đỏ núi đá mày xanh",
+      "ten_khoa_hoc": "Phoenicurus frontalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đuôi đỏ đầu trắng",
+      "ten_khoa_hoc": "Chaimarrornis leucocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Đuôi đỏ xanh",
+      "ten_khoa_hoc": "Rhyacornis fuliginosus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Hoét đuôi dài",
+      "ten_khoa_hoc": "Hodgsonius phaenicuroides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh đuôi trắng",
+      "ten_khoa_hoc": "Cinclidium leucurum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Saxicola maura",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Oanh mày xanh",
+      "ten_khoa_hoc": "Cinclidium frontale",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Cô cô đầu xám",
+      "ten_khoa_hoc": "Cochoa purpurea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Cô cô xanh",
+      "ten_khoa_hoc": "Cochoa viridis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Sẻ bụi đen",
+      "ten_khoa_hoc": "Saxicola caprata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Sẻ bụi lưng xanh",
+      "ten_khoa_hoc": "Saxicola jerdoni",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đớp ruồi (Họ Chích chòe)",
+      "ten_tieng_viet": "Sẻ bụi xám",
+      "ten_khoa_hoc": "Saxicola ferrea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Rẻ quạt",
+      "ten_tieng_viet": "Rẻ quạt bụng vàng",
+      "ten_khoa_hoc": "Rhipidura hypoxantha",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Rẻ quạt",
+      "ten_tieng_viet": "Rẻ quạt họng trắng",
+      "ten_khoa_hoc": "Rhipidura albicollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Rẻ quạt",
+      "ten_tieng_viet": "Rẻ quạt mày trắng",
+      "ten_khoa_hoc": "Rhipidura aureola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Rẻ quạt",
+      "ten_tieng_viet": "Rẻ quạt Java",
+      "ten_khoa_hoc": "Rhipidura javanica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim thiên đường",
+      "ten_tieng_viet": "Đớp ruồi xanh gáy đen",
+      "ten_khoa_hoc": "Hypothymis azurea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim thiên đường",
+      "ten_tieng_viet": "Thiên đường đuôi đen",
+      "ten_khoa_hoc": "Terpsiphone atrocaudata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim thiên đường",
+      "ten_tieng_viet": "Thiên đường đuôi phướn",
+      "ten_khoa_hoc": "Terpsiphone paradisi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bách thanh lưng nâu",
+      "ten_tieng_viet": "Bách thanh lưng nâu",
+      "ten_khoa_hoc": "Pachycephala grisola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Bồ chao, Liếu điểu",
+      "ten_khoa_hoc": "Garrulax perspicillatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu họng vàng",
+      "ten_khoa_hoc": "Garrulax albogularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đầu trắng",
+      "ten_khoa_hoc": "Garrulax leucolophus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu khoang cổ",
+      "ten_khoa_hoc": "Garrulax monileger",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu ngực đen",
+      "ten_khoa_hoc": "Garrulax pectoralis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đầu đen",
+      "ten_khoa_hoc": "Garrulax milleti",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu xám",
+      "ten_khoa_hoc": "Garrulax maesi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu bạc má",
+      "ten_khoa_hoc": "Garrulax chinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đầu xám",
+      "ten_khoa_hoc": "Garrulax vassali",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu cằm hung",
+      "ten_khoa_hoc": "Garrulax rufogularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu Kon Ka Kinh",
+      "ten_khoa_hoc": "Garrulax konkakinhensis",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu ngực đốm",
+      "ten_khoa_hoc": "Garrulax merulinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi",
+      "ten_khoa_hoc": "Garrulax canorus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Bò chiêu",
+      "ten_khoa_hoc": "Garrulax sannio",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu vằn",
+      "ten_khoa_hoc": "Garrulax subunicolor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu vảy",
+      "ten_khoa_hoc": "Garrulax squamatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mặt đen",
+      "ten_khoa_hoc": "Garrulax affinis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đầu hung",
+      "ten_khoa_hoc": "Garrulax erythrocephalus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu Ngọc Linh",
+      "ten_khoa_hoc": "Garrulax ngoclinhensis",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đầu đen má xám",
+      "ten_khoa_hoc": "Garrulax yersini",
+      "ghi_chu": "(E), (EN)"
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu cánh đỏ",
+      "ten_khoa_hoc": "Garrulax formosus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đuôi đỏ",
+      "ten_khoa_hoc": "Garrulax milnei",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mặt đỏ",
+      "ten_khoa_hoc": "Liocichla phoenicea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Chuối tiêu mỏ to",
+      "ten_khoa_hoc": "Malacocincla abbotti",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Chuối tiêu đất",
+      "ten_khoa_hoc": "Pellorneum tickelli",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Chuối tiêu họng đốm",
+      "ten_khoa_hoc": "Pellorneum albiventre",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Chuối tiêu ngực đốm",
+      "ten_khoa_hoc": "Pellorneum ruficeps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Chuối tiêu đuôi ngắn",
+      "ten_khoa_hoc": "Malacopteron cinereum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi đất mỏ dài",
+      "ten_khoa_hoc": "Pomatorhinus hypoleucos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi đất má trắng",
+      "ten_khoa_hoc": "Pomatorhinus erythrocnemis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi đất mày trắng",
+      "ten_khoa_hoc": "Pomatorhinus schisticeps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi đất ngực luốc",
+      "ten_khoa_hoc": "Pomatorhinus ruficollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi đất mỏ đỏ",
+      "ten_khoa_hoc": "Pomatorhinus ochraceiceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi đất ngực hung",
+      "ten_khoa_hoc": "Pomatorhinus ferruginosus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi mỏ cong",
+      "ten_khoa_hoc": "Xiphirhynchus superciliaris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi mỏ dài hay Khướu mỏ dài",
+      "ten_khoa_hoc": "Jabouilleia danjoui",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đuôi cụt",
+      "ten_khoa_hoc": "Rimator malacoptilus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đá hoa",
+      "ten_khoa_hoc": "Napothera crispifrons",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đá đuôi ngắn",
+      "ten_khoa_hoc": "Napothera brevicaudata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đá nhỏ",
+      "ten_khoa_hoc": "Napothera epilepidota",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đất đuôi cụt",
+      "ten_khoa_hoc": "Pnoepyga albiventer",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đất đuôi cụt Pigmi hay Khướư đất Pigmi",
+      "ten_khoa_hoc": "Pnoepyga pusilla",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đất hung",
+      "ten_khoa_hoc": "Spelaeornis formosus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đất đuôi dài",
+      "ten_khoa_hoc": "Spelaeornis chocolatinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu bụi đầu hung",
+      "ten_khoa_hoc": "Stachyris ambigua",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu bụi đầu đỏ hay Khướư bụi hung đỏ",
+      "ten_khoa_hoc": "Stachyris ruficeps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu bụi vàng",
+      "ten_khoa_hoc": "Stachyris chrysaea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu đá mun hay Khướư mun",
+      "ten_khoa_hoc": "Stachyris herberti",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu bụi đầu đen",
+      "ten_khoa_hoc": "Stachyris nigriceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu bụi đốm đỏ",
+      "ten_khoa_hoc": "Stachyris striolata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Chích chạch má vàng",
+      "ten_khoa_hoc": "Macronous gularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Chích chạch má xám",
+      "ten_khoa_hoc": "Macronous kelleyi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi nhỏ",
+      "ten_khoa_hoc": "Timalia pileata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Họa mi mỏ ngắn",
+      "ten_khoa_hoc": "Chrysomma sinense",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Kim oanh tai bạc",
+      "ten_khoa_hoc": "Leiothrix argentauris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Kim oanh mỏ đỏ hay Chim tương tư mỏ hồng",
+      "ten_khoa_hoc": "Leiothrix lutea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu hông đỏ",
+      "ten_khoa_hoc": "Cutia nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mỏ quặp bụng hung",
+      "ten_khoa_hoc": "Pteruthius rufiventer",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mỏ quặp mày trắng",
+      "ten_khoa_hoc": "Pteruthius flaviscapis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mỏ quặp tai đen",
+      "ten_khoa_hoc": "Pteruthius melanotis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mỏ quặp cánh vàng",
+      "ten_khoa_hoc": "Pteruthius aenobarbus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mỏ quặp cánh vàng (?)",
+      "ten_khoa_hoc": "Gampsorhynchus rufulus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu vằn Vân Nam",
+      "ten_khoa_hoc": "Actinodura ramsayi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu vằn đầu đen",
+      "ten_khoa_hoc": "Actinodura sodangorum",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướư vằn gáy xanh",
+      "ten_khoa_hoc": "Actinodura souliei",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu lùn cánh xanh",
+      "ten_khoa_hoc": "Minla cyanouroptera",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu lùn đuôi hung",
+      "ten_khoa_hoc": "Minla strigula",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu lùn đuôi đỏ",
+      "ten_khoa_hoc": "Minla ignotincta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách ngực vàng",
+      "ten_khoa_hoc": "Alcippe chrysotis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách họng vàng",
+      "ten_khoa_hoc": "Alcippe cinerea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách đầu đốm",
+      "ten_khoa_hoc": "Alcippe castaneceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách mày trắng",
+      "ten_khoa_hoc": "Alcippe vinipectus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách ngực nâu",
+      "ten_khoa_hoc": "Alcippe ruficapilla",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách họng vạch",
+      "ten_khoa_hoc": "Alcippe cinereiceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách họng hung",
+      "ten_khoa_hoc": "Alcippe rufogularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách đầu nâu",
+      "ten_khoa_hoc": "Alcippe brunnea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách đầu hung",
+      "ten_khoa_hoc": "Alcippe dubia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách má nâu",
+      "ten_khoa_hoc": "Alcippe poioicephala",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách má xám hay Lách tách đầu xám",
+      "ten_khoa_hoc": "Alcippe morrisonia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Lách tách vành mắt",
+      "ten_khoa_hoc": "Alcippe peracensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Mi núi Bà hay Mi langbiang",
+      "ten_khoa_hoc": "Crocias langbianis",
+      "ghi_chu": "(E), (EN)"
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Mi lưng nâu",
+      "ten_khoa_hoc": "Heterophasia annectens",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Mi đầu đen (hay Mi lưng đen ?)",
+      "ten_khoa_hoc": "Heterophasia melanoleuca",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Mi đầu đen (?)",
+      "ten_khoa_hoc": "Heterophasia desgodinsi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Mi đuôi dài",
+      "ten_khoa_hoc": "Heterophasia picaoides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mào khoang cổ",
+      "ten_khoa_hoc": "Yuhina castaniceps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mào cổ hung",
+      "ten_khoa_hoc": "Yuhina flavicollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mào họng đốm",
+      "ten_khoa_hoc": "Yuhina gularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mào cổ trắng",
+      "ten_khoa_hoc": "Yuhina diademata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mào đầu đen hay Khướu mào mặt đen",
+      "ten_khoa_hoc": "Yuhina nigrimenta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu (họ Khướu)",
+      "ten_tieng_viet": "Khướu mào bụng trắng",
+      "ten_khoa_hoc": "Yuhina zantholeuca",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt đầu xám",
+      "ten_khoa_hoc": "Paradoxornis gularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt cằm đen hay Khướư mỏ dẹt ngực đốm",
+      "ten_khoa_hoc": "Paradoxornis guttaticollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt bé",
+      "ten_khoa_hoc": "Paradoxornis webbianus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Paradoxornis brunneus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt Vân Nam",
+      "ten_khoa_hoc": "Paradoxornis alphonsianus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt họng đen",
+      "ten_khoa_hoc": "Paradoxornis nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt vàng",
+      "ten_khoa_hoc": "Paradoxornis verreauxi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt lưng đen hay Khướu mỏ dẹt đuôi ngắn",
+      "ten_khoa_hoc": "Paradoxornis davidianus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Khướu mỏ dẹt",
+      "ten_tieng_viet": "Khướu mỏ dẹt to",
+      "ten_khoa_hoc": "Paradoxornis ruficeps",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bạc má đuôi dài",
+      "ten_tieng_viet": "Bạc má đuôi dài",
+      "ten_khoa_hoc": "Aegithalos concinnus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chích bụng vàng",
+      "ten_tieng_viet": "Chích bụng vàng",
+      "ten_khoa_hoc": "Gerygone sulphurea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bạc má",
+      "ten_tieng_viet": "Bạc má",
+      "ten_khoa_hoc": "Parus major",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bạc má",
+      "ten_tieng_viet": "Bạc má bụng vàng",
+      "ten_khoa_hoc": "Parus monticolus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bạc má",
+      "ten_tieng_viet": "Mác má mào",
+      "ten_khoa_hoc": "Parus spilonotus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bạc má",
+      "ten_tieng_viet": "Bạc má rừng",
+      "ten_khoa_hoc": "Sylviparus modestus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bạc má",
+      "ten_tieng_viet": "Chào mào",
+      "ten_khoa_hoc": "Melanochlora sultanea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trèo cây",
+      "ten_tieng_viet": "Trèo cây bụng hung",
+      "ten_khoa_hoc": "Sitta castanea",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trèo cây",
+      "ten_tieng_viet": "Trèo cây huyệt hung",
+      "ten_khoa_hoc": "Sitta nagaensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trèo cây",
+      "ten_tieng_viet": "Trèo cây Himalaya",
+      "ten_khoa_hoc": "Sitta himalayensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trèo cây",
+      "ten_tieng_viet": "Trèo cây trán đen",
+      "ten_khoa_hoc": "Sitta frontalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trèo cây",
+      "ten_tieng_viet": "Trèo cây mỏ vàng",
+      "ten_khoa_hoc": "Sitta solangiae",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Trèo cây",
+      "ten_tieng_viet": "Trèo cây lưng đen",
+      "ten_khoa_hoc": "Sitta formosa",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Đuôi cứng",
+      "ten_tieng_viet": "Đuôi cứng Sikkim hay đuôi cứng họng nâu",
+      "ten_khoa_hoc": "Certhia discolor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật bụng hung",
+      "ten_khoa_hoc": "Chalcoparia singalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật họng nâu",
+      "ten_khoa_hoc": "Anthreptes malacensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật bụng vạch",
+      "ten_khoa_hoc": "Hypogramma hypogrammicum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật lưng đen",
+      "ten_khoa_hoc": "Leptocoma calcostetha",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật họng hồng",
+      "ten_khoa_hoc": "Leptocoma sperata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật họng đen",
+      "ten_khoa_hoc": "Cinnyris asiaticus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật họng tím",
+      "ten_khoa_hoc": "Cinnyris jugularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật bụng vàng",
+      "ten_khoa_hoc": "Aethopyga gouldiae",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật Nêpan",
+      "ten_khoa_hoc": "Aethopyga nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật đuôi nhọn",
+      "ten_khoa_hoc": "Aethopyga christinae",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật ngực đỏ",
+      "ten_khoa_hoc": "Aethopyga saturata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Hút mật đỏ",
+      "ten_khoa_hoc": "Aethopyga siparaja",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Bắp chuối mỏ dài",
+      "ten_khoa_hoc": "Arachnothera longirostra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Bắp chuối bụng xám",
+      "ten_khoa_hoc": "Arachnothera modesta",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Hút mật",
+      "ten_tieng_viet": "Bắp chuối đốm đen",
+      "ten_khoa_hoc": "Arachnothera magna",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim sâu",
+      "ten_tieng_viet": "Chim sâu mỏ lớn",
+      "ten_khoa_hoc": "Dicaeum agile",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim sâu",
+      "ten_tieng_viet": "Chim sâu bụng vạch",
+      "ten_khoa_hoc": "Dicaeum chrysorrheum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim sâu",
+      "ten_tieng_viet": "Chim sâu bụng vàng",
+      "ten_khoa_hoc": "Dicaeum melanoxanthum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim sâu",
+      "ten_tieng_viet": "Chim sâu vàng lục",
+      "ten_khoa_hoc": "Dicaeum concolor",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim sâu",
+      "ten_tieng_viet": "Chim sâu ngực đỏ",
+      "ten_khoa_hoc": "Dicaeum ignipectus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim sâu",
+      "ten_tieng_viet": "Chim sâu lưng đỏ",
+      "ten_khoa_hoc": "Dicaeum cruentatum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vành khuyên",
+      "ten_tieng_viet": "Vành khuyên sườn hung",
+      "ten_khoa_hoc": "Zosterops erythropleurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vành khuyên",
+      "ten_tieng_viet": "Vành khuyên họng vàng hay Chim mắt thêu bụng xám tro",
+      "ten_khoa_hoc": "Zosterops palpebrosus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vành khuyên",
+      "ten_tieng_viet": "Vành khuyên Nhật Bản",
+      "ten_khoa_hoc": "Zosterops japonicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vàng anh",
+      "ten_tieng_viet": "Chim oanh hay hoàng anh, anh vàng, vàng anh Trung Quốc, hoàng ly, hoàng tước, chim choắt chòe, chim chuýt chòe",
+      "ten_khoa_hoc": "Oriolus chinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vàng anh",
+      "ten_tieng_viet": "Vàng anh mỏ nhỏ",
+      "ten_khoa_hoc": "Oriolus tenuirostris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vàng anh",
+      "ten_tieng_viet": "Vàng anh đầu đen nhỏ",
+      "ten_khoa_hoc": "Oriolus xanthornus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Vàng anh",
+      "ten_tieng_viet": "Tử anh",
+      "ten_khoa_hoc": "Oriolus traillii",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim lam",
+      "ten_tieng_viet": "Chim lam hay chim lam châu Á",
+      "ten_khoa_hoc": "Irena puella",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bách thanh",
+      "ten_tieng_viet": "Bách thanh vằn",
+      "ten_khoa_hoc": "Lanius tigrinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bách thanh",
+      "ten_tieng_viet": "Bách thanh mày trắng hay Bách thanh nâu",
+      "ten_khoa_hoc": "Lanius cristatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bách thanh",
+      "ten_tieng_viet": "Bách thanh nhỏ",
+      "ten_khoa_hoc": "Lanius collurioides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bách thanh",
+      "ten_tieng_viet": "Bách thanh đầu đen hay Bách thanh đuôi dài",
+      "ten_khoa_hoc": "Lanius schach",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Bách thanh",
+      "ten_tieng_viet": "Bách thanh đen hay bách thanh lưng xám",
+      "ten_khoa_hoc": "Lanius tephronotus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo nâu",
+      "ten_tieng_viet": "Phường chèo nâu",
+      "ten_khoa_hoc": "Tephrodornis gularis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo nâu",
+      "ten_tieng_viet": "Phường chèo nâu mày trắng",
+      "ten_khoa_hoc": "Tephrodornis pondicerianus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Phường chèo nâu",
+      "ten_tieng_viet": "Đớp ruồi cánh xanh hay",
+      "ten_khoa_hoc": "Philentoma pyrhopterum",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chèo bẻo",
+      "ten_tieng_viet": "Chèo bẻo hay Chèo bẻo đen",
+      "ten_khoa_hoc": "Dicrurus macrocercus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chèo bẻo",
+      "ten_tieng_viet": "Chèo bẻo xám",
+      "ten_khoa_hoc": "Dicrurus leucophaeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chèo bẻo",
+      "ten_tieng_viet": "Chèo bẻo mỏ quạ",
+      "ten_khoa_hoc": "Dicrurus annectans",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chèo bẻo",
+      "ten_tieng_viet": "Chèo bẻo rừng",
+      "ten_khoa_hoc": "Dicrurus aeneus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chèo bẻo",
+      "ten_tieng_viet": "Chèo bẻo đuôi cờ hay Chèo bẻo cờ đuôi bằng",
+      "ten_khoa_hoc": "Dicrurus remifer",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chèo bẻo",
+      "ten_tieng_viet": "Chèo bẻo bờm",
+      "ten_khoa_hoc": "Dicrurus hottentottus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chèo bẻo",
+      "ten_tieng_viet": "Chèo bẻo cờ lớn hay Chèo bẻo cờ đuôi chẻ",
+      "ten_khoa_hoc": "Dicrurus paradiseus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Nhạn rừng",
+      "ten_tieng_viet": "Nhạn rừng hay nhạn rừng tro",
+      "ten_khoa_hoc": "Artamus fuscus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Quạ thông",
+      "ten_khoa_hoc": "Garrulus glandarius",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Giẻ cùi mỏ vàng",
+      "ten_khoa_hoc": "Urocissa flavirostris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Giẻ cùi",
+      "ten_khoa_hoc": "Urocissa erythrorhyncha",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Giẻ cùi vàng",
+      "ten_khoa_hoc": "Urocissa whiteheadi",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Giẻ cùi xanh",
+      "ten_khoa_hoc": "Cissa chinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Giẻ cùi bụng vàng",
+      "ten_khoa_hoc": "Cissa hypoleuca",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Choàng choạc hung",
+      "ten_khoa_hoc": "Dendrocitta vagabunda",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Choàng choạc xám",
+      "ten_khoa_hoc": "Dendrocitta formosae",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Choàng choạc đầu đen",
+      "ten_khoa_hoc": "Dendrocitta frontalis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Chim khách",
+      "ten_khoa_hoc": "Crypsirina temia",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Chim khách đuôi cờ",
+      "ten_khoa_hoc": "Temnurus temnurus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Ác là hay Ắc cắc, Ắc xắc",
+      "ten_khoa_hoc": "Pica pica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Quạ mỏ nhỏ hay Quạ đen mỏ bé",
+      "ten_khoa_hoc": "Corvus corone",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Quạ đen hay Ác đen",
+      "ten_khoa_hoc": "Corvus macrorhynchos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Quạ",
+      "ten_tieng_viet": "Quạ khoang hay Ác khoang",
+      "ten_khoa_hoc": "Corvus torquatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo vàng",
+      "ten_khoa_hoc": "Ampeliceps coronatus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Nhồng hay Sáo đá",
+      "ten_khoa_hoc": "Gracula religiosa",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "White-vented Myna",
+      "ten_khoa_hoc": "Acridotheres grandis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo mỏ vàng",
+      "ten_khoa_hoc": "Acridotheres cristatellus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo nâu",
+      "ten_khoa_hoc": "Acridotheres tristis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo sậu đầu trắng",
+      "ten_khoa_hoc": "Acridotheres burmannicus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo sậu hay Cà cưỡng",
+      "ten_khoa_hoc": "Gracupica nigricollis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo đá lưng đen",
+      "ten_khoa_hoc": "Sturnia sturnina",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo đá Trung Quốc",
+      "ten_khoa_hoc": "Sturnia sinensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo đá đuôi hung",
+      "ten_khoa_hoc": "Sturnia malabarica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo đá đầu trắng",
+      "ten_khoa_hoc": "Sturnus sericeus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo đá má trắng",
+      "ten_khoa_hoc": "Sturnus cineraceus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sáo",
+      "ten_tieng_viet": "Sáo đá xanh hay Sáo đá",
+      "ten_khoa_hoc": "Sturnus vulgaris",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Rồng rộc",
+      "ten_tieng_viet": "Rồng rộc đen",
+      "ten_khoa_hoc": "Ploceus manyar",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Rồng rộc",
+      "ten_tieng_viet": "Rồng rộc",
+      "ten_khoa_hoc": "Ploceus philippinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Rồng rộc",
+      "ten_tieng_viet": "Rồng rộc vàng",
+      "ten_khoa_hoc": "Ploceus hypoxanthus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Mai hoa",
+      "ten_khoa_hoc": "Amandava amandava",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Di xanh",
+      "ten_khoa_hoc": "Erythrura prasina",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Di cam",
+      "ten_khoa_hoc": "Lonchura striata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Di đá",
+      "ten_khoa_hoc": "Lonchura punctulata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Di bụng trắng",
+      "ten_khoa_hoc": "Lonchura leucogastra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Di nâu",
+      "ten_khoa_hoc": "Lonchura atricapilla",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Di đầu trắng",
+      "ten_khoa_hoc": "Lonchura maja",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Chim di",
+      "ten_tieng_viet": "Sẻ Java",
+      "ten_khoa_hoc": "Padda oryzivora",
+      "ghi_chu": "(I)"
+    },
+    {
+      "ho": "Họ Sẻ",
+      "ten_tieng_viet": "Chim sẻ, sẻ nhà, sẻ ngựa",
+      "ten_khoa_hoc": "Passer domesticus",
+      "ghi_chu": "(I)"
+    },
+    {
+      "ho": "Họ Sẻ",
+      "ten_tieng_viet": "Sẻ hung",
+      "ten_khoa_hoc": "Passer rutilans",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ",
+      "ten_tieng_viet": "Sẻ bụng vàng hay Sẻ bụi vàng",
+      "ten_khoa_hoc": "Passer flaveolus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ",
+      "ten_tieng_viet": "Sẻ hay se sẻ, chim sẻ, chim thẻ, chim ri",
+      "ten_khoa_hoc": "Passer montanus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "Sẻ đồng mào",
+      "ten_khoa_hoc": "Melophus lathami",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Emberiza tristrami",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "Sẻ đồng đầu xám",
+      "ten_khoa_hoc": "Emberiza fucata",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "Sẻ đồng lùn",
+      "ten_khoa_hoc": "Emberiza pusilla",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "Sẻ đồng ngực vàng",
+      "ten_khoa_hoc": "Emberiza aureola",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "Sẻ đồng hung",
+      "ten_khoa_hoc": "Emberiza rutila",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "Sẻ đồng mặt đen",
+      "ten_khoa_hoc": "Emberiza spodocephala",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ đồng",
+      "ten_tieng_viet": "",
+      "ten_khoa_hoc": "Emberiza pallasi",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ dồng đầu đen hay Sẻ thông đầu đen, sẻ núi",
+      "ten_khoa_hoc": "Fringilla montifringilla",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ hồng Nêpan",
+      "ten_khoa_hoc": "Carpodacus nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ hồng mura hay Sẻ thông mura",
+      "ten_khoa_hoc": "Carpodacus erythrinus",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Mỏ chéo",
+      "ten_khoa_hoc": "Loxia curvirostra",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ thông ngực vàng",
+      "ten_khoa_hoc": "Carduelis spinoides",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ thông họng vàng",
+      "ten_khoa_hoc": "Carduelis monguilloti",
+      "ghi_chu": "(E)"
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ thông đầu đen hay Sẻ dồng đầu đen",
+      "ten_khoa_hoc": "Carduelis ambigua",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ thông Siskim",
+      "ten_khoa_hoc": "Carduelis spinus",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ thông đầu xám",
+      "ten_khoa_hoc": "Carduelis sinica",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Sẻ mỏ ngắn hay Sẻ thông mỏ ngắn",
+      "ten_khoa_hoc": "Pyrrhula nipalensis",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Mỏ to đầu đen",
+      "ten_khoa_hoc": "Eophona migratoria",
+      "ghi_chu": "(A)"
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Mỏ to cánh đốm",
+      "ten_khoa_hoc": "Mycerobas melanozanthos",
+      "ghi_chu": ""
+    },
+    {
+      "ho": "Họ Sẻ thông",
+      "ten_tieng_viet": "Mỏ to lưng đỏ",
+      "ten_khoa_hoc": "Haematospiza sipahi",
+      "ghi_chu": ""
+    }
+  ],
+  "meta": {
+    "title": "Danh sách loài chim tại Việt Nam - Free Download",
+    "description": "Danh lục các loài chim ghi nhận tại Việt Nam theo họ, gồm tên tiếng Việt, tên khoa học và ghi chú về tình trạng (hiếm gặp, đặc hữu, du nhập). Contains 848 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Danh sách loài chim tại Việt Nam | ListBase",
+    "seo_description": "Download Danh sách loài chim tại Việt Nam — 848 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 848 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_lo%C3%A0i_chim_t%E1%BA%A1i_Vi%E1%BB%87t_Nam"
+    ]
+  }
+}
