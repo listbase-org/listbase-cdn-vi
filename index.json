@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-25T02:15:33.919Z",
-  "total_datasets": 705,
-  "total_records": 140573,
+  "generated": "2026-12-26T02:34:04.453Z",
+  "total_datasets": 706,
+  "total_records": 140600,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "history",
@@ -4961,6 +4961,28 @@
         "xlsx": {
           "name": "vi-benh-vien-tp-ho-chi-minh_VI.xlsx",
           "size": 12366
+        }
+      }
+    },
+    {
+      "id": "vi-benh-vien-truc-thuoc-bo-y-te",
+      "name": "Bệnh viện trực thuộc Bộ Y tế Việt Nam",
+      "category": "health",
+      "record_count": 27,
+      "columns": [
+        "benh_vien"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Th%E1%BB%83_lo%E1%BA%A1i%3AB%E1%BB%87nh_vi%E1%BB%87n_tr%E1%BB%B1c_thu%E1%BB%99c_B%E1%BB%99_Y_t%E1%BA%BF",
+      "updated": "2026-12",
+      "size": 3641,
+      "files": {
+        "csv": {
+          "name": "vi-benh-vien-truc-thuoc-bo-y-te_VI.csv",
+          "size": 1137
+        },
+        "xlsx": {
+          "name": "vi-benh-vien-truc-thuoc-bo-y-te_VI.xlsx",
+          "size": 7249
         }
       }
     },
