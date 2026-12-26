@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-26T02:34:04.453Z",
-  "total_datasets": 706,
-  "total_records": 140600,
+  "generated": "2026-12-26T02:34:14.123Z",
+  "total_datasets": 707,
+  "total_records": 140617,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "law",
@@ -6339,6 +6339,35 @@
         "xlsx": {
           "name": "vi-tu-vung-so-sanh-nhom-ngon-ngu-viet-muong_VI.xlsx",
           "size": 7774
+        }
+      }
+    },
+    {
+      "id": "vi-van-theo-phuong-ngu",
+      "name": "Bảng vần các vùng phương ngữ tiếng Việt",
+      "category": "language",
+      "record_count": 17,
+      "columns": [
+        "vi_tri",
+        "chinh_ta",
+        "ha_noi",
+        "ha_tinh_loc_ha",
+        "hue",
+        "quang_nam",
+        "binh_dinh",
+        "sai_gon"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Ph%C6%B0%C6%A1ng_ng%E1%BB%AF_ti%E1%BA%BFng_Vi%E1%BB%87t",
+      "updated": "2026-12",
+      "size": 7075,
+      "files": {
+        "csv": {
+          "name": "vi-van-theo-phuong-ngu_VI.csv",
+          "size": 2140
+        },
+        "xlsx": {
+          "name": "vi-van-theo-phuong-ngu_VI.xlsx",
+          "size": 7683
         }
       }
     },

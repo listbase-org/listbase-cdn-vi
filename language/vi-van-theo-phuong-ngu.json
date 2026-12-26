@@ -1,0 +1,236 @@
+{
+  "id": "vi-van-theo-phuong-ngu",
+  "name": "Bảng vần các vùng phương ngữ tiếng Việt",
+  "title": "Bảng vần các vùng phương ngữ tiếng Việt",
+  "description": "Bảng so sánh cách phát âm các vần (vận mẫu) trong chữ Quốc ngữ giữa các vùng phương ngữ tiếng Việt: Hà Nội, Hà Tĩnh, Huế, Quảng Nam, Bình Định và Sài Gòn.",
+  "category": "language",
+  "source": "https://vi.wikipedia.org/wiki/Ph%C6%B0%C6%A1ng_ng%E1%BB%AF_ti%E1%BA%BFng_Vi%E1%BB%87t",
+  "source_url": "https://vi.wikipedia.org/wiki/Ph%C6%B0%C6%A1ng_ng%E1%BB%AF_ti%E1%BA%BFng_Vi%E1%BB%87t",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "vi_tri",
+      "label": "Vi Tri",
+      "type": "string"
+    },
+    {
+      "key": "chinh_ta",
+      "label": "Chinh Ta",
+      "type": "string"
+    },
+    {
+      "key": "ha_noi",
+      "label": "Ha Noi",
+      "type": "string"
+    },
+    {
+      "key": "ha_tinh_loc_ha",
+      "label": "Ha Tinh Loc Ha",
+      "type": "string"
+    },
+    {
+      "key": "hue",
+      "label": "Hue",
+      "type": "string"
+    },
+    {
+      "key": "quang_nam",
+      "label": "Quang Nam",
+      "type": "string"
+    },
+    {
+      "key": "binh_dinh",
+      "label": "Binh Dinh",
+      "type": "string"
+    },
+    {
+      "key": "sai_gon",
+      "label": "Sai Gon",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "-n , - t",
+      "ha_noi": "[n], [t]",
+      "ha_tinh_loc_ha": "[n], [t]",
+      "hue": "[ŋ] , [k]",
+      "quang_nam": "[ŋ] , [k]",
+      "binh_dinh": "[ŋ] , [k]",
+      "sai_gon": "[ŋ] , [k]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "-ng , -c",
+      "ha_noi": "[ŋ] , [k]",
+      "ha_tinh_loc_ha": "[ŋ] , [k]",
+      "hue": "[ŋ] , [k]",
+      "quang_nam": "[ŋ] , [k]",
+      "binh_dinh": "[ŋ] , [k]",
+      "sai_gon": "[ŋ] , [k]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "on , ot",
+      "ha_noi": "[ɔn], [ɔt]",
+      "ha_tinh_loc_ha": "[ɔn], [ɔt]",
+      "hue": "[ɔŋ], [ɔk]",
+      "quang_nam": "[ɔŋ], [ɔk]",
+      "binh_dinh": "[ɔŋ], [ɔk]",
+      "sai_gon": "[ɔŋ], [ɔk]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "oong , ooc",
+      "ha_noi": "[ɔŋ], [ɔk]",
+      "ha_tinh_loc_ha": "[ɔŋ], [ɔk]",
+      "hue": "[ɔŋ], [ɔk]",
+      "quang_nam": "[ɔŋ], [ɔk]",
+      "binh_dinh": "[ɔŋ], [ɔk]",
+      "sai_gon": "[ɔŋ], [ɔk]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "ong , oc",
+      "ha_noi": "[ăwŋm], [ăwkp]",
+      "ha_tinh_loc_ha": "[ɔŋ], [ɔk] / [ɔŋm], [ɔkp]",
+      "hue": "[ăwŋm], [ăwkp]",
+      "quang_nam": "[aŋ], [ak]",
+      "binh_dinh": "[æŋm], [ækp]",
+      "sai_gon": "[ăwŋm], [ăwkp]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "ôn , ôt",
+      "ha_noi": "[on], [ot]",
+      "ha_tinh_loc_ha": "[on], [ot]",
+      "hue": "[oŋ], [ok]",
+      "quang_nam": "[oŋ], [ok]",
+      "binh_dinh": "[oŋm], [okp]",
+      "sai_gon": "[oŋm], [okp]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "ôông , ôôc",
+      "ha_noi": "[oŋ], [ok]",
+      "ha_tinh_loc_ha": "[oŋ], [ok]",
+      "hue": "[oŋ], [ok]",
+      "quang_nam": "[oŋ], [ok]",
+      "binh_dinh": "[oŋm], [okp]",
+      "sai_gon": "[oŋm], [okp]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "ông , ôc",
+      "ha_noi": "[ə̆wŋm], [ə̆wkp]",
+      "ha_tinh_loc_ha": "[oŋ], [ok] / [oŋm], [okp]",
+      "hue": "[ăwŋm], [ăwkp]",
+      "quang_nam": "[ăwŋm], [ăwkp]",
+      "binh_dinh": "[ɐŋm], [ɐkp]",
+      "sai_gon": "[ăwŋm], [ăwkp]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "un , ut",
+      "ha_noi": "[un], [ut]",
+      "ha_tinh_loc_ha": "[un], [ut]",
+      "hue": "[uŋ], [uk]",
+      "quang_nam": "[uŋ], [uk]",
+      "binh_dinh": "[uŋ], [uk]",
+      "sai_gon": "[ʊwŋm], [ʊwkp]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "ung , uc",
+      "ha_noi": "[ʊwŋm], [ʊwkp]",
+      "ha_tinh_loc_ha": "[uŋ], [uk] / [uŋm], [ukp]",
+      "hue": "[ʊwŋm], [ʊwkp]",
+      "quang_nam": "[ʊwŋm], [ʊwkp]",
+      "binh_dinh": "[uŋ], [uk]",
+      "sai_gon": "[ʊwŋm], [ʊwkp]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "en , et",
+      "ha_noi": "[ɛn], [ɛt]",
+      "ha_tinh_loc_ha": "[ɛn], [ɛt]",
+      "hue": "[ɛŋ], [ɛk]",
+      "quang_nam": "[ɛŋ], [ɛk]",
+      "binh_dinh": "[ɛŋ], [ɛk]",
+      "sai_gon": "[ɛŋ], [ɛk]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "eng , ec",
+      "ha_noi": "[ɛŋ], [ɛk]",
+      "ha_tinh_loc_ha": "[ɛŋ], [ɛk]",
+      "hue": "[ɛŋ], [ɛk]",
+      "quang_nam": "[ɛŋ], [ɛk]",
+      "binh_dinh": "[ɛŋ], [ɛk]",
+      "sai_gon": "[ɛŋ], [ɛk]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "anh , ach",
+      "ha_noi": "[ăjŋ], [ăjk]",
+      "ha_tinh_loc_ha": "[ɛɲ], [ɛc]",
+      "hue": "[ăn], [ăt]",
+      "quang_nam": "[ăn], [ăt]",
+      "binh_dinh": "[æn], [æt]",
+      "sai_gon": "[ăn], [ăt]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "ên , êt",
+      "ha_noi": "[en], [et]",
+      "ha_tinh_loc_ha": "[en], [et]",
+      "hue": "[en], [et]",
+      "quang_nam": "[eɲ], [ec]",
+      "binh_dinh": "[ɤn, ɤt]",
+      "sai_gon": "[ən], [ət]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "ênh , êch",
+      "ha_noi": "[ə̆jŋ], [ə̆jk]",
+      "ha_tinh_loc_ha": "[eɲ], [ec]",
+      "hue": "[ən], [ət]",
+      "quang_nam": "[e:n], [e:t]",
+      "binh_dinh": "[ɤn, ɤt]",
+      "sai_gon": "[ən], [ət]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "in , it",
+      "ha_noi": "[in], [it]",
+      "ha_tinh_loc_ha": "[in], [it]",
+      "hue": "[in], [it]",
+      "quang_nam": "[iɲ], [ic]",
+      "binh_dinh": "[in], [it]",
+      "sai_gon": "[ɨn], [ɨt]"
+    },
+    {
+      "vi_tri": "Vận mẫu",
+      "chinh_ta": "inh , ich",
+      "ha_noi": "[iŋ], [ik]",
+      "ha_tinh_loc_ha": "[iɲ], [ic]",
+      "hue": "[ɨn], [ɨt]",
+      "quang_nam": "[ɨn], [ɨt]",
+      "binh_dinh": "[ɨn], [ɨt]",
+      "sai_gon": "[ɨn], [ɨt]"
+    }
+  ],
+  "meta": {
+    "title": "Bảng vần các vùng phương ngữ tiếng Việt - Free Download",
+    "description": "Bảng so sánh cách phát âm các vần (vận mẫu) trong chữ Quốc ngữ giữa các vùng phương ngữ tiếng Việt: Hà Nội, Hà Tĩnh, Huế, Quảng Nam, Bình Định và Sài Gòn. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Bảng vần các vùng phương ngữ tiếng Việt | ListBase",
+    "seo_description": "Download Bảng vần các vùng phương ngữ tiếng Việt — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Ph%C6%B0%C6%A1ng_ng%E1%BB%AF_ti%E1%BA%BFng_Vi%E1%BB%87t"
+    ]
+  }
+}
