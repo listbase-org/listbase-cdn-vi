@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-26T02:34:23.552Z",
-  "total_datasets": 708,
-  "total_records": 141465,
+  "generated": "2026-12-28T02:29:16.557Z",
+  "total_datasets": 709,
+  "total_records": 141517,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "entertainment",
@@ -1738,6 +1738,28 @@
         "xlsx": {
           "name": "vi-trang-nguyen_VI.xlsx",
           "size": 10301
+        }
+      }
+    },
+    {
+      "id": "vi-truong-cao-dang-tp-ho-chi-minh",
+      "name": "Danh sách trường cao đẳng tại Thành phố Hồ Chí Minh",
+      "category": "education",
+      "record_count": 52,
+      "columns": [
+        "college"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 5597,
+      "files": {
+        "csv": {
+          "name": "vi-truong-cao-dang-tp-ho-chi-minh_VI.csv",
+          "size": 2797
+        },
+        "xlsx": {
+          "name": "vi-truong-cao-dang-tp-ho-chi-minh_VI.xlsx",
+          "size": 7760
         }
       }
     },
