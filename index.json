@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-28T02:29:16.557Z",
-  "total_datasets": 709,
-  "total_records": 141517,
+  "generated": "2026-12-28T02:29:26.436Z",
+  "total_datasets": 710,
+  "total_records": 141545,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "finance",
@@ -2687,6 +2687,30 @@
         "xlsx": {
           "name": "vi-nha-may-thuy-dien-lon_VI.xlsx",
           "size": 10373
+        }
+      }
+    },
+    {
+      "id": "vi-sach-do-cay-trong",
+      "name": "Danh mục sách đỏ cây trồng Việt Nam",
+      "category": "environment",
+      "record_count": 28,
+      "columns": [
+        "name_vi",
+        "scientific_name",
+        "group"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6985,
+      "files": {
+        "csv": {
+          "name": "vi-sach-do-cay-trong_VI.csv",
+          "size": 3450
+        },
+        "xlsx": {
+          "name": "vi-sach-do-cay-trong_VI.xlsx",
+          "size": 7714
         }
       }
     },
