@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-28T02:29:26.436Z",
-  "total_datasets": 710,
-  "total_records": 141545,
+  "generated": "2026-12-28T02:29:35.836Z",
+  "total_datasets": 711,
+  "total_records": 141579,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 33
+      "dataset_count": 34
     },
     {
       "id": "units",
@@ -20504,6 +20504,29 @@
         "xlsx": {
           "name": "vi-khanh-hoa-san-bay_VI.xlsx",
           "size": 7161
+        }
+      }
+    },
+    {
+      "id": "vi-ky-hieu-bien-so-xe-theo-tinh-thanh",
+      "name": "Ký hiệu biển số xe cơ giới theo tỉnh, thành phố Việt Nam",
+      "category": "transport",
+      "record_count": 34,
+      "columns": [
+        "province_city",
+        "plate_codes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4145,
+      "files": {
+        "csv": {
+          "name": "vi-ky-hieu-bien-so-xe-theo-tinh-thanh_VI.csv",
+          "size": 820
+        },
+        "xlsx": {
+          "name": "vi-ky-hieu-bien-so-xe-theo-tinh-thanh_VI.xlsx",
+          "size": 7620
         }
       }
     },
