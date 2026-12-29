@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-29T02:21:48.022Z",
-  "total_datasets": 713,
-  "total_records": 141605,
+  "generated": "2026-12-29T02:21:59.947Z",
+  "total_datasets": 714,
+  "total_records": 141626,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "tech",
@@ -16865,6 +16865,31 @@
         "xlsx": {
           "name": "vi-ky-luc-boi_VI.xlsx",
           "size": 12331
+        }
+      }
+    },
+    {
+      "id": "vi-nguoi-cam-co-the-van-hoi",
+      "name": "Người cầm cờ của Việt Nam tại Thế vận hội",
+      "category": "sports",
+      "record_count": 21,
+      "columns": [
+        "games",
+        "participation",
+        "flag_bearer",
+        "sport"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_ng%C6%B0%E1%BB%9Di_c%E1%BA%A7m_c%E1%BB%9D_c%E1%BB%A7a_Vi%E1%BB%87t_Nam_t%E1%BA%A1i_Th%E1%BA%BF_v%E1%BA%ADn_h%E1%BB%99i",
+      "updated": "2026-12",
+      "size": 5249,
+      "files": {
+        "csv": {
+          "name": "vi-nguoi-cam-co-the-van-hoi_VI.csv",
+          "size": 1352
+        },
+        "xlsx": {
+          "name": "vi-nguoi-cam-co-the-van-hoi_VI.xlsx",
+          "size": 7609
         }
       }
     },
