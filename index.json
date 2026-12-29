@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-29T02:21:35.788Z",
-  "total_datasets": 712,
-  "total_records": 141592,
+  "generated": "2026-12-29T02:21:48.022Z",
+  "total_datasets": 713,
+  "total_records": 141605,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "economy",
@@ -1110,6 +1110,31 @@
         "xlsx": {
           "name": "vi-tro-choi-truyen-thong_VI.xlsx",
           "size": 8206
+        }
+      }
+    },
+    {
+      "id": "vi-trong-dong-dong-son",
+      "name": "Những trống đồng Đông Sơn nổi tiếng",
+      "category": "culture",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "dimensions",
+        "history",
+        "location"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_m%E1%BB%99t_s%E1%BB%91_tr%E1%BB%91ng_%C4%91%E1%BB%93ng_%C4%90%C3%B4ng_S%C6%A1n_n%E1%BB%95i_ti%E1%BA%BFng",
+      "updated": "2026-12",
+      "size": 5878,
+      "files": {
+        "csv": {
+          "name": "vi-trong-dong-dong-son_VI.csv",
+          "size": 2860
+        },
+        "xlsx": {
+          "name": "vi-trong-dong-dong-son_VI.xlsx",
+          "size": 8101
         }
       }
     },
