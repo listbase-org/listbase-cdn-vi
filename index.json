@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-28T02:29:35.836Z",
-  "total_datasets": 711,
-  "total_records": 141579,
+  "generated": "2026-12-29T02:21:35.788Z",
+  "total_datasets": 712,
+  "total_records": 141592,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "geography",
@@ -3386,6 +3386,29 @@
         "xlsx": {
           "name": "vi-cac-loai-che_VI.xlsx",
           "size": 7332
+        }
+      }
+    },
+    {
+      "id": "vi-cac-loai-mam-viet-nam",
+      "name": "Các loại mắm Việt Nam",
+      "category": "food",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Th%E1%BB%83_lo%E1%BA%A1i:M%E1%BA%AFm",
+      "updated": "2026-12",
+      "size": 4916,
+      "files": {
+        "csv": {
+          "name": "vi-cac-loai-mam-viet-nam_VI.csv",
+          "size": 2919
+        },
+        "xlsx": {
+          "name": "vi-cac-loai-mam-viet-nam_VI.xlsx",
+          "size": 8023
         }
       }
     },
