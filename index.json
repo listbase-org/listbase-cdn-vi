@@ -1,12 +1,12 @@
 {
   "lang": "vi",
-  "generated": "2026-12-29T02:21:59.947Z",
-  "total_datasets": 714,
-  "total_records": 141626,
+  "generated": "2026-12-30T02:22:44.525Z",
+  "total_datasets": 715,
+  "total_records": 141634,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "culture",
@@ -532,6 +532,29 @@
         "xlsx": {
           "name": "vi-so-trang-trai-theo-linh-vuc-34-tinh-thanh-2025_VI.xlsx",
           "size": 8380
+        }
+      }
+    },
+    {
+      "id": "vi-vung-sinh-thai-nong-nghiep",
+      "name": "Các vùng sinh thái nông nghiệp Việt Nam và địa phương trực thuộc",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "region",
+        "composition"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Các_vùng_sinh_thái_nông_nghiệp_Việt_Nam",
+      "updated": "2026-12",
+      "size": 3345,
+      "files": {
+        "csv": {
+          "name": "vi-vung-sinh-thai-nong-nghiep_VI.csv",
+          "size": 1188
+        },
+        "xlsx": {
+          "name": "vi-vung-sinh-thai-nong-nghiep_VI.xlsx",
+          "size": 7345
         }
       }
     },
