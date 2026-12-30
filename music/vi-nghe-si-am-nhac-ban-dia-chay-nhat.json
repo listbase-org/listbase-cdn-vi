@@ -1,0 +1,88 @@
+{
+  "id": "vi-nghe-si-am-nhac-ban-dia-chay-nhat",
+  "name": "Nghệ sĩ âm nhạc Việt Nam bán đĩa chạy nhất",
+  "title": "Nghệ sĩ âm nhạc Việt Nam bán đĩa chạy nhất",
+  "description": "Danh sách các nhạc sĩ, ca sĩ Việt Nam có doanh số bán đĩa cao, kèm thời gian hoạt động và thể loại nhạc.",
+  "category": "music",
+  "source": "https://vi.wikipedia.org/wiki/Danh_sách_nghệ_sĩ_âm_nhạc_Việt_Nam_bán_đĩa_chạy_nhất",
+  "source_url": "https://vi.wikipedia.org/wiki/Danh_sách_nghệ_sĩ_âm_nhạc_Việt_Nam_bán_đĩa_chạy_nhất",
+  "updated": "2026-12",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "artist",
+      "label": "Artist",
+      "type": "string"
+    },
+    {
+      "key": "active_period",
+      "label": "Active Period",
+      "type": "string"
+    },
+    {
+      "key": "genres",
+      "label": "Genres",
+      "type": "string"
+    },
+    {
+      "key": "record_sales",
+      "label": "Record Sales",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "artist": "Trịnh Công Sơn",
+      "active_period": "1958–2001",
+      "genres": "Tình khúc 1954-1975 / Nhạc phản chiến / Nhạc thiếu nhi",
+      "record_sales": "Trên 2 triệu"
+    },
+    {
+      "artist": "Khánh Ly",
+      "active_period": "1956 - nay",
+      "genres": "Nhạc tiền chiến / Tình khúc 1954-1975",
+      "record_sales": "Trên 2 triệu"
+    },
+    {
+      "artist": "Mỹ Linh",
+      "active_period": "1993 - nay",
+      "genres": "V-Pop / Funk / Soul / R&B / Cổ điển giao thoa",
+      "record_sales": "Trên 2 triệu"
+    },
+    {
+      "artist": "Mỹ Tâm",
+      "active_period": "1999 - nay",
+      "genres": "V-Pop / Ballad / Dance",
+      "record_sales": "Trên 2 triệu"
+    },
+    {
+      "artist": "Đan Trường",
+      "active_period": "1996 - nay",
+      "genres": "Nhạc Hoa lời Việt / V-pop",
+      "record_sales": "Trên 2 triệu"
+    },
+    {
+      "artist": "Lệ Quyên",
+      "active_period": "1996 - nay",
+      "genres": "Bolero Việt Nam / V-pop",
+      "record_sales": "300 nghìn"
+    },
+    {
+      "artist": "Ưng Hoàng Phúc",
+      "active_period": "2000 - nay",
+      "genres": "V-pop",
+      "record_sales": "250 nghìn"
+    }
+  ],
+  "meta": {
+    "title": "Nghệ sĩ âm nhạc Việt Nam bán đĩa chạy nhất - Free Download",
+    "description": "Danh sách các nhạc sĩ, ca sĩ Việt Nam có doanh số bán đĩa cao, kèm thời gian hoạt động và thể loại nhạc. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nghệ sĩ âm nhạc Việt Nam bán đĩa chạy nhất | ListBase",
+    "seo_description": "Download Nghệ sĩ âm nhạc Việt Nam bán đĩa chạy nhất — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/Danh_sách_nghệ_sĩ_âm_nhạc_Việt_Nam_bán_đĩa_chạy_nhất"
+    ]
+  }
+}

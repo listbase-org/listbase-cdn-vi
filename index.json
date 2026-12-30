@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-30T02:22:44.525Z",
-  "total_datasets": 715,
-  "total_records": 141634,
+  "generated": "2026-12-30T02:22:56.130Z",
+  "total_datasets": 716,
+  "total_records": 141641,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "politics",
@@ -7265,6 +7265,31 @@
         "xlsx": {
           "name": "vi-lan-song-xanh-ca-si-ky-luc_VI.xlsx",
           "size": 7128
+        }
+      }
+    },
+    {
+      "id": "vi-nghe-si-am-nhac-ban-dia-chay-nhat",
+      "name": "Nghệ sĩ âm nhạc Việt Nam bán đĩa chạy nhất",
+      "category": "music",
+      "record_count": 7,
+      "columns": [
+        "artist",
+        "active_period",
+        "genres",
+        "record_sales"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_sách_nghệ_sĩ_âm_nhạc_Việt_Nam_bán_đĩa_chạy_nhất",
+      "updated": "2026-12",
+      "size": 3093,
+      "files": {
+        "csv": {
+          "name": "vi-nghe-si-am-nhac-ban-dia-chay-nhat_VI.csv",
+          "size": 632
+        },
+        "xlsx": {
+          "name": "vi-nghe-si-am-nhac-ban-dia-chay-nhat_VI.xlsx",
+          "size": 7173
         }
       }
     },
