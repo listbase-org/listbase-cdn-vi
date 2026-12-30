@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-30T02:22:56.130Z",
-  "total_datasets": 716,
-  "total_records": 141641,
+  "generated": "2026-12-30T02:23:08.329Z",
+  "total_datasets": 717,
+  "total_records": 141659,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "history",
@@ -5248,6 +5248,28 @@
         "xlsx": {
           "name": "vi-nuoc-va-ho-xi-hop-ve-sinh-34-tinh-thanh_VI.xlsx",
           "size": 14691
+        }
+      }
+    },
+    {
+      "id": "vi-phuong-phap-y-hoc-co-truyen",
+      "name": "Các phương pháp can thiệp trong y học cổ truyền Việt Nam",
+      "category": "health",
+      "record_count": 18,
+      "columns": [
+        "method"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Y_học_cổ_truyền_Việt_Nam",
+      "updated": "2026-12",
+      "size": 3168,
+      "files": {
+        "csv": {
+          "name": "vi-phuong-phap-y-hoc-co-truyen_VI.csv",
+          "size": 1040
+        },
+        "xlsx": {
+          "name": "vi-phuong-phap-y-hoc-co-truyen_VI.xlsx",
+          "size": 7350
         }
       }
     },
