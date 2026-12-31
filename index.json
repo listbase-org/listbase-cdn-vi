@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-31T02:30:57.407Z",
-  "total_datasets": 719,
-  "total_records": 141715,
+  "generated": "2026-12-31T02:31:09.282Z",
+  "total_datasets": 720,
+  "total_records": 141734,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 14
+      "dataset_count": 15
     },
     {
       "id": "math",
@@ -6784,6 +6784,29 @@
         "xlsx": {
           "name": "vi-quan-chuc-bi-ky-luat_VI.xlsx",
           "size": 26259
+        }
+      }
+    },
+    {
+      "id": "vi-thuat-ngu-phap-ly",
+      "name": "Thuật ngữ pháp lý tại Việt Nam",
+      "category": "law",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Thể_loại:Thuật_ngữ_pháp_lý_tại_Việt_Nam",
+      "updated": "2026-12",
+      "size": 8716,
+      "files": {
+        "csv": {
+          "name": "vi-thuat-ngu-phap-ly_VI.csv",
+          "size": 6359
+        },
+        "xlsx": {
+          "name": "vi-thuat-ngu-phap-ly_VI.xlsx",
+          "size": 9043
         }
       }
     },
