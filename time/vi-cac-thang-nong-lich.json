@@ -1,0 +1,135 @@
+{
+  "id": "vi-cac-thang-nong-lich",
+  "name": "Tên các tháng trong nông lịch Việt Nam",
+  "title": "Tên các tháng trong nông lịch Việt Nam",
+  "description": "Tên gọi mười hai tháng trong nông lịch theo cách gọi của Việt Nam, kèm kinh độ Mặt Trời và cung hoàng đạo tương ứng.",
+  "category": "time",
+  "source": "https://vi.wikipedia.org/wiki/N%C3%B4ng_l%E1%BB%8Bch",
+  "source_url": "https://vi.wikipedia.org/wiki/N%C3%B4ng_l%E1%BB%8Bch",
+  "updated": "2027-01",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "month_number",
+      "label": "Month Number",
+      "type": "number"
+    },
+    {
+      "key": "vietnamese_name",
+      "label": "Vietnamese Name",
+      "type": "string"
+    },
+    {
+      "key": "solar_longitude",
+      "label": "Solar Longitude",
+      "type": "string"
+    },
+    {
+      "key": "chinese_name",
+      "label": "Chinese Name",
+      "type": "string"
+    },
+    {
+      "key": "zodiac",
+      "label": "Zodiac",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "month_number": "11",
+      "vietnamese_name": "Tháng mười một (Tí)",
+      "solar_longitude": "270°",
+      "chinese_name": "十一月 shíyīyuè thập nhất nguyệt",
+      "zodiac": "Ma Kết"
+    },
+    {
+      "month_number": "12",
+      "vietnamese_name": "Tháng chạp (Sửu)",
+      "solar_longitude": "300°",
+      "chinese_name": "十二月 shí'èryuè thập nhị nguyệt",
+      "zodiac": "Bảo Bình"
+    },
+    {
+      "month_number": "1",
+      "vietnamese_name": "Tháng giêng (Dần)",
+      "solar_longitude": "330°",
+      "chinese_name": "正月 zhēngyuè chinh nguyệt",
+      "zodiac": "Song Ngư"
+    },
+    {
+      "month_number": "2",
+      "vietnamese_name": "Tháng hai (Mão)",
+      "solar_longitude": "0°",
+      "chinese_name": "二月 èryuè nhị nguyệt",
+      "zodiac": "Bạch Dương"
+    },
+    {
+      "month_number": "3",
+      "vietnamese_name": "Tháng ba (Thìn)",
+      "solar_longitude": "30°",
+      "chinese_name": "三月 sānyuè tam nguyệt",
+      "zodiac": "Kim Ngưu"
+    },
+    {
+      "month_number": "4",
+      "vietnamese_name": "Tháng tư (Tỵ)",
+      "solar_longitude": "60°",
+      "chinese_name": "四月 sìyuè tứ nguyệt",
+      "zodiac": "Song Tử"
+    },
+    {
+      "month_number": "5",
+      "vietnamese_name": "Tháng năm (Ngọ)",
+      "solar_longitude": "90°",
+      "chinese_name": "五月 wǔyuè ngũ nguyệt",
+      "zodiac": "Cự Giải"
+    },
+    {
+      "month_number": "6",
+      "vietnamese_name": "Tháng sáu (Mùi)",
+      "solar_longitude": "120°",
+      "chinese_name": "六月 liùyuè lục nguyệt",
+      "zodiac": "Sư Tử"
+    },
+    {
+      "month_number": "7",
+      "vietnamese_name": "Tháng bảy (Thân)",
+      "solar_longitude": "150°",
+      "chinese_name": "七月 qīyuè thất nguyệt",
+      "zodiac": "Xử Nữ"
+    },
+    {
+      "month_number": "8",
+      "vietnamese_name": "Tháng tám (Dậu)",
+      "solar_longitude": "180°",
+      "chinese_name": "八月 bāyuè bát nguyệt",
+      "zodiac": "Thiên Bình"
+    },
+    {
+      "month_number": "9",
+      "vietnamese_name": "Tháng chín (Tuất)",
+      "solar_longitude": "210°",
+      "chinese_name": "九月 jiǔyuè cửu nguyệt",
+      "zodiac": "Hồ Cáp"
+    },
+    {
+      "month_number": "10",
+      "vietnamese_name": "Tháng mười (Hợi)",
+      "solar_longitude": "240°",
+      "chinese_name": "十月 shíyuè thập nguyệt",
+      "zodiac": "Nhân Mã"
+    }
+  ],
+  "meta": {
+    "title": "Tên các tháng trong nông lịch Việt Nam - Free Download",
+    "description": "Tên gọi mười hai tháng trong nông lịch theo cách gọi của Việt Nam, kèm kinh độ Mặt Trời và cung hoàng đạo tương ứng. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tên các tháng trong nông lịch Việt Nam | ListBase",
+    "seo_description": "Download Tên các tháng trong nông lịch Việt Nam — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/N%C3%B4ng_l%E1%BB%8Bch"
+    ]
+  }
+}
