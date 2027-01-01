@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2026-12-31T02:31:09.282Z",
-  "total_datasets": 720,
-  "total_records": 141734,
+  "generated": "2027-01-01T02:26:07.950Z",
+  "total_datasets": 721,
+  "total_records": 141747,
   "categories": [
     {
       "id": "agriculture",
@@ -102,7 +102,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -21463,6 +21463,33 @@
         "xlsx": {
           "name": "vi-don-vi-ngoai-si_VI.xlsx",
           "size": 8084
+        }
+      }
+    },
+    {
+      "id": "vi-thang-diem-he-tin-chi",
+      "name": "Quy đổi thang điểm theo hệ thống tín chỉ tại Việt Nam",
+      "category": "units",
+      "record_count": 13,
+      "columns": [
+        "grading_system",
+        "classification",
+        "score_10",
+        "letter_grade",
+        "score_4",
+        "notes"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_t%C3%ADn_ch%E1%BB%89_t%E1%BA%A1i_Vi%E1%BB%87t_Nam",
+      "updated": "2027-01",
+      "size": 5520,
+      "files": {
+        "csv": {
+          "name": "vi-thang-diem-he-tin-chi_VI.csv",
+          "size": 1596
+        },
+        "xlsx": {
+          "name": "vi-thang-diem-he-tin-chi_VI.xlsx",
+          "size": 7538
         }
       }
     },

@@ -1,0 +1,160 @@
+{
+  "id": "vi-thang-diem-he-tin-chi",
+  "name": "Quy đổi thang điểm theo hệ thống tín chỉ tại Việt Nam",
+  "title": "Quy đổi thang điểm theo hệ thống tín chỉ tại Việt Nam",
+  "description": "Bảng quy đổi giữa thang điểm 10, điểm chữ và thang điểm 4 theo quy chế 43 và thang điểm được nhiều trường đại học Việt Nam áp dụng.",
+  "category": "units",
+  "source": "https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_t%C3%ADn_ch%E1%BB%89_t%E1%BA%A1i_Vi%E1%BB%87t_Nam",
+  "source_url": "https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_t%C3%ADn_ch%E1%BB%89_t%E1%BA%A1i_Vi%E1%BB%87t_Nam",
+  "updated": "2027-01",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "grading_system",
+      "label": "Grading System",
+      "type": "string"
+    },
+    {
+      "key": "classification",
+      "label": "Classification",
+      "type": "string"
+    },
+    {
+      "key": "score_10",
+      "label": "Score 10",
+      "type": "string"
+    },
+    {
+      "key": "letter_grade",
+      "label": "Letter Grade",
+      "type": "string"
+    },
+    {
+      "key": "score_4",
+      "label": "Score 4",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "grading_system": "Thang điểm theo quy chế 43",
+      "classification": "Giỏi",
+      "score_10": "8,5 - 10",
+      "letter_grade": "A",
+      "score_4": "4",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm theo quy chế 43",
+      "classification": "Khá",
+      "score_10": "7,0 - 8,4",
+      "letter_grade": "B",
+      "score_4": "3",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm theo quy chế 43",
+      "classification": "Trung bình",
+      "score_10": "5,5 - 6,9",
+      "letter_grade": "C",
+      "score_4": "2",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm theo quy chế 43",
+      "classification": "Trung bình yếu",
+      "score_10": "4,0 - 5,4",
+      "letter_grade": "D",
+      "score_4": "1",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm theo quy chế 43",
+      "classification": "Kém",
+      "score_10": "< 4,0",
+      "letter_grade": "F",
+      "score_4": "0",
+      "notes": "Không đạt"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "8,5 - 10",
+      "letter_grade": "A",
+      "score_4": "4",
+      "notes": "Đạt. Trường Đại học Ngoại ngữ và Trường Đại học Khoa học Xã hội và Nhân Văn thuộc Đại học Quốc gia Hà Nội quy định chi tiết hơn với thang điểm này là 8,5 – 8,9 (A= 3,7) và 9,0– 10 (A+ =4). Đại học Y Dược Thành phố Hồ Chí Minh quy định 8,5-9,4 (A=4) và 9,5-10 (A+=4)"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "8,0 - 8,4",
+      "letter_grade": "B+",
+      "score_4": "3,5",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "7,0 - 7,9",
+      "letter_grade": "B",
+      "score_4": "3",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "6,5 - 6,9",
+      "letter_grade": "C+",
+      "score_4": "2,5",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "5,5 - 6,4",
+      "letter_grade": "C",
+      "score_4": "2",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "5,0 - 5,4",
+      "letter_grade": "D+",
+      "score_4": "1,5",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "4,0 - 4,9",
+      "letter_grade": "D",
+      "score_4": "1",
+      "notes": "Đạt"
+    },
+    {
+      "grading_system": "Thang điểm được nhiều trường đại học áp dụng",
+      "classification": "",
+      "score_10": "< 4,0",
+      "letter_grade": "F",
+      "score_4": "0",
+      "notes": "Không đạt"
+    }
+  ],
+  "meta": {
+    "title": "Quy đổi thang điểm theo hệ thống tín chỉ tại Việt Nam - Free Download",
+    "description": "Bảng quy đổi giữa thang điểm 10, điểm chữ và thang điểm 4 theo quy chế 43 và thang điểm được nhiều trường đại học Việt Nam áp dụng. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Quy đổi thang điểm theo hệ thống tín chỉ tại Việt Nam | ListBase",
+    "seo_description": "Download Quy đổi thang điểm theo hệ thống tín chỉ tại Việt Nam — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BB%91ng_t%C3%ADn_ch%E1%BB%89_t%E1%BA%A1i_Vi%E1%BB%87t_Nam"
+    ]
+  }
+}
