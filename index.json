@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2027-01-02T02:28:55.425Z",
-  "total_datasets": 725,
-  "total_records": 142057,
+  "generated": "2027-01-02T02:29:04.305Z",
+  "total_datasets": 726,
+  "total_records": 142154,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "time",
@@ -17765,6 +17765,29 @@
         "xlsx": {
           "name": "tech-unicode-symbols_VI.xlsx",
           "size": 9889
+        }
+      }
+    },
+    {
+      "id": "vi-ban-ky-thuat-tieu-chuan-quoc-gia-tcvn",
+      "name": "Danh sách ban kỹ thuật tiêu chuẩn quốc gia Việt Nam (TCVN)",
+      "category": "tech",
+      "record_count": 97,
+      "columns": [
+        "code",
+        "committee"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Ti%C3%AAu_chu%E1%BA%A9n_qu%E1%BB%91c_gia_%28Vi%E1%BB%87t_Nam%29",
+      "updated": "2027-01",
+      "size": 10905,
+      "files": {
+        "csv": {
+          "name": "vi-ban-ky-thuat-tieu-chuan-quoc-gia-tcvn_VI.csv",
+          "size": 4641
+        },
+        "xlsx": {
+          "name": "vi-ban-ky-thuat-tieu-chuan-quoc-gia-tcvn_VI.xlsx",
+          "size": 9699
         }
       }
     },
