@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2027-01-02T02:28:46.656Z",
-  "total_datasets": 724,
-  "total_records": 142047,
+  "generated": "2027-01-02T02:28:55.425Z",
+  "total_datasets": 725,
+  "total_records": 142057,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "entertainment",
@@ -1728,6 +1728,35 @@
         "xlsx": {
           "name": "vi-hoc-sinh-pho-thong-theo-tinh-2024_VI.xlsx",
           "size": 10161
+        }
+      }
+    },
+    {
+      "id": "vi-ky-thi-tot-nghiep-thpt-2020-2026",
+      "name": "Số liệu kỳ thi tốt nghiệp trung học phổ thông Việt Nam (2020–2026)",
+      "category": "education",
+      "record_count": 10,
+      "columns": [
+        "year",
+        "session",
+        "start_date",
+        "end_date",
+        "registered",
+        "participants",
+        "participation_rate",
+        "graduation_rate"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/K%E1%BB%B3_thi_t%E1%BB%91t_nghi%E1%BB%87p_trung_h%E1%BB%8Dc_ph%E1%BB%95_th%C3%B4ng",
+      "updated": "2027-01",
+      "size": 5202,
+      "files": {
+        "csv": {
+          "name": "vi-ky-thi-tot-nghiep-thpt-2020-2026_VI.csv",
+          "size": 882
+        },
+        "xlsx": {
+          "name": "vi-ky-thi-tot-nghiep-thpt-2020-2026_VI.xlsx",
+          "size": 7444
         }
       }
     },
