@@ -1,8 +1,8 @@
 {
   "lang": "vi",
-  "generated": "2027-01-01T02:26:31.191Z",
-  "total_datasets": 723,
-  "total_records": 141780,
+  "generated": "2027-01-02T02:28:46.656Z",
+  "total_datasets": 724,
+  "total_records": 142047,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 15
+      "dataset_count": 16
     },
     {
       "id": "politics",
@@ -7281,6 +7281,32 @@
         "xlsx": {
           "name": "vi-buoi-bieu-dien-nghe-si-quoc-te-tai-viet-nam_VI.xlsx",
           "size": 17820
+        }
+      }
+    },
+    {
+      "id": "vi-danh-sach-bai-hat-cua-anh-bang",
+      "name": "Danh sách các bài hát của nhạc sĩ Anh Bằng",
+      "category": "music",
+      "record_count": 267,
+      "columns": [
+        "title",
+        "group",
+        "notes",
+        "original_song",
+        "year"
+      ],
+      "source": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_b%C3%A0i_h%C3%A1t_c%E1%BB%A7a_Anh_B%E1%BA%B1ng",
+      "updated": "2027-01",
+      "size": 46280,
+      "files": {
+        "csv": {
+          "name": "vi-danh-sach-bai-hat-cua-anh-bang_VI.csv",
+          "size": 17971
+        },
+        "xlsx": {
+          "name": "vi-danh-sach-bai-hat-cua-anh-bang_VI.xlsx",
+          "size": 16622
         }
       }
     },
